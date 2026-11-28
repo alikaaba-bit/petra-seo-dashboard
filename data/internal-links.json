@@ -1,6 +1,6 @@
 {
-  "inventory_at": "2026-11-27T18:32:50.274201+00:00",
-  "crawl_at": "2026-11-27T18:32:50.274201+00:00",
+  "inventory_at": "2026-11-28T17:14:45.631336+00:00",
+  "crawl_at": "2026-11-28T17:14:45.631336+00:00",
   "graph": [
     {
       "url": "https://petrajewelryfactory.com/",
@@ -57,7 +57,6 @@
         "https://petrajewelryfactory.com/contract-manufacturing/",
         "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "https://petrajewelryfactory.com/services/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/sustainability/",
@@ -198,13 +197,9 @@
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
         "https://petrajewelryfactory.com/how-it-works/",
-        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/quality-control/",
         "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/services/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/sustainability/",
@@ -232,11 +227,8 @@
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
         "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/quality-control/",
-        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "https://petrajewelryfactory.com/services/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/sustainability/",
@@ -259,17 +251,20 @@
       "url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "incoming": [
         "https://petrajewelryfactory.com/quality-control/",
-        "https://petrajewelryfactory.com/resources/"
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/"
       ],
       "outgoing": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/quality-control/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -310,7 +305,6 @@
     {
       "url": "https://petrajewelryfactory.com/quality-control/",
       "incoming": [
-        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/resources/"
       ],
       "outgoing": [
@@ -384,7 +378,9 @@
     {
       "url": "https://petrajewelryfactory.com/resources/jewelry-development-record/",
       "incoming": [
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
         "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
@@ -393,11 +389,10 @@
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
@@ -406,8 +401,9 @@
       "url": "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
         "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/"
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
       ],
       "outgoing": [
         "https://petrajewelryfactory.com/",
@@ -418,7 +414,6 @@
         "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/services/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -426,10 +421,10 @@
       "url": "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
       "incoming": [
         "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
@@ -439,14 +434,13 @@
       ],
       "outgoing": [
         "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -454,6 +448,7 @@
       "url": "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
         "https://petrajewelryfactory.com/silver-jewelry-manufacturer/"
       ],
       "outgoing": [
@@ -463,8 +458,8 @@
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -473,6 +468,7 @@
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/"
       ],
       "outgoing": [
@@ -482,8 +478,8 @@
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -491,6 +487,8 @@
       "url": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/"
       ],
       "outgoing": [
@@ -500,6 +498,7 @@
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
@@ -508,16 +507,20 @@
       "url": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-finish-review/"
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
       ],
       "outgoing": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -525,11 +528,12 @@
       "url": "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
       "incoming": [
         "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/quality-control/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
         "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
@@ -538,10 +542,11 @@
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -549,6 +554,7 @@
       "url": "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
       "incoming": [
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
         "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/silver-jewelry-manufacturer/"
       ],
@@ -556,10 +562,11 @@
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
         "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-        "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ]
     },
@@ -574,9 +581,6 @@
         "https://petrajewelryfactory.com/contract-manufacturing/",
         "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/sustainability/",
         "https://petrajewelryfactory.com/team/"
@@ -597,9 +601,7 @@
     {
       "url": "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
       "incoming": [
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/"
+        "https://petrajewelryfactory.com/resources/"
       ],
       "outgoing": [
         "https://petrajewelryfactory.com/",
@@ -762,6 +764,20 @@
       "target": "/private-label/",
       "anchor": "start with a private label collection",
       "reason": "Main-content link not seen. Use where the process explains how to select an approach.",
+      "status": "Draft for review"
+    },
+    {
+      "source": "/resources/jewelry-manufacturing-brief/",
+      "target": "/private-label/",
+      "anchor": "private label collection brief",
+      "reason": "Main-content link not seen. Use where the guide discusses selecting a base design.",
+      "status": "Draft for review"
+    },
+    {
+      "source": "/resources/jewelry-manufacturing-brief/",
+      "target": "/contract-manufacturing/",
+      "anchor": "custom and OEM jewelry manufacturing",
+      "reason": "Main-content link not seen. Use where the buyer brings an original design.",
       "status": "Draft for review"
     },
     {

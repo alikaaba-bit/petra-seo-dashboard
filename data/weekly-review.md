@@ -5,17 +5,18 @@ Draft planning output. Human approval and publication required.
 ## Source dates
 ```json
 {
-  "search": "2026-11-27T18:33:54.081511+00:00",
-  "search_through": "2026-11-24",
-  "crawl": "2026-11-27T18:32:50.274201+00:00",
+  "search": "2026-11-28T17:15:49.277999+00:00",
+  "search_through": "2026-11-25",
+  "crawl": "2026-11-28T17:14:45.631336+00:00",
   "lab": "2026-11-17T16:01:25.064015+00:00",
   "browser": "2026-11-24T01:37:31.257Z",
-  "search_attempt": "2026-11-27T18:33:54.105823+00:00"
+  "search_attempt": "2026-11-28T17:15:49.291654+00:00"
 }
 ```
 
 ## Actions
 - warning: Lighthouse lab evidence is stale or unavailable. Review runner access and approved URL targets before a manual lab check. Owner: Technical maintainer.
+- warning: Rendered-page checks are missing, stale or have findings. Run the bounded browser smoke check; inspect raw and visible demo strings. Owner: Website owner.
 - warning: 13 target terms need intent review or confirmed facts. Review grouped page briefs; approve only evidence-backed destinations. Owner: SEO lead and operations owner.
 
 ## Roadmap and sprint
@@ -29,6 +30,8 @@ Draft planning output. Human approval and publication required.
 
 - /how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/ → /private-label/ · private label jewelry manufacturing. Main-content link not seen. Place beside the supplier shortlisting criteria.
 - /how-it-works/ → /private-label/ · start with a private label collection. Main-content link not seen. Use where the process explains how to select an approach.
+- /resources/jewelry-manufacturing-brief/ → /private-label/ · private label collection brief. Main-content link not seen. Use where the guide discusses selecting a base design.
+- /resources/jewelry-manufacturing-brief/ → /contract-manufacturing/ · custom and OEM jewelry manufacturing. Main-content link not seen. Use where the buyer brings an original design.
 - /resources/stainless-steel-sample-approval/ → /stainless-steel-jewelry-manufacturer/ · stainless steel jewelry manufacturing. Main-content link not seen. Use beside the sample specification checklist.
 - /resources/stainless-steel-material-specification/ → /stainless-steel-jewelry-manufacturer/ · discuss stainless steel jewelry production. Main-content link not seen. Use at the next step after a specification review.
 - /private-label/ → /catalog/ · request the private label catalog. Main-content link not seen. Check the next step for a buyer choosing designs.

@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T18:33:54.110338+00:00",
+  "generated_at": "2026-11-28T17:15:49.295802+00:00",
   "sources": {
-    "search": "2026-11-27T18:33:54.081511+00:00",
-    "search_through": "2026-11-24",
-    "crawl": "2026-11-27T18:32:50.274201+00:00",
+    "search": "2026-11-28T17:15:49.277999+00:00",
+    "search_through": "2026-11-25",
+    "crawl": "2026-11-28T17:14:45.631336+00:00",
     "lab": "2026-11-17T16:01:25.064015+00:00",
     "browser": "2026-11-24T01:37:31.257Z",
-    "search_attempt": "2026-11-27T18:33:54.105823+00:00"
+    "search_attempt": "2026-11-28T17:15:49.291654+00:00"
   },
   "terms": [
     {
@@ -1059,6 +1059,13 @@
       "owner": "Technical maintainer"
     },
     {
+      "id": "browser-check",
+      "severity": "warning",
+      "message": "Rendered-page checks are missing, stale or have findings.",
+      "next_action": "Run the bounded browser smoke check; inspect raw and visible demo strings.",
+      "owner": "Website owner"
+    },
+    {
       "id": "term-review",
       "severity": "warning",
       "message": "13 target terms need intent review or confirmed facts.",
@@ -1079,7 +1086,7 @@
       "evidence": "The previously unavailable route now returns HTTP 200 with its own canonical.",
       "next_action": "Review guide intent and retain the exact route in the term review.",
       "owner": "SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/"
     },
     {
@@ -1089,7 +1096,7 @@
       "evidence": "50 extracted words. The 350-word threshold flags pages for editorial triage.",
       "next_action": "Review whether first-time buyers can identify the next decision, their inputs and the sample approval step.",
       "owner": "SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": "/how-it-works/"
     },
     {
@@ -1099,7 +1106,7 @@
       "evidence": "284 extracted words. The 350-word threshold flags pages for editorial triage.",
       "next_action": "Check how a brand chooses private label or custom production and finds the brief or catalog.",
       "owner": "SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": "/"
     },
     {
@@ -1109,7 +1116,7 @@
       "evidence": "668 extracted words. The 350-word threshold flags pages for editorial triage.",
       "next_action": "Review OEM intent, first-hand evidence and the enquiry step against a dated baseline.",
       "owner": "SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": "/contract-manufacturing/"
     },
     {
@@ -1119,17 +1126,17 @@
       "evidence": "10 packets held. 2 distinct required fact fields are unknown or unsupported.",
       "next_action": "Review search intent and confirm required public facts with first-hand evidence for one page.",
       "owner": "Operations owner and SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": null
     },
     {
       "tier": "Compounding",
       "task": "Review contextual internal links",
       "status": "Review",
-      "evidence": "6 placements to check against the accepted inventory and latest crawl.",
+      "evidence": "8 placements to check against the accepted inventory and latest crawl.",
       "next_action": "Review body placement and buyer context on the exact live source and destination.",
       "owner": "SEO lead",
-      "observed_at": "2026-11-27T18:32:50.274201+00:00",
+      "observed_at": "2026-11-28T17:14:45.631336+00:00",
       "page": null
     },
     {
@@ -1157,8 +1164,8 @@
     "page": "/private-label/",
     "keyword": "private label jewelry manufacturer",
     "status": "Held",
-    "crawl_at": "2026-11-27T18:32:50.274201+00:00",
-    "search_through": "2026-11-24",
+    "crawl_at": "2026-11-28T17:14:45.631336+00:00",
+    "search_through": "2026-11-25",
     "live_verified": true,
     "blockers": [
       "Add a reviewed buyer problem, first-hand evidence and measurement hypothesis.",
@@ -1198,8 +1205,8 @@
     "measurement": "Use finalized, equal pre/post windows for page and exact-term clicks, impressions, CTR and average position. Log qualified B2B enquiries with supporting attribution. Either click window under 20 is inconclusive. Observed differences do not establish causation."
   },
   "internal_links": {
-    "inventory_at": "2026-11-27T18:32:50.274201+00:00",
-    "crawl_at": "2026-11-27T18:32:50.274201+00:00",
+    "inventory_at": "2026-11-28T17:14:45.631336+00:00",
+    "crawl_at": "2026-11-28T17:14:45.631336+00:00",
     "suggestions": [
       {
         "source": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -1213,6 +1220,20 @@
         "target": "/private-label/",
         "anchor": "start with a private label collection",
         "reason": "Main-content link not seen. Use where the process explains how to select an approach.",
+        "status": "Draft for review"
+      },
+      {
+        "source": "/resources/jewelry-manufacturing-brief/",
+        "target": "/private-label/",
+        "anchor": "private label collection brief",
+        "reason": "Main-content link not seen. Use where the guide discusses selecting a base design.",
+        "status": "Draft for review"
+      },
+      {
+        "source": "/resources/jewelry-manufacturing-brief/",
+        "target": "/contract-manufacturing/",
+        "anchor": "custom and OEM jewelry manufacturing",
+        "reason": "Main-content link not seen. Use where the buyer brings an original design.",
         "status": "Draft for review"
       },
       {

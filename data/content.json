@@ -155,6 +155,7 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
@@ -167,7 +168,6 @@
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -287,6 +287,7 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/contract-manufacturing/",
         "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -294,7 +295,6 @@
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -485,13 +485,10 @@
         "/catalog/",
         "/private-label/",
         "/quality-control/",
-        "/resources/jewelry-development-record/",
-        "/resources/jewelry-manufacturing-brief/",
         "/sustainability/",
         "/team/",
         "/contract-manufacturing/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/contact/",
         "/collections/"
@@ -598,13 +595,13 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -687,8 +684,7 @@
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
-        "/resources/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/"
+        "/resources/"
       ]
     },
     {
@@ -698,107 +694,86 @@
       "http_status": 200,
       "crawl_status": "checked",
       "title": "Jewelry Manufacturing Journal & Guides | Petra Jewelry",
-      "description": "Explore jewelry manufacturing guides and worksheets for briefs, sample reviews, materials, finishes and choosing a manufacturing partner.",
+      "description": "Practical jewelry manufacturing guides and worksheets for briefing a factory, comparing quotes, selecting a finish and reviewing samples.",
       "canonical": "https://petrajewelryfactory.com/resources/",
       "headings": [
         {
           "level": "h1",
-          "text": "Plan a better jewelry collection."
+          "text": "Jewelry manufacturing journal"
         },
         {
           "level": "h2",
-          "text": "Guides & worksheets"
+          "text": "Choosing a jewelry manufacturer"
         },
         {
           "level": "h2",
-          "text": "Stainless steel sample review"
+          "text": "Brief the project"
+        },
+        {
+          "level": "h3",
+          "text": "Copy a manufacturing brief"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
         },
         {
           "level": "h2",
-          "text": "Specifying stainless steel finishes"
+          "text": "Choose materials and finishes"
+        },
+        {
+          "level": "h3",
+          "text": "Specify stainless steel by component"
+        },
+        {
+          "level": "h3",
+          "text": "Specify a stainless steel finish"
+        },
+        {
+          "level": "h3",
+          "text": "Compare stainless steel and silver"
         },
         {
           "level": "h2",
-          "text": "Jewelry development record"
+          "text": "Review samples and reorders"
         },
         {
-          "level": "h2",
-          "text": "Specifying stainless steel materials"
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
         },
         {
-          "level": "h2",
-          "text": "Manufacturing brief worksheet"
+          "level": "h3",
+          "text": "Record finish feedback"
         },
         {
-          "level": "h2",
-          "text": "Stainless steel or silver"
+          "level": "h3",
+          "text": "Review a silver jewelry sample"
         },
         {
-          "level": "h2",
-          "text": "Finish review worksheet"
-        },
-        {
-          "level": "h2",
-          "text": "Silver sample review"
-        },
-        {
-          "level": "h2",
-          "text": "Repeat stainless steel orders"
-        },
-        {
-          "level": "h2",
-          "text": "Evaluating a jewelry manufacturer"
+          "level": "h3",
+          "text": "Send a clean reorder brief"
         },
         {
           "level": "h2",
           "text": "Manufacturing services"
-        },
-        {
-          "level": "h2",
-          "text": "Stainless steel manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Private label manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Custom and OEM manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Quality requirements before production"
-        },
-        {
-          "level": "h2",
-          "text": "Stainless steel ring manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Necklace and pendant manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Silver jewelry manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Stainless steel earring manufacturing"
         }
       ],
-      "word_count": 434,
+      "word_count": 269,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ItemList",
+        "ListItem",
         "Organization",
-        "WebPage",
         "WebSite"
       ],
-      "schema_hash": "4d1a41801b40c534904862c7654f845345e7aff28b748de9f67c80f54f517424",
+      "schema_hash": "a709433a1c95e52605627e577a59a8c93080163d22e190778497b24890a44ed5",
       "schema_errors": 0,
-      "text": "Petra Jewelry journal\nPlan a better jewelry collection.\nPractical guides and worksheets for manufacturing briefs, sample reviews, materials and finishes.\nGuides & worksheets\nStainless steel sample review\nReview a stainless steel jewelry sample against its brief. Use clear inspection questions, a revision list and a recorded decision before production.\nSpecifying stainless steel finishes\nDefine colour, texture, coverage and finish references for stainless steel jewelry. Keep appearance requirements separate from performance claims.\nJewelry development record\nCopy a jewelry development record to track drawings, samples, revisions and decisions. Keep one clear reference when your project changes hands.\nSpecifying stainless steel materials\nSpecify stainless steel jewelry beyond the grade name. Record component materials, finish requirements, open questions and supporting documentation.\nManufacturing brief worksheet\nCopy Petra’s jewelry manufacturing brief to define materials, finish, quantity, branding and open questions before sampling.\nStainless steel or silver\nCompare stainless steel and silver around your jewelry collection’s design, material specification, finish, documentation and sample requirements.\nFinish review worksheet\nCopy a jewelry finish review worksheet to record references, viewing conditions, observations and actions before choosing the collection’s finish.\nSilver sample review\nPrepare a silver jewelry sample review using the material record, drawing, finish reference and artwork. Record decisions and unresolved questions.\nRepeat stainless steel orders\nBrief a repeat stainless steel jewelry order with approved references, unchanged requirements, intended changes and the proposed quantity allocation.\nEvaluating a jewelry manufacturer\nEvaluate a jewelry manufacturing partner using a consistent brief, sample, proposal and evidence. Compare development, quality, packaging and communication.\nManufacturing services\nStainless steel manufacturing\nDevelop stainless steel jewelry with Petra. Custom and private-label manufacturing for brands, with a 200-unit minimum per style, one colour.\nPrivate label manufacturing\nStart your private-label jewelry collection from Petra’s designs. Explore material, finish, branding and packaging options, with 200 units per style.\nCustom and OEM manufacturing\nBring your jewelry designs to Petra for CAD development, sampling and manufacturing. Stainless steel first, with silver and brass options available.\nQuality requirements before production\nDefine jewelry quality requirements before production: approved references, inspection questions, packaging details and the evidence your project needs.\nStainless steel ring manufacturing\nPrepare a stainless steel ring manufacturing brief with dimensions, size range, finish and artwork. Review your collection requirements with Petra.\nNecklace and pendant manufacturing\nPlan stainless steel necklace and pendant manufacturing with a complete brief covering the pendant, chain, connections, closure and finished length.\nSilver jewelry manufacturing\nBring your silver jewelry designs or collection references to Petra for development, sampling and manufacturing review.\nStainless steel earring manufacturing\nBrief a stainless steel earring project with pair orientation, dimensions, fastening and finish requirements. Start a manufacturing discussion with Petra.",
+      "text": "Jewelry manufacturing journal\nWhat to send a factory, what to ask on a call, and what to check before you approve production.\nFactory sourcing\nChoosing a jewelry manufacturer\nTen questions for the first call, a quote comparison and a sample checklist.\nBrief the project\nCopy a manufacturing brief\nCopy a one-style manufacturing brief with dimensions, material, finish, quantities, artwork and the decisions you want your factory to make.\nTrack drawings, samples and decisions\nKeep a traceable record of jewelry drawing revisions, sample approvals, finish references and open issues. Copy the handover template.\nChoose materials and finishes\nSpecify stainless steel by component\nRecord the proposed steel grade for each jewelry component, what will be applied to its surface, and which documents support the specification.\nSpecify a stainless steel finish\nGive a jewelry factory a clear finish reference for colour, texture, coverage and contrast. See how to brief a mixed finish.\nCompare stainless steel and silver\nDecide between stainless steel and silver using comparable jewelry samples, documented finish requirements and itemised quotes.\nReview samples and reorders\nApprove a stainless steel sample\nReview a stainless steel jewelry sample against its drawing and finish reference, write specific feedback and record what is approved.\nRecord finish feedback\nCopy a finish review worksheet for jewelry samples. Compare appearance under consistent lighting and write feedback your supplier can act on.\nReview a silver jewelry sample\nInspect a silver jewelry sample for dimensions, finish, component materials and agreed marks. Record what is approved before production.\nSend a clean reorder brief\nCopy a reorder note that identifies the approved jewelry sample, proposed changes, variant quantities, inspection and timing.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
@@ -855,6 +830,7 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
@@ -867,7 +843,6 @@
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -881,75 +856,88 @@
       "final_url": "https://petrajewelryfactory.com/resources/jewelry-development-record/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "Build a Jewelry Development Record Your Team Can Reuse | Petra Jewelry",
-      "description": "Copy a jewelry development record to track drawings, samples, revisions and decisions. Keep one clear reference when your project changes hands.",
+      "title": "A jewelry development record your team can reuse | Petra Jewelry",
+      "description": "Keep a traceable record of jewelry drawing revisions, sample approvals, finish references and open issues. Copy the handover template.",
       "canonical": "https://petrajewelryfactory.com/resources/jewelry-development-record/",
       "headings": [
         {
           "level": "h1",
-          "text": "Build a Jewelry Development Record Your Team Can Reuse"
+          "text": "A jewelry development record your team can reuse"
         },
         {
           "level": "h2",
-          "text": "Give each style a stable identity"
+          "text": "Give the style and every revision an ID"
         },
         {
           "level": "h2",
-          "text": "Copy this record structure"
+          "text": "Copy the handover record"
         },
         {
           "level": "h2",
-          "text": "Keep a short decision history"
+          "text": "Record why a revision was requested"
         },
         {
           "level": "h2",
-          "text": "Use the record at handover"
+          "text": "Check the record before handing it over"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Copy a manufacturing brief"
+        },
+        {
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
+        },
+        {
+          "level": "h3",
+          "text": "Send a clean reorder brief"
         }
       ],
-      "word_count": 380,
+      "word_count": 245,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "87bb8891ae1679233c50127a8e31f7ab4a95a4f238caba70b768a98b97a9c05f",
+      "schema_hash": "103b9fc97be3af455418c8b06ea7fcce157ae2ee076243631ebd9d102bede939",
       "schema_errors": 0,
-      "text": "The worksheet below is a proposed way for a brand to organize its project. It is not a client case study or a claim about a completed Petra production run.\nGive each style a stable identity\nUse a style ID that stays the same through development. Give drawings, samples and finish references their own revisions. A revised drawing should not silently replace the file used to approve an earlier sample.\nKeep a short description beside the ID so someone outside the design team can identify the piece. Record the material and finish as confirmed, proposed or undecided. Those states should be visible without opening every attachment.\nCopy this record structure\n| Field | What to enter | \n|---|---|\n| Style and description | Your stable reference and product name | \n| Current drawing | File name and revision | \n| Material and finish | Selected specification or unresolved question | \n| Sample reference | The exact piece being discussed | \n| Observation | What the review actually found | \n| Decision | Keep, revise or investigate | \n| Required change | A specific instruction with a marked reference | \n| Open question | What still needs an answer | \n| Next review | What will be checked when the revision arrives | \nLeave a field undecided when the answer is not known. A plausible guess can travel through a project as though someone approved it.\nKeep a short decision history\nFor each revision, record what changed and why. Separate a design preference from a problem against an agreed requirement. This helps the team understand whether a later discussion is reopening a choice or correcting an error.\nFor example, “change the pendant proportions to match drawing B” is clearer than “use the updated design.” This is an illustrative instruction, not a manufacturing result.\nUse the record at handover\nBefore handing the project to another team member, check that they can find the governing drawing, finish reference and sample decision without asking which attachment is current. Archive superseded files with their revision labels instead of mixing them into the active set.\nWhen you brief Petra, send the active reference package and highlight the questions you want reviewed. Our development process starts with the brief, manufacturing review and a proposed route to sampling.",
+      "text": "A jewelry development record your team can reuse\nKeep a traceable record of jewelry drawing revisions, sample approvals, finish references and open issues. Copy the handover template.\nGive the style and every revision an ID\nKeep the same style ID when its marketing name or drawing changes. Identify each drawing, sample and finish reference separately. A new drawing can supersede an old one without updating the approval of a sample made from the old drawing.\nIn RG-014 / Drawing B / Sample 02 / Finish F-03, sample 02 is the review piece and drawing B is its design reference.\nCopy the handover record\nStyle ID and name:\nGoverning drawing and revision:\nSample ID and date received:\nMaterial / finish reference:\nApproval status and date:\nWhat changed and why:\nRequired corrections and evidence:\nOpen items, owners and due dates:\nLink to active files:\nRecord why a revision was requested\nUse one dated line for each change. Write down whether it is a correction against the brief or a new design decision. A review entry might read “Sample 02 reviewed 15 May. Move the logo 1 mm toward centre to match drawing B. Finish F-03 approved for appearance, packaging still open.”\nCheck the record before handing it over\nAsk someone outside the project to identify the drawing they would order from, find a photo of the approved sample and name the unresolved items. Archive superseded versions with their original filenames. Link the active files from the record.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
         "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/how-it-works/"
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/resources/",
+        "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-repeat-orders/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/stainless-steel-sample-approval/"
       ]
     },
@@ -959,71 +947,79 @@
       "final_url": "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "A Jewelry Manufacturing Brief You Can Copy | Petra Jewelry",
-      "description": "Copy Petra’s jewelry manufacturing brief to define materials, finish, quantity, branding and open questions before sampling.",
+      "title": "The jewelry manufacturing brief you can send to a factory | Petra Jewelry",
+      "description": "Copy a one-style manufacturing brief with dimensions, material, finish, quantities, artwork and the decisions you want your factory to make.",
       "canonical": "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
       "headings": [
         {
           "level": "h1",
-          "text": "A Jewelry Manufacturing Brief You Can Copy"
+          "text": "The jewelry manufacturing brief you can send to a factory"
         },
         {
           "level": "h2",
-          "text": "The project summary"
+          "text": "Write the project summary"
         },
         {
           "level": "h2",
-          "text": "The style worksheet"
+          "text": "Copy the one-style worksheet"
         },
         {
           "level": "h2",
-          "text": "Mark priorities clearly"
+          "text": "Mark decisions as fixed or open"
         },
         {
           "level": "h2",
-          "text": "Check the brief before sending"
+          "text": "Send one revision and ask for a written reply"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "10 questions to ask a jewelry manufacturer"
+        },
+        {
+          "level": "h3",
+          "text": "Specify stainless steel by component"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
         }
       ],
-      "word_count": 512,
+      "word_count": 291,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "5ee5f69edc1b80464baa07a83f48bf196b05a46c4adf4e4af8a220a43654f6c2",
+      "schema_hash": "7283c233f9a3252562d58d9b08d37cfae874d52a19064ef29ebc67e6e79f89d8",
       "schema_errors": 0,
-      "text": "Manufacturing brief worksheet\nA Jewelry Manufacturing Brief You Can Copy\nA clear brief makes the first manufacturing conversation more useful. It tells the supplier what you want to make, what is already decided and where you need advice. You do not need finished CAD to begin, but you do need a way to distinguish requirements from references.\nUse the worksheet below for an original design or a private-label shortlist. Keep one row per style and attach the drawings or images that explain it.\n- Design\n- Specification\n- Quantity\n- Questions\nThe project summary\nWrite a short paragraph covering your brand, the collection direction, the product types and the markets you intend to serve. Add your target date and target price if they are established. Mark them as targets so they are not mistaken for an agreed quotation or production commitment.\nFor a private-label enquiry, identify the existing styles you want reviewed. For an original design, explain which details are your own and which images are only references for mood, proportion or finish.\nThe style worksheet\n| Field | Your entry | \n|---|---|\n| Style ID and product type | Name each ring, necklace, bracelet or earring style | \n| Design reference | Attach drawing, CAD, sketch or collection reference | \n| Key dimensions | State the dimensions already decided | \n| Material | Specify the material or request a review of options | \n| Finish | Include colour, texture and a reference where available | \n| Quantity | List units by style and colour | \n| Branding | Show logo, artwork, location and orientation | \n| Packaging | Describe presentation, labeling and packing requirements | \n| Documentation | List any specific reports or evidence you require | \n| Open questions | Identify the decisions you want help resolving | \nMark priorities clearly\nUse “required,” “preferred” and “open for review.” A required shape or dimension should not look the same as an optional idea. This makes it easier to assess alternatives without losing the design's purpose.\nFor each attachment, include a short note explaining what it demonstrates. “Use this as a surface-texture reference” is more precise than sending an image with no instruction. Keep file names and revision labels consistent across the brief.\nCheck the brief before sending\nRead it as someone seeing the project for the first time. Can they identify the styles, understand which material and finish choices are settled, and find the intended quantities? Can they see which questions need answers? Remove conflicting older files from the active reference set.\nPetra's MOQ is 200 units per style in one colour. Samples usually take 30 calendar days; production takes 30–35 calendar days. Include your intended range and timing in the brief so the proposal addresses the actual scope.\nThe worksheet is public and can be copied without a download form. When ready, send your brief to Petra, or browse existing collection designs to build a private-label shortlist.\nTell us what you want to make.\nMOQ: 200 units per style, one colour. Samples usually 30 calendar days. Production 30–35 calendar days.",
+      "text": "The jewelry manufacturing brief you can send to a factory\nCopy a one-style manufacturing brief with dimensions, material, finish, quantities, artwork and the decisions you want your factory to make.\nWrite the project summary\nStart with the product type, number of styles, quantities and target date. Give the destination market and tell the factory whether you are adapting an existing design or developing an original one. Ask for the timing to be checked against the actual sampling and production steps.\nA buyer might write “Four styles for a US launch, two original pendants and two existing base designs. First order of 200 pieces per style. Please quote samples and tell us when the size and packaging specs are needed.”\nCopy the one-style worksheet\nDuplicate this for each style. Attach the drawing, reference photos and artwork named in the brief.\nStyle ID and name:\nDrawing file and revision:\nDimensions and must-meet measurements:\nMaterial by component:\nFinish and reference ID:\nQuantity by size and colour:\nLogo file and placement:\nPackaging and labels:\nRequirements for the destination market:\nSample decision and required evidence:\nOpen questions for the factory:\nTarget date and delivery destination:\nMark decisions as fixed or open\nLabel each spec required, preferred or open. For example, if the charm must fit an existing clasp, supply the opening measurement as required. If the finish is a starting point, attach the reference and ask for alternatives with a sample cost.\nSend one revision and ask for a written reply\nCheck that the filenames match the brief and that the quantity adds up across all variants. Ask the factory to confirm assumptions, exclusions, sample fees, revision rounds and the minimum for the actual finish and size split.\nUse the factory call checklist to compare replies.",
       "links": [
         "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
         "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
-        "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/"
       ],
       "fragment_links": [],
       "issues": [],
@@ -1032,11 +1028,11 @@
         "/private-label/",
         "/resources/",
         "/resources/jewelry-development-record/",
+        "/resources/stainless-steel-material-specification/",
         "/contract-manufacturing/",
-        "/resources/stainless-steel-finishes/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/stainless-steel-jewelry-manufacturer/earrings/"
       ]
@@ -1047,126 +1043,62 @@
       "final_url": "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "Preparing a Silver Jewelry Sample Review | Petra Jewelry",
-      "description": "Prepare a silver jewelry sample review using the material record, drawing, finish reference and artwork. Record decisions and unresolved questions.",
+      "title": "How to review a silver jewelry sample | Petra Jewelry",
+      "description": "Inspect a silver jewelry sample for dimensions, finish, component materials and agreed marks. Record what is approved before production.",
       "canonical": "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
       "headings": [
         {
           "level": "h1",
-          "text": "Preparing a Silver Jewelry Sample Review"
+          "text": "How to review a silver jewelry sample"
         },
         {
           "level": "h2",
-          "text": "Check the material record"
+          "text": "Check the spec and any agreed marks"
         },
         {
           "level": "h2",
-          "text": "Review the physical design"
+          "text": "Measure the piece and test its movement"
         },
         {
           "level": "h2",
-          "text": "Record the outcome"
+          "text": "List the corrections by revision"
         },
         {
           "level": "h2",
-          "text": "Plan the next stage from the actual decision"
+          "text": "Confirm what the next step covers"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Compare stainless steel and silver"
+        },
+        {
+          "level": "h3",
+          "text": "Record finish feedback"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
         }
       ],
-      "word_count": 360,
+      "word_count": 210,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "2fa7432d1762d2c2b2ed65e3311430800a5c117082aaa105847b0330d1924444",
+      "schema_hash": "4d08bb33b0cbf30102e858728df1948c7849f4f1179a1f69c8061ab4724e6c2e",
       "schema_errors": 0,
-      "text": "Gather the current drawing, sample reference, finish reference and artwork before the review. Confirm which revision each file represents.\nCheck the material record\nRecord the proposed silver specification and any relevant component materials. Identify the documentation or marking requirements already discussed for the project. If a requirement is unresolved, keep it open rather than inferring the answer from the piece's colour or a photograph.\nFor any marking included in the design, check its agreed artwork, location and legibility. Whether a particular mark is appropriate for the product and destination market is a separate question that needs the relevant evidence and advice.\nReview the physical design\nCompare the shape, dimensions, proportions and construction against the drawing. Examine the surface, edges, joins and any setting or fastening details relevant to the style. Handle the piece so the review includes movement and access to closures where applicable.\nIf the sample includes a surface finish, compare it against the intended reference and identify the specific areas under review. Do not collapse the base material and surface appearance into a single “silver finish” description if they represent different decisions.\nRecord the outcome\n| Record | Purpose | \n|---|---|\n| Style, drawing and sample revisions | Identifies what was reviewed | \n| Material and finish references | Separates the governing specifications | \n| Measured dimensions | Makes size observations explicit | \n| Visual and functional observations | Describes what the review found | \n| Required changes | Gives one clear revision list | \n| Open documentation questions | Prevents an unresolved item becoming an assumed approval | \nSeparate required corrections from optional design changes. When the team agrees a revision, update the active record and retain the earlier version for reference.\nPlan the next stage from the actual decision\nAn approved appearance is not automatically approval of unresolved packaging, documentation or other requirements. Make the sample decision specific enough that the next person handling the project understands its scope.\nPetra's samples usually take 30 calendar days; production takes 30–35 calendar days. The minimum order is 200 units per style in one colour. Send your silver jewelry brief with the specifications and review requirements you want considered.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/contact/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/resources/",
-        "/silver-jewelry-manufacturer/"
-      ]
-    },
-    {
-      "url": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
-      "path": "/resources/stainless-steel-repeat-orders/",
-      "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "How to Brief a Repeat Stainless Steel Jewelry Order | Petra Jewelry",
-      "description": "Brief a repeat stainless steel jewelry order with approved references, unchanged requirements, intended changes and the proposed quantity allocation.",
-      "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "How to Brief a Repeat Stainless Steel Jewelry Order"
-        },
-        {
-          "level": "h2",
-          "text": "Re-establish the reference"
-        },
-        {
-          "level": "h2",
-          "text": "Separate changes from repeats"
-        },
-        {
-          "level": "h2",
-          "text": "Bring previous observations into the brief"
-        },
-        {
-          "level": "h2",
-          "text": "Confirm the scope of the new order"
-        },
-        {
-          "level": "h2",
-          "text": "Build a clearer manufacturing brief."
-        },
-        {
-          "level": "h2",
-          "text": "Tell us what you want to make."
-        }
-      ],
-      "word_count": 374,
-      "robots": [
-        "",
-        "index,follow,max-image-preview:large"
-      ],
-      "schema_types": [
-        "Article",
-        "Organization",
-        "WebSite"
-      ],
-      "schema_hash": "4d62a6709b221d9a65033e568ab0ec26727df5b9b5af856baa7ed387188af698",
-      "schema_errors": 0,
-      "text": "Use the previous style and sample references, then build a short list of unchanged requirements, intended changes and questions still open.\nRe-establish the reference\nIdentify the style, drawing revision, material specification, finish reference and approved sample. Include the packaging and artwork versions that should be used. If your team has more than one reference sample, make clear which one governs the order.\nKeep the product description consistent with the earlier record. A new marketing name should not obscure the manufacturing style identifier.\nSeparate changes from repeats\n| Item | Confirm or update | \n|---|---|\n| Design and dimensions | The governing drawing and any intended revision | \n| Material and finish | Existing specification or proposed change | \n| Quantity | Units by style, colour and agreed allocation | \n| Branding | Artwork version and placement | \n| Packaging | Presentation, labels and packing requirements | \n| Documentation | Reports or evidence required for this order | \n| Timing | Target date to be reviewed in the proposal | \nIf a finish, component or design feature is changing, ask whether another sample review is needed. A deliberate revision should not be hidden inside a repeat-order label.\nBring previous observations into the brief\nRecord any concrete issue your team wants reviewed. Identify the product and observation, attach the relevant evidence, and state the requested action. Keep customer preference, inspection findings and proposed design improvements distinct so the manufacturer understands the purpose of each note.\nDo not promise a result before the issue has been assessed. “Review this closure detail” is a request; “this change will eliminate returns” is an outcome that needs evidence.\nConfirm the scope of the new order\nAsk for a proposal reflecting the current quantity and requirements. Do not assume a previous quote, lead time or material option automatically applies to a new scope.\nPetra's MOQ is 200 units per style in one colour. Production takes 30–35 calendar days, with samples usually taking 30 calendar days when sampling is needed. Discuss the timing for the actual repeat project rather than combining those figures into an assumed arrival date.\nSend your repeat-order references and highlight changes at the top of the message. A clean reference package makes the manufacturing discussion easier to follow.",
+      "text": "How to review a silver jewelry sample\nInspect a silver jewelry sample for dimensions, finish, component materials and agreed marks. Record what is approved before production.\nCheck the spec and any agreed marks\nList the specified silver material and any other components. Ask what evidence applies to the sample or order. Where the brief specifies a mark, check the artwork, location and legibility on the actual piece. Verify requirements for the destination before relying on a mark in product copy.\nMeasure the piece and test its movement\nMeasure the dimensions that determine fit or appearance. Inspect edges, joins, settings and the fastening where applicable. Compare the finish with the physical reference and photograph any visible difference under the same conditions.\nList the corrections by revision\nIdentify the drawing and sample revision. For each correction, include the affected location, what you observed and the expected result.\n“Sample B, inside band. The mark is partly obscured at the edge. Use placement shown on drawing C and send a close-up for review.”\nConfirm what the next step covers\nWrite down whether the piece is approved, requires a revision, or is on hold. Keep finish, documentation and packaging decisions visible. Ask which changes require a new physical sample before a bulk order is confirmed.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
@@ -1175,16 +1107,200 @@
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
         "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
-        "https://petrajewelryfactory.com/contact/"
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/resources/",
+        "/silver-jewelry-manufacturer/",
+        "/resources/stainless-steel-vs-silver/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+      "path": "/resources/stainless-steel-material-specification/",
+      "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "How to specify stainless steel for jewelry | Petra Jewelry",
+      "description": "Record the proposed steel grade for each jewelry component, what will be applied to its surface, and which documents support the specification.",
+      "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How to specify stainless steel for jewelry"
+        },
+        {
+          "level": "h2",
+          "text": "List the components that need a specification"
+        },
+        {
+          "level": "h2",
+          "text": "Record material, finish and evidence in separate fields"
+        },
+        {
+          "level": "h2",
+          "text": "Give the factory the decision it needs to make"
+        },
+        {
+          "level": "h2",
+          "text": "Send the question with a real drawing"
+        },
+        {
+          "level": "h2",
+          "text": "Related guides"
+        },
+        {
+          "level": "h3",
+          "text": "Specify a stainless steel finish"
+        },
+        {
+          "level": "h3",
+          "text": "Compare stainless steel and silver"
+        },
+        {
+          "level": "h3",
+          "text": "Copy a manufacturing brief"
+        }
+      ],
+      "word_count": 302,
+      "robots": [
+        "",
+        "index,follow,max-image-preview:large"
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ],
+      "schema_hash": "cf0d975bd7ca4e8e3dfaa00bde2030e0aa160338380cf4fb76d789eadb53936f",
+      "schema_errors": 0,
+      "text": "How to specify stainless steel for jewelry\nRecord the proposed steel grade for each jewelry component, what will be applied to its surface, and which documents support the specification.\nList the components that need a specification\nFor a necklace, start with the pendant, chain, jump rings and clasp. Ask the factory for the full designation of the proposed material for each part and what specification it refers to. Have the factory mark components that use a different material or come from another supplier.\nRecord material, finish and evidence in separate fields\n| Example of what to record for a necklace |  |  | \n|---|---|---|\n| Component | Material | Finish and evidence | \n|---|---|---|\n| Pendant body | Exact designation pending | Match F-01. Confirm documentation for the batch. | \n| Chain | Confirm with supplier | Match F-01 under the same lighting. | \n| Clasp and jump rings | Ask for each part separately | Request a reference sample and scope of any report. | \nAsk which style, component or batch the document actually covers. If you need to substantiate a claim about nickel release, wear or water exposure, agree what evidence your product and market require.\nGive the factory the decision it needs to make\nFor an open material choice, describe where the piece will be worn, the appearance you want and any evidence you need. Ask what the proposed material changes about construction, sample cost or lead time. Capture substitutions as a new decision in the style record.\nSend the question with a real drawing\n“Please confirm the material for the body, chain, jump rings and clasp in drawing N-07B. Identify any substitutions and which components the available documentation covers. Finish reference F-01 applies to all visible parts.”\nUse the finish specification guide to define the reference before sampling.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/private-label/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
+        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/resources/",
+        "/resources/jewelry-manufacturing-brief/",
+        "/resources/stainless-steel-finishes/",
+        "/resources/stainless-steel-vs-silver/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+      "path": "/resources/stainless-steel-repeat-orders/",
+      "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "How to brief a repeat stainless steel jewelry order | Petra Jewelry",
+      "description": "Copy a reorder note that identifies the approved jewelry sample, proposed changes, variant quantities, inspection and timing.",
+      "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How to brief a repeat stainless steel jewelry order"
+        },
+        {
+          "level": "h2",
+          "text": "Identify the version you’re reordering"
+        },
+        {
+          "level": "h2",
+          "text": "Copy the reorder note"
+        },
+        {
+          "level": "h2",
+          "text": "Give previous issues a specific action"
+        },
+        {
+          "level": "h2",
+          "text": "Confirm a fresh quote and sample requirement"
+        },
+        {
+          "level": "h2",
+          "text": "Related guides"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
+        },
+        {
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
+        },
+        {
+          "level": "h3",
+          "text": "10 questions to ask a jewelry manufacturer"
+        }
+      ],
+      "word_count": 193,
+      "robots": [
+        "",
+        "index,follow,max-image-preview:large"
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ],
+      "schema_hash": "a74f6d6e67b4471de75620802bd4b6981ba5207b8b264313aa65fbdd42db8237",
+      "schema_errors": 0,
+      "text": "How to brief a repeat stainless steel jewelry order\nCopy a reorder note that identifies the approved jewelry sample, proposed changes, variant quantities, inspection and timing.\nIdentify the version you’re reordering\nShare the style ID, last approved drawing, sample, material spec, finish reference, artwork and packaging. Identify which physical sample governs when you and the factory have several versions.\nCopy the reorder note\nStyle ID / previous order:\nUse approved sample and drawing:\nKeep these requirements:\nChange these details:\nQuantity by style, size and colour:\nPackaging and labels:\nIssues to review from the previous order:\nInspection / evidence required:\nPlease confirm current price, MOQ and timing:\nGive previous issues a specific action\nInclude the style, batch or order reference, photo and requested action.\n“Review the clasp on style N-08 against the approved sample. We observed stiffness on three pieces in our receiving check. Please confirm how the next order will be checked.”\nConfirm a fresh quote and sample requirement\nAsk the factory to confirm price and minimums against the new variant split. If a component, material or finish will change, ask whether to review a new sample. Confirm production timing and transit separately.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "https://petrajewelryfactory.com/private-label/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/resources/",
+        "/resources/jewelry-development-record/",
+        "/resources/stainless-steel-sample-approval/",
+        "/resources/stainless-steel-finishes/",
         "/resources/jewelry-finish-review/"
       ]
     },
@@ -1466,15 +1582,11 @@
         "/private-label/",
         "/quality-control/",
         "/resources/",
-        "/resources/jewelry-development-record/",
-        "/resources/jewelry-manufacturing-brief/",
         "/sustainability/",
         "/team/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/contact/",
-        "/resources/stainless-steel-sample-approval/",
         "/collections/"
       ]
     },
@@ -1570,14 +1682,11 @@
         "/catalog/",
         "/how-it-works/",
         "/private-label/",
-        "/resources/jewelry-manufacturing-brief/",
         "/sustainability/",
         "/team/",
         "/contract-manufacturing/",
         "/about/",
         "/contact/",
-        "/resources/stainless-steel-finishes/",
-        "/resources/jewelry-finish-review/",
         "/collections/"
       ]
     },
@@ -1587,77 +1696,96 @@
       "final_url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "How to Evaluate a Jewelry Manufacturing Partner | Petra Jewelry",
-      "description": "Evaluate a jewelry manufacturing partner using a consistent brief, sample, proposal and evidence. Compare development, quality, packaging and communication.",
+      "title": "How to Evaluate a Jewelry Manufacturer: 10 Questions | Petra Jewelry",
+      "description": "Use ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.",
       "canonical": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "headings": [
         {
           "level": "h1",
-          "text": "How to Evaluate a Jewelry Manufacturing Partner"
+          "text": "How to evaluate a jewelry manufacturer"
         },
         {
           "level": "h2",
-          "text": "Ask how the design will be developed"
+          "text": "Send the same brief to each factory"
         },
         {
           "level": "h2",
-          "text": "Understand who performs the work"
+          "text": "Ask these ten questions on the call"
         },
         {
           "level": "h2",
-          "text": "Compare complete proposals"
+          "text": "Jewelry Factory Buyer Workbook"
         },
         {
           "level": "h2",
-          "text": "Review communication through a real task"
+          "text": "Compare the cost of the same order"
         },
         {
           "level": "h2",
-          "text": "Make the decision from evidence"
+          "text": "Make the sample review count"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Decide what must be resolved before ordering"
         },
         {
           "level": "h2",
-          "text": "Tell us what you want to make."
+          "text": "Related guides"
+        },
+        {
+          "level": "h3",
+          "text": "Copy a manufacturing brief"
+        },
+        {
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
         }
       ],
-      "word_count": 429,
+      "word_count": 794,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "d613a2df5addc0732e87add2a0c8501db33c0adeacf0e169a54bb50648049536",
+      "schema_hash": "c02232ddeaa4b2a32e877cbc7b6d8d8b80d1115a611ee13da9b180ff86a3b2df",
       "schema_errors": 0,
-      "text": "Prepare a representative brief before comparing partners. Keep the design, material, finish, quantity and packaging requirements consistent so you can understand why the proposals differ.\nAsk how the design will be developed\nFind out what the supplier needs to review the design and what the route to sampling includes. Ask which decisions are already clear and which need development. A useful response should engage with the piece's actual construction and details rather than only repeating a list of factory capabilities.\nFor an existing collection design, ask what can be customized for that style. For an original design, ask how drawings, revisions and sample feedback will be handled.\nUnderstand who performs the work\nAsk which activities are carried out directly and which are managed through other production partners. Both need clear responsibility and inspection arrangements. Avoid assuming every listed service is performed under one roof.\nWhen a supplier mentions a certification, membership or test, request the specific document and understand its scope. A logo is a prompt for a question, not a substitute for the underlying evidence.\nCompare complete proposals\n| Topic | What a useful answer should clarify | \n|---|---|\n| Material and finish | Proposed specifications and outstanding decisions | \n| Development | What is included in CAD and sampling | \n| Quantity | Minimums and the basis for each style or colour | \n| Quality | References and inspection requirements to be agreed | \n| Packaging | Artwork, labels, presentation and exclusions | \n| Timing | The stages covered by the stated lead times | \n| Documentation | What can be supplied for the specific project | \nKeep commercial terms and product claims tied to the actual proposal. A generic website statement may not describe every design or order.\nReview communication through a real task\nUse the first brief and sample discussion to assess clarity. Are questions specific? Are revisions identifiable? Are unknowns stated? Can the next person on your team follow the decisions without reconstructing a long message thread?\nThis is more useful than scoring a supplier on response speed alone. A quick answer that skips an important uncertainty can leave the project less clear.\nMake the decision from evidence\nCompare the sample, proposal, references and unresolved questions together. Document why the partner fits the project and what still needs to be agreed. Keep any unverified claim out of your own marketing copy.\nPetra offers private-label and original-design development, with stainless steel as the primary focus and silver and brass options available. To begin a specific discussion, send your manufacturing brief or review our development process.",
+      "text": "How to evaluate a jewelry manufacturer\nUse ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.\nGet the buyer workbook ↓\nSend the same brief to each factory\nChoose one representative style. Send its drawing or reference photos, dimensions, requested material and finish, quantity by size and colour, packaging and target delivery date. Mark each requirement as fixed or open. Ask for an itemised quote and a sample plan against that same version of the brief.\nFor example, tell every factory whether “200 rings” means 200 of one colour across four sizes or 200 in each size. Confirm how they split that quantity before comparing unit prices.\nStart with the copyable manufacturing brief if your specs are still in email or chat.\nAsk these ten questions on the call\n- Who makes each part of this style? Ask who handles CAD, forming or casting, finishing, stone setting, assembly and inspection. Get the name of the person accountable for work done by partners.\n- What is the proposed material for each component? Include posts, clasps, solder or other relevant parts. Ask what documentation can be linked to your item or batch.\n- How will you match the finish? Check which physical sample or finish reference controls colour, texture and coverage. Discuss how the agreed finish will be checked on curved and hidden surfaces.\n- What does a sample cost and what does that cover? Ask about CAD, tooling, revision rounds, courier charges and the price of an additional round.\n- How does the minimum order apply? Get it in writing for each style, finish, colour and size split. Ask whether reorders have different minimums.\n- What is included in the unit price? Confirm logos, inserts, packaging and inspection. Record currency, payment terms, quote validity and who pays for shipping.\n- When does each lead time start? Separate CAD, sampling, revisions, production, inspection and transit. Ask which milestones depend on your approval or payment.\n- How will bulk pieces be checked against my approved sample? Ask which dimensions, finish and functions are checked, who signs off and what evidence you receive before shipment.\n- What happens if bulk pieces miss the agreed requirements? Agree how to report issues, the response window, the remedy and who pays for rework or replacement shipping.\n- Who can reuse the design, CAD or tooling? For original work, get ownership, storage and release terms in writing before paying for tooling.\nJewelry Factory Buyer Workbook\nTake six fillable pages to your next call. Record supplier answers, compare three quotes, check the approved sample and decide what needs to happen before you order.\nCompare the cost of the same order\nPut the quotes side by side. Ask each factory to price the missing line items before deciding. Include one-time costs and any freight or import estimates you can reasonably establish for the same destination.\n| Illustrative first order for 200 pieces, in USD |  |  | \n|---|---|---|\n| Comparable item | Factory A | Factory B | \n|---|---|---|\n| Cost for 200 pieces | $840 | $940 | \n| Sampling and tooling | $220 | $90 | \n| Packaging | $80 | Included | \n| Comparable subtotal | $1,140 | $1,030 | \nFactory A quotes $4.20 per piece and Factory B quotes $4.70. Factory B is $110 lower at this stage. Freight, tax and duty are still open in both quotes.\nMake the sample review count\nUse the approved drawing and a physical finish reference. Record the sample revision, then inspect the parts a buyer will see and handle. Compare dimensions with the agreed tolerance, check joins and settings, and open and close any moving parts. Photograph observations against the relevant reference.\n- Record required fixes next to a photo and the affected measurement or detail.\n- Agree who keeps the approved sample and how its revision is identified in the order.\n- Ask for a redacted example of the inspection record your order would receive.\n- Ask for product-specific evidence for any material or performance claims you plan to make.\nA sample can be approved for appearance while packaging or documentation is still open. Label the scope of the approval in writing.\nDecide what must be resolved before ordering\nFor each supplier, mark the brief, quote, sample and inspection plan as documented, needs follow-up or missing. Give every open item an owner and a date. Treat unresolved material requirements, the lack of an approved reference and an unclear defect remedy as reasons to pause the order.\nOne simple test is to hand the quote and sample notes to a colleague. They should be able to tell which revision to order, what is included, and who fixes any issue without reconstructing a message thread.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
         "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/quality-control/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/how-it-works/"
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/quality-control/",
-        "/resources/"
+        "/resources/",
+        "/resources/jewelry-manufacturing-brief/",
+        "/resources/stainless-steel-repeat-orders/",
+        "/resources/stainless-steel-vs-silver/"
       ]
     },
     {
@@ -1750,7 +1878,6 @@
         "/catalog/",
         "/how-it-works/",
         "/private-label/",
-        "/resources/jewelry-manufacturing-brief/",
         "/sustainability/",
         "/team/",
         "/contract-manufacturing/",
@@ -1837,6 +1964,7 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
@@ -1848,7 +1976,6 @@
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -1862,66 +1989,79 @@
       "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "How to Review a Stainless Steel Jewelry Sample | Petra Jewelry",
-      "description": "Review a stainless steel jewelry sample against its brief. Use clear inspection questions, a revision list and a recorded decision before production.",
+      "title": "How to review a stainless steel jewelry sample | Petra Jewelry",
+      "description": "Review a stainless steel jewelry sample against its drawing and finish reference, write specific feedback and record what is approved.",
       "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
       "headings": [
         {
           "level": "h1",
-          "text": "How to Review a Stainless Steel Jewelry Sample"
+          "text": "How to review a stainless steel jewelry sample"
         },
         {
           "level": "h2",
-          "text": "Put the right references beside the sample"
+          "text": "Put all the references on the bench"
         },
         {
           "level": "h2",
-          "text": "Review the whole piece, then the details"
+          "text": "Inspect in a repeatable order"
         },
         {
           "level": "h2",
-          "text": "Write feedback that can be acted on"
+          "text": "Give feedback with a location and a reference"
         },
         {
           "level": "h2",
-          "text": "Close the review with a clear outcome"
+          "text": "Write down exactly what was approved"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Record finish feedback"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
+        },
+        {
+          "level": "h3",
+          "text": "Send a clean reorder brief"
         }
       ],
-      "word_count": 475,
+      "word_count": 266,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "e7f164511dfa00d487ec11a3f31c1de4280713021d2c93c5b02b9552bd7ab56f",
+      "schema_hash": "33e37a72faaa5ff09d9dcc03ba3b2527e6baea97e0fb8ad1d95d1dc6ecbb2c7b",
       "schema_errors": 0,
-      "text": "For a brand preparing a stainless steel collection, the review should connect appearance, construction and the details that will be repeated in production. The checklist below gives your team a common way to record those decisions.\nPut the right references beside the sample\nGather the current drawing, dimensions, material specification, finish reference and artwork. Check the style identifier and revision on each document. If one file shows an older shape or a different logo position, resolve that conflict before commenting on the sample.\nKeep a copy of the exact references used for the review. “Approved against the latest drawing” becomes ambiguous as soon as someone uploads a newer file.\nReview the whole piece, then the details\nBegin with the silhouette, proportions and intended appearance. Next, inspect the surfaces, edges, joins, closures, engraving and any stone settings relevant to the design. Handle moving parts and consider how the piece sits and fastens. Record what you actually observe; do not turn a visual check into an unsupported durability or safety claim.\nWhere dimensions matter, record the measurement and the agreed requirement. Avoid inventing a tolerance after seeing the result. If the brief did not define it, identify that as a decision still needed.\n| Review area | Record | Useful evidence | \n|---|---|---|\n| Overall design | Matches, revise or unresolved | Full-piece photographs and drawing revision | \n| Dimensions | Requirement and measured result | Marked measurement points | \n| Surface and colour | Observation against the reference | Side-by-side images under consistent lighting | \n| Construction | Specific part and observed behaviour | Close-up or short video | \n| Branding | Artwork, position and legibility | Artwork revision and detail image | \n| Presentation | Packaging and labeling requirements | Packaging reference | \nWrite feedback that can be acted on\nReplace “the finish looks wrong” with a description of the location, the difference and the intended reference. For example: “Review the outer face against finish reference A; the sample appears more reflective under the same light.” This is an illustrative feedback format, not a report about a Petra sample.\nUse one numbered list and distinguish required changes from optional ideas. If different team members disagree, settle the brand's direction before sending contradictory instructions to the manufacturer.\nClose the review with a clear outcome\nRecord the style, sample revision, review date, decision and open items. Keep the approved reference identifiable so a later production discussion can refer to the same piece. A revised design should receive its own revision record.\nAt Petra, samples usually take 30 calendar days and production takes 30–35 calendar days. These are separate stages, not a promised combined delivery date. Our minimum order is 200 units per style in one colour.\nBring your drawings and references to our custom manufacturing team, or send your project brief to discuss the route to sampling.",
+      "text": "How to review a stainless steel jewelry sample\nReview a stainless steel jewelry sample against its drawing and finish reference, write specific feedback and record what is approved.\nPut all the references on the bench\nLay out the sample, drawing revision, material spec, physical finish reference and artwork. Match the style IDs. Resolve any conflict between versions before you check the piece.\nInspect in a repeatable order\n- Compare silhouette and proportions with the drawing.\n- Measure the dimensions that control fit and mark where you measured.\n- Compare visible surfaces, edges and recesses with the finish reference under the same light.\n- Handle closures and moving parts and inspect joins, settings and engraving where applicable.\n- Photograph each issue with its location marked or record the movement in a short video.\nRecord the agreed tolerance and measured result separately. If the brief never set a tolerance, mark it as a decision needed.\nGive feedback with a location and a reference\n“Pendant P-07, sample 02. The upper loop measures 2.3 mm inside. Drawing B calls for 3.0 mm so it can fit the approved chain. Please confirm the change and send a marked drawing before making the next sample.”\nUse one numbered list for required corrections. Put new design ideas in a separate paragraph so the factory can price or review them separately.\nWrite down exactly what was approved\nRecord approved, revise, or hold, along with the date and the governing sample ID. If only the finish is approved, keep the fit or construction decision open. Ask who will retain the physical comparison sample for production.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/"
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/"
       ],
       "fragment_links": [],
       "issues": [],
@@ -1930,8 +2070,9 @@
         "/quality-control/",
         "/resources/",
         "/resources/jewelry-development-record/",
-        "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-repeat-orders/",
         "/contract-manufacturing/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
         "/resources/jewelry-finish-review/"
@@ -1943,52 +2084,62 @@
       "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "How to Specify a Finish for Stainless Steel Jewelry | Petra Jewelry",
-      "description": "Define colour, texture, coverage and finish references for stainless steel jewelry. Keep appearance requirements separate from performance claims.",
+      "title": "How to specify a finish for stainless steel jewelry | Petra Jewelry",
+      "description": "Give a jewelry factory a clear finish reference for colour, texture, coverage and contrast. See how to brief a mixed finish.",
       "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
       "headings": [
         {
           "level": "h1",
-          "text": "How to Specify a Finish for Stainless Steel Jewelry"
+          "text": "How to specify a finish for stainless steel jewelry"
         },
         {
           "level": "h2",
-          "text": "Separate the decisions"
+          "text": "Describe colour, texture and coverage"
         },
         {
           "level": "h2",
-          "text": "Think across the collection"
+          "text": "Approve the finish on representative shapes"
         },
         {
           "level": "h2",
-          "text": "Keep appearance and performance claims separate"
+          "text": "Agree what evidence supports a performance claim"
         },
         {
           "level": "h2",
-          "text": "Use a finish reference sheet"
+          "text": "Keep one finish reference per approved version"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Record finish feedback"
+        },
+        {
+          "level": "h3",
+          "text": "Specify stainless steel by component"
+        },
+        {
+          "level": "h3",
+          "text": "Send a clean reorder brief"
         }
       ],
-      "word_count": 414,
+      "word_count": 248,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "1c36bf4b59821da84e3daaacf0b2c4957f348737ddf0330767b68a115d2d0739",
+      "schema_hash": "6735f2dd5f8acee077cc8955bb71e993065dc14a97f046094b4d407941b00840",
       "schema_errors": 0,
-      "text": "Start with the intended appearance. Keep the manufacturing method and any performance requirement as separate parts of the discussion so neither gets lost behind a colour name.\nSeparate the decisions\n| Decision | What to put in the brief | \n|---|---|\n| Base material | The specified stainless steel material, or a request to review options | \n| Colour | A physical reference where available, supported by images | \n| Texture | The intended polished, brushed, matte or other surface appearance | \n| Coverage | The faces, edges and recesses that need the finish | \n| Contrast | Areas that should deliberately look different | \n| Performance | Any defined testing or documentation requirement | \nA screen image is useful for communicating direction. It should not silently become the only colour standard: screens, photography and lighting can make the same object look different. Identify which reference controls the decision.\nThink across the collection\nA flat pendant, a curved ring and a fine chain present their surfaces differently. Ask how the intended finish will be evaluated across those forms. Choose representative pieces for your review rather than assuming a photograph of one style settles every other style.\nIf a collection mixes textures, label the difference deliberately. “Brushed outer face; polished inner face” communicates more than “mixed finish.” Add a marked drawing for boundaries and small details that would be easy to miss.\nKeep appearance and performance claims separate\nAn attractive sample is evidence of appearance at the time of review. It does not, by itself, establish a wear duration, a coating thickness or a claim such as “waterproof.” If a claim will appear in your product marketing, discuss the evidence needed to support it rather than deriving it from the finish name.\nAsk which finish options suit the material and design, what is included in the quote, and how the agreed result will be referenced in production. Avoid substituting a familiar process label for a complete specification.\nUse a finish reference sheet\nCreate one sheet per finish with a reference ID, date, material, colour reference, texture, coverage drawing and open questions. Add the chosen sample revision when it is available. For a repeat order, send the same reference sheet and identify any intended changes.\nPetra works with stainless steel, silver and brass, and reviews finishing options around the project. Send your preferred look with the design, quantity and branding requirements through our project enquiry. Our services overview shows the wider development and finishing support available.",
+      "text": "How to specify a finish for stainless steel jewelry\nGive a jewelry factory a clear finish reference for colour, texture, coverage and contrast. See how to brief a mixed finish.\nDescribe colour, texture and coverage\nAssign a reference ID to your colour sample. State whether the outer face should be polished, brushed or matte, and mark edges, recesses and areas of contrast on a drawing. Confirm how a physical reference will be shared and who keeps it.\n“Match colour reference F-02. Brush the top face in the direction marked on drawing B. Keep the inside and rim polished. Send a close-up of the transition before we sign off.”\nApprove the finish on representative shapes\nPick pieces that show the finish on a flat face, a curve and a small or recessed area. Put the reference and sample in the same light. Record where they match or differ so the factory can act on a specific area.\nAgree what evidence supports a performance claim\nA visual approval establishes what you saw under those review conditions. If you plan a claim about wear, exposure or coating thickness, tell the factory what evidence you require and agree how it will be obtained for the applicable product.\nKeep one finish reference per approved version\nRecord the reference ID, date, material, colour, texture, marked coverage drawing and approved sample revision. Add unresolved evidence or questions. Share the same record when placing a repeat order.\nUse the finish review worksheet when the samples arrive.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
@@ -1996,19 +2147,22 @@
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
         "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
-        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/services/"
+        "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/resources/",
+        "/resources/stainless-steel-material-specification/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
         "/resources/jewelry-finish-review/"
       ]
@@ -2154,79 +2308,6 @@
       ]
     },
     {
-      "url": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-      "path": "/resources/stainless-steel-material-specification/",
-      "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "Specifying Stainless Steel for Jewelry: Questions Beyond the Grade Name | Petra Jewelry",
-      "description": "Specify stainless steel jewelry beyond the grade name. Record component materials, finish requirements, open questions and supporting documentation.",
-      "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "Specifying Stainless Steel for Jewelry: Questions Beyond the Grade Name"
-        },
-        {
-          "level": "h2",
-          "text": "Define what the designation covers"
-        },
-        {
-          "level": "h2",
-          "text": "Separate material, finish and evidence"
-        },
-        {
-          "level": "h2",
-          "text": "Bring uncertainty into the discussion"
-        },
-        {
-          "level": "h2",
-          "text": "Prepare a useful enquiry"
-        },
-        {
-          "level": "h2",
-          "text": "Build a clearer manufacturing brief."
-        },
-        {
-          "level": "h2",
-          "text": "Tell us what you want to make."
-        }
-      ],
-      "word_count": 377,
-      "robots": [
-        "",
-        "index,follow,max-image-preview:large"
-      ],
-      "schema_types": [
-        "Article",
-        "Organization",
-        "WebSite"
-      ],
-      "schema_hash": "f0c90753e73ea4de392973cdf856bfa249f9292fc36207be9a8a0c90dfc3c0db",
-      "schema_errors": 0,
-      "text": "This guide helps you prepare that discussion. It does not recommend a universal grade, claim that Petra stocks a particular grade, or substitute for product-specific material or compliance advice.\nDefine what the designation covers\nAsk which material is proposed for the main body and which materials apply to other components. A necklace or earring can include several parts; one material label should not be assumed to describe every part unless that has been established.\nRecord the full designation and the standard or specification used to identify it. If a supplier uses a general description such as “stainless steel,” ask what more precise information is available for the project rather than filling in a familiar grade yourself.\nSeparate material, finish and evidence\n| Question | Why it belongs in the brief | \n|---|---|\n| What material is proposed for each relevant component? | Establishes the scope of the material description | \n| What document supports that description? | Identifies evidence rather than relying on a product name | \n| Which item or batch does the document cover? | Helps connect the evidence to the order | \n| What finish is proposed? | Keeps the surface specification separate from the base material | \n| What claims will the brand make? | Reveals which claims need additional support | \nDo not treat a grade name as proof of a claim such as “hypoallergenic,” “nickel-free” or “waterproof.” Define the exact claim and obtain appropriate evidence for the relevant product and market before using it in customer-facing copy.\nBring uncertainty into the discussion\nIf you are comparing material options, explain the design, intended use, appearance and documentation requirements. Ask the manufacturer to identify the proposed choice and any questions that remain. Avoid turning an early recommendation into a final specification without recording the decision.\nKeep the selected material information with the drawing and sample record. For a repeat order, reference that same specification and explicitly flag any proposed substitution.\nPrepare a useful enquiry\nSend the product type, drawings or references, desired finish, quantity and target market, plus any existing material requirement. If the material is undecided, say so. Petra's focus is stainless steel, with silver and brass also available; send the project for review so the discussion stays specific to your design.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/contact/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/resources/",
-        "/resources/stainless-steel-vs-silver/"
-      ]
-    },
-    {
       "url": "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
       "path": "/silver-jewelry-manufacturer/",
       "final_url": "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
@@ -2297,9 +2378,7 @@
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
-        "/resources/",
-        "/resources/silver-jewelry-sampling/",
-        "/resources/stainless-steel-vs-silver/"
+        "/resources/"
       ]
     },
     {
@@ -2308,70 +2387,85 @@
       "final_url": "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "Stainless Steel or Silver? Build the Decision Around the Collection | Petra Jewelry",
-      "description": "Compare stainless steel and silver around your jewelry collection’s design, material specification, finish, documentation and sample requirements.",
+      "title": "Stainless steel vs. silver for a jewelry collection | Petra Jewelry",
+      "description": "Decide between stainless steel and silver using comparable jewelry samples, documented finish requirements and itemised quotes.",
       "canonical": "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
       "headings": [
         {
           "level": "h1",
-          "text": "Stainless Steel or Silver? Build the Decision Around the Collection"
+          "text": "Stainless steel vs. silver for a jewelry collection"
         },
         {
           "level": "h2",
-          "text": "Keep the comparison fair"
+          "text": "Use the same design brief for both metals"
         },
         {
           "level": "h2",
-          "text": "Review the physical samples"
+          "text": "Compare real pieces under the same conditions"
         },
         {
           "level": "h2",
-          "text": "Check the language your brand will use"
+          "text": "Check the claims you plan to use"
         },
         {
           "level": "h2",
-          "text": "Make a recorded decision"
+          "text": "Record the trade-off that decided it"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Specify stainless steel by component"
+        },
+        {
+          "level": "h3",
+          "text": "Review a silver jewelry sample"
+        },
+        {
+          "level": "h3",
+          "text": "10 questions to ask a jewelry manufacturer"
         }
       ],
-      "word_count": 389,
+      "word_count": 264,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "20bcb0ec8237336ac270276cbc727574ab6bba6398828d23d476deb90703694d",
+      "schema_hash": "fd2256404066bbd26ad7dfa8b9668eab827b2739d202306ade79935c55d6a7bb",
       "schema_errors": 0,
-      "text": "Petra's main focus is stainless steel, with silver available as a second material direction. If both are under consideration, prepare one clear design brief and ask for the differences to be assessed against that same brief.\nKeep the comparison fair\nTwo proposals are difficult to compare if they cover different dimensions, construction, finishes or packaging. Identify what stays constant and what changes with the material option. Ask for assumptions to be stated rather than comparing headline prices alone.\n| Compare | What to establish for each option | \n|---|---|\n| Material specification | The exact proposed material and relevant components | \n| Design | Shape, dimensions, construction and any proposed changes | \n| Finish | Colour, texture and the reference used for approval | \n| Branding and presentation | Artwork, markings and packaging included | \n| Commercial scope | Quantity, quoted work and exclusions | \n| Evidence | Documentation needed for the claims you intend to make | \nThis comparison table is a buying tool. It does not assign unverified cost, durability or performance scores to either material.\nReview the physical samples\nCompare the complete pieces against your intended design. Record their measured dimensions and your observations about appearance and handling. If weight is part of the decision, measure the actual samples rather than borrowing a generic number from a different design.\nKeep preference separate from specification. Your team may prefer the appearance of one sample while still needing changes to its proportions or finish. Record both observations so the material decision does not hide outstanding development work.\nCheck the language your brand will use\nMaterial names, performance claims and care instructions should reflect the actual product and supporting evidence. Avoid treating colour, a grade name or an informal description as proof of a safety or durability promise.\nFor the US, UK or European market, identify the product-specific documentation and labeling questions relevant to the collection. Resolve those with qualified support where needed; a comparison article cannot establish a product's compliance.\nMake a recorded decision\nDocument the selected option, the reasons for choosing it and any open requirements. Retain the other proposal as a comparison record rather than leaving two conflicting specifications in the active brief.\nSend Petra the design and material options you want reviewed. A clear comparison brief is the starting point for a useful manufacturing proposal.",
+      "text": "Stainless steel vs. silver for a jewelry collection\nDecide between stainless steel and silver using comparable jewelry samples, documented finish requirements and itemised quotes.\nUse the same design brief for both metals\nAsk each factory to price the same dimensions, finish, quantity and packaging. Request the exact material by component and list any necessary changes to the drawing, setting, closure or wall thickness. Separate sample and tooling fees from unit pricing.\nIf one option includes packaging and the other does not, add the missing cost before you compare. The quote comparison example shows how.\nCompare real pieces under the same conditions\n| What to record for each sample |  | \n|---|---|\n| Decision | What to compare | \n|---|---|\n| Design | Measured dimensions, weight where relevant, and comfort or movement in use. | \n| Finish | Colour and texture next to the same reference, viewed under the same light. | \n| Supply | Sample scope, order quantity, cost, and projected timing for the same order. | \n| Evidence | Component specification, product-specific documentation and open items. | \nCheck the claims you plan to use\nWrite down the intended material wording and any care or performance claims. Ask what evidence supports that exact wording for each complete piece. Confirm documentation and marking requirements for the destination with qualified support if needed.\nRecord the trade-off that decided it\nCapture the selected sample ID, total comparable cost and reason for the choice. If the team still needs an answer on finish match or labeling, assign it and set a decision date before the order is released.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
         "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "https://petrajewelryfactory.com/private-label/",
         "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
         "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
         "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
-        "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
-        "https://petrajewelryfactory.com/contact/"
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/resources/",
+        "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/"
       ]
@@ -2454,52 +2548,62 @@
       "final_url": "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "A Finish Review Worksheet for Jewelry Collections | Petra Jewelry",
-      "description": "Copy a jewelry finish review worksheet to record references, viewing conditions, observations and actions before choosing the collection’s finish.",
+      "title": "A finish review worksheet for jewelry samples | Petra Jewelry",
+      "description": "Copy a finish review worksheet for jewelry samples. Compare appearance under consistent lighting and write feedback your supplier can act on.",
       "canonical": "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
       "headings": [
         {
           "level": "h1",
-          "text": "A Finish Review Worksheet for Jewelry Collections"
+          "text": "A finish review worksheet for jewelry samples"
         },
         {
           "level": "h2",
-          "text": "Prepare the comparison"
+          "text": "Set up the sample and reference together"
         },
         {
           "level": "h2",
-          "text": "Copy the worksheet"
+          "text": "Copy one record per finish observation"
         },
         {
           "level": "h2",
-          "text": "Make the feedback precise"
+          "text": "Point to the difference you want corrected"
         },
         {
           "level": "h2",
-          "text": "Retain the chosen reference"
+          "text": "Keep the approval with the order"
         },
         {
           "level": "h2",
-          "text": "Build a clearer manufacturing brief."
+          "text": "Related guides"
         },
         {
-          "level": "h2",
-          "text": "Tell us what you want to make."
+          "level": "h3",
+          "text": "Specify a stainless steel finish"
+        },
+        {
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
+        },
+        {
+          "level": "h3",
+          "text": "Send a clean reorder brief"
         }
       ],
-      "word_count": 379,
+      "word_count": 215,
       "robots": [
         "",
         "index,follow,max-image-preview:large"
       ],
       "schema_types": [
         "Article",
+        "BreadcrumbList",
+        "ListItem",
         "Organization",
         "WebSite"
       ],
-      "schema_hash": "e21238f1b9656cd8b89e2127c9c7bb4a8af6769359a000d7abbd924e3a93a3b9",
+      "schema_hash": "8103be495018413226f91eda0305e84b05e4634f3e7e42ff22efc411e972edfb",
       "schema_errors": 0,
-      "text": "This is a visual review worksheet, not a laboratory test report. It does not establish a coating's thickness, lifespan or resistance to a particular exposure.\nPrepare the comparison\nIdentify the sample, material, finish reference and revision. Review the sample and reference under the same conditions, and record those conditions if another person will repeat the comparison. Keep photographs as supporting evidence; do not assume a photograph captures every visible difference.\nFor a collection, select representative forms such as a flat face, a curved surface and a small component where applicable. The point is to make the review explicit rather than declaring the whole collection approved from one image.\nCopy the worksheet\n| Field | Record | \n|---|---|\n| Style and sample revision | The exact piece under review | \n| Finish reference | Physical reference or agreed specification ID | \n| Review conditions | Lighting and comparison setup | \n| Area inspected | Face, edge, recess, inner surface or component | \n| Observation | The visible difference, if any | \n| Required action | Accept, revise or request clarification | \n| Supporting image | File name linked to the observation | \n| Open evidence | Any test or document still required | \nKeep appearance feedback separate from performance evidence. If the brand requires a particular test, define that requirement and ask how it will be met. Do not label this sheet a “pass certificate.”\nMake the feedback precise\nDescribe the location and reference. “Review the texture on the outer face against reference B” is actionable. “Make it more premium” leaves the desired change undefined. If two reviewers prefer different outcomes, settle the intended direction before requesting a revision.\nUse a new revision record when the finish changes. Keep the previous decision so your team can trace why a sample was accepted or returned for review.\nRetain the chosen reference\nWhen the finish is agreed, keep its identifier with the drawing, sample and order brief. Use that reference when discussing a repeat order or an extension to the collection. A new style still needs its own review where the shape or construction changes the appearance.\nPetra reviews finishing options around the material and design. Send your finish reference and project details, or explore the services overview before preparing the brief.",
+      "text": "A finish review worksheet for jewelry samples\nCopy a finish review worksheet for jewelry samples. Compare appearance under consistent lighting and write feedback your supplier can act on.\nSet up the sample and reference together\nIdentify the finish reference and sample revision. Look at both in the same light and record that setup. For a collection, inspect a flat face, a curved surface and a small detail where the finish could look different.\nCopy one record per finish observation\nStyle and sample revision:\nFinish reference ID:\nLighting and viewing setup:\nArea inspected:\nVisible difference:\nPhoto or video filename:\nDecision and requested change:\nOwner and date:\nEvidence still open:\nPoint to the difference you want corrected\n“With sample 02 next to F-07 in daylight, the visible outer edge is glossier than the reference. Keep the top face as is and reduce gloss on the outer edge only. See photo 02, circled area.”\nPut any requirement to test wear or coating thickness in the product spec with the evidence you expect to receive.\nKeep the approval with the order\nRecord the approved finish ID and sample revision next to the drawing. Ask the factory to confirm that same reference on the next order. Review a new shape if its surfaces or construction change how the finish looks.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/collections/",
@@ -2510,18 +2614,20 @@
         "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
         "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
         "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/services/",
         "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
       ],
       "body_links": [
         "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/services/"
+        "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/resources/",
-        "/resources/stainless-steel-repeat-orders/",
+        "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/"
       ]
     },
@@ -2691,6 +2797,7 @@
         "/resources/jewelry-development-record/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
@@ -2703,7 +2810,6 @@
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/resources/stainless-steel-material-specification/",
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -2711,6 +2817,6 @@
       ]
     }
   ],
-  "generated_at": "2026-11-27T18:32:50.274201+00:00",
+  "generated_at": "2026-11-28T17:14:45.631336+00:00",
   "warnings": []
 }

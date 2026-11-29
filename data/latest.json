@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T17:15:49.277999+00:00",
+  "generated_at": "2026-11-29T17:16:38.212606+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-10-29",
-    "end": "2026-11-25",
+    "start": "2026-10-30",
+    "end": "2026-11-26",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-01",
-    "end": "2026-10-28",
+    "start": "2026-10-02",
+    "end": "2026-10-29",
     "days": 28
   },
   "overall": {
-    "clicks": 4,
-    "impressions": 91,
-    "ctr": 4.396,
-    "position": 21.45
+    "clicks": 5,
+    "impressions": 96,
+    "ctr": 5.208,
+    "position": 20.71
   },
   "previous_overall": {
     "clicks": 8,
-    "impressions": 95,
-    "ctr": 8.421,
-    "position": 16.68
+    "impressions": 94,
+    "ctr": 8.511,
+    "position": 15.95
   },
   "daily": [
-    {
-      "date": "2026-10-29",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 3.0
-    },
     {
       "date": "2026-10-30",
       "clicks": 1,
@@ -220,6 +213,13 @@
       "impressions": 7,
       "ctr": 28.571,
       "position": 5.86
+    },
+    {
+      "date": "2026-11-26",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 16.667,
+      "position": 6.5
     }
   ],
   "pages": [
@@ -234,9 +234,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0.0,
-        "position": 24.38
+        "position": 20.86
       },
       "queries": [],
       "topic": "Jewelry manufacturing services",
@@ -446,9 +446,9 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr": 0.0,
-        "position": 30.42
+        "position": 28.15
       },
       "previous": {
         "clicks": 0,
@@ -2132,16 +2132,16 @@
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
-        "clicks": 3,
-        "impressions": 52,
-        "ctr": 5.769,
-        "position": 8.31
+        "clicks": 4,
+        "impressions": 54,
+        "ctr": 7.407,
+        "position": 8.2
       },
       "previous": {
         "clicks": 8,
-        "impressions": 71,
-        "ctr": 11.268,
-        "position": 11.94
+        "impressions": 72,
+        "ctr": 11.111,
+        "position": 11.82
       },
       "queries": [
         {
@@ -2169,11 +2169,11 @@
           "branded": true
         },
         {
-          "query": "petra accessories",
+          "query": "petra jewelers",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0.0,
-          "position": 3.0,
+          "position": 7.0,
           "branded": true
         }
       ],
@@ -2365,7 +2365,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": -5,
+      "click_change": -4,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2514,9 +2514,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 17,
         "ctr": 0.0,
-        "position": 18.83
+        "position": 17.59
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2679,7 +2679,7 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0.0,
         "position": 1.0
       },
@@ -3616,9 +3616,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0.0,
-        "position": 65.86
+        "position": 58.5
       },
       "previous": {
         "clicks": 0,
@@ -5281,9 +5281,9 @@
       "path": "/team/",
       "current": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 5,
         "ctr": 0.0,
-        "position": 5.0
+        "position": 6.6
       },
       "previous": {
         "clicks": 0,
@@ -5641,11 +5641,11 @@
       "branded": false
     },
     {
-      "query": "petra accessories",
+      "query": "petra jewelers",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 3.0,
+      "position": 7.0,
       "branded": true
     },
     {
@@ -5939,7 +5939,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-11-28T17:14:45.631336+00:00",
+  "content_generated_at": "2026-11-29T17:15:36.576467+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5952,12 +5952,12 @@
     "Priority scores organize review work; they do not forecast traffic gains."
   ],
   "overall_metrics": {
-    "total_clicks": 4,
-    "total_impressions": 91,
-    "avg_ctr": 4.396,
-    "avg_position": 21.45,
-    "period_start": "2026-10-29",
-    "period_end": "2026-11-25"
+    "total_clicks": 5,
+    "total_impressions": 96,
+    "avg_ctr": 5.208,
+    "avg_position": 20.71,
+    "period_start": "2026-10-30",
+    "period_end": "2026-11-26"
   },
   "top_pages": [
     {
@@ -5977,9 +5977,9 @@
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0.0,
-      "position": 30.42
+      "position": 28.15
     },
     {
       "page": "/contract-manufacturing/",
@@ -6060,10 +6060,10 @@
     },
     {
       "page": "/",
-      "clicks": 3,
-      "impressions": 52,
-      "ctr": 5.769,
-      "position": 8.31
+      "clicks": 4,
+      "impressions": 54,
+      "ctr": 7.407,
+      "position": 8.2
     },
     {
       "page": "/#/about",
@@ -6096,7 +6096,7 @@
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
       "position": 1.0
     },
@@ -6152,9 +6152,9 @@
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 65.86
+      "position": 58.5
     },
     {
       "page": "/resources/jewelry-development-record/",
@@ -6222,9 +6222,9 @@
     {
       "page": "/team/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 5,
       "ctr": 0.0,
-      "position": 5.0
+      "position": 6.6
     }
   ]
 }

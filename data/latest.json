@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T21:46:08.173274+00:00",
+  "generated_at": "2026-12-02T06:16:09.402974+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-10-31",
-    "end": "2026-11-27",
+    "start": "2026-11-01",
+    "end": "2026-11-28",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-03",
-    "end": "2026-10-30",
+    "start": "2026-10-04",
+    "end": "2026-10-31",
     "days": 28
   },
   "overall": {
     "clicks": 4,
     "impressions": 95,
     "ctr": 4.211,
-    "position": 20.92
+    "position": 20.91
   },
   "previous_overall": {
     "clicks": 9,
-    "impressions": 90,
-    "ctr": 10.0,
-    "position": 15.13
+    "impressions": 92,
+    "ctr": 9.783,
+    "position": 14.3
   },
   "daily": [
-    {
-      "date": "2026-10-31",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 8.5
-    },
     {
       "date": "2026-11-01",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 0,
       "ctr": 0,
       "position": null
+    },
+    {
+      "date": "2026-11-28",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0.0,
+      "position": 8.25
     }
   ],
   "pages": [
@@ -234,9 +234,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0.0,
-        "position": 19.6
+        "position": 13.75
       },
       "queries": [],
       "topic": "Jewelry manufacturing services",
@@ -2092,31 +2092,31 @@
       "path": "/",
       "current": {
         "clicks": 3,
-        "impressions": 53,
-        "ctr": 5.66,
-        "position": 8.34
+        "impressions": 52,
+        "ctr": 5.769,
+        "position": 8.35
       },
       "previous": {
         "clicks": 9,
-        "impressions": 71,
-        "ctr": 12.676,
-        "position": 11.89
+        "impressions": 75,
+        "ctr": 12.0,
+        "position": 11.71
       },
       "queries": [
         {
           "query": "petra jewellery",
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 5,
           "ctr": 0.0,
-          "position": 10.33,
+          "position": 11.0,
           "branded": true
         },
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0.0,
-          "position": 8.33,
+          "position": 7.75,
           "branded": true
         },
         {
@@ -2473,9 +2473,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 14,
         "ctr": 0.0,
-        "position": 17.6
+        "position": 16.21
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2638,9 +2638,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0.0,
-        "position": 1.0
+        "position": 3.0
       },
       "previous": {
         "clicks": 0,
@@ -5569,17 +5569,17 @@
     {
       "query": "petra jewellery",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0.0,
-      "position": 10.33,
+      "position": 11.0,
       "branded": true
     },
     {
       "query": "petra jewelry",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 8.33,
+      "position": 7.75,
       "branded": true
     },
     {
@@ -5857,7 +5857,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-11-30T21:45:04.767326+00:00",
+  "content_generated_at": "2026-12-02T06:15:05.806894+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5873,9 +5873,9 @@
     "total_clicks": 4,
     "total_impressions": 95,
     "avg_ctr": 4.211,
-    "avg_position": 20.92,
-    "period_start": "2026-10-31",
-    "period_end": "2026-11-27"
+    "avg_position": 20.91,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-28"
   },
   "top_pages": [
     {
@@ -5972,9 +5972,9 @@
     {
       "page": "/",
       "clicks": 3,
-      "impressions": 53,
-      "ctr": 5.66,
-      "position": 8.34
+      "impressions": 52,
+      "ctr": 5.769,
+      "position": 8.35
     },
     {
       "page": "/#/about",
@@ -6007,9 +6007,9 @@
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 1.0
+      "position": 3.0
     },
     {
       "page": "/category/uncategorized/page/2/",

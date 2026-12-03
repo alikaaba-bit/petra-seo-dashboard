@@ -148,7 +148,9 @@
       "incoming_links": [
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
@@ -159,9 +161,7 @@
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/contact/",
         "/resources/stainless-steel-sample-approval/",
@@ -281,6 +281,8 @@
       "issues": [],
       "incoming_links": [
         "/",
+        "/contract-manufacturing/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
@@ -289,8 +291,6 @@
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
-        "/contract-manufacturing/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
@@ -379,6 +379,114 @@
       "incoming_links": [
         "/",
         "/how-it-works/",
+        "/sustainability/",
+        "/team/",
+        "/services/",
+        "/about/",
+        "/contact/",
+        "/collections/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/contract-manufacturing/",
+      "path": "/contract-manufacturing/",
+      "final_url": "https://petrajewelryfactory.com/contract-manufacturing/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "Custom & OEM Jewelry Manufacturing | Petra Jewelry",
+      "description": "Bring your jewelry designs to Petra for CAD development, sampling and manufacturing. Stainless steel first, with silver and brass options available.",
+      "canonical": "https://petrajewelryfactory.com/contract-manufacturing/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Custom & OEM Jewelry Manufacturing"
+        },
+        {
+          "level": "h2",
+          "text": "Start with what matters to the design"
+        },
+        {
+          "level": "h2",
+          "text": "Development and manufacturing support"
+        },
+        {
+          "level": "h3",
+          "text": "CAD and sampling"
+        },
+        {
+          "level": "h3",
+          "text": "Materials and finishing"
+        },
+        {
+          "level": "h3",
+          "text": "Production, inspection and packaging"
+        },
+        {
+          "level": "h2",
+          "text": "From your brief to a production plan"
+        },
+        {
+          "level": "h2",
+          "text": "Improving an existing piece"
+        },
+        {
+          "level": "h2",
+          "text": "Your first enquiry"
+        },
+        {
+          "level": "h2",
+          "text": "Original design or an existing collection style?"
+        },
+        {
+          "level": "h2",
+          "text": "Build a clearer manufacturing brief."
+        },
+        {
+          "level": "h2",
+          "text": "Let’s review your design"
+        }
+      ],
+      "word_count": 668,
+      "robots": [
+        "",
+        "index,follow,max-image-preview:large"
+      ],
+      "schema_types": [
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_hash": "09179a3cef36003b1ca0103576c5d3200e1f55d89f3ca509f51f36b2b8a56273",
+      "schema_errors": 0,
+      "text": "Bring your design to Petra and develop it into a piece ready for production. Our custom and OEM jewelry manufacturing service starts with your brief, whether that is a sketch, CAD drawing or a design you want to improve.\nWe focus on stainless steel jewelry, with silver and brass options available. Our services connect design development, sampling, manufacturing, quality control and packaging around the requirements of your project.\nA useful brief tells us both what the piece should look like and which details must be preserved. Share the overall shape, dimensions, construction, finish and branding requirements. If a detail is central to the design, call it out rather than leaving it to interpretation.\nFor a ring, this could be the profile and engraved motif. For a pendant, it might be the proportions and how it connects to the chain. For a bracelet or earring, fastening and movement may be as important as appearance.\nSend the information you already have. Our development services include CAD design, sampling and material sourcing, so a finished technical drawing is not required for the first conversation.\nDevelopment and manufacturing support\nCAD and sampling\nWe review your brief and the development work needed to take it into sampling. The sample gives you a physical piece to examine against the intended design, finish and construction.\nWhen you review it, identify the detail you are commenting on and the change you want. Marked images and concise notes help make the discussion specific.\nMaterials and finishing\nTell us your preferred metal and the finish you want to achieve. We’ll review the options for the design, including the surface treatment and any engraving or laser details.\nWhere colour or texture is important, include a reference. If you are comparing materials, explain the design and commercial priorities so the options can be considered in context.\nProduction, inspection and packaging\nPetra’s services include stone setting, polishing, quality control and packaging. Casting and plating are managed and inspected by our team.\nInclude any specific inspection or documentation requirements in your brief. Custom packaging, assembly and labeling can also be considered as part of the project scope.\nFrom your brief to a production plan\n- Share the design. Send drawings or references, the intended material and finish, and quantities per style.\n- Review the manufacturing options. We assess the design and discuss the proposed materials, construction and development work.\n- Receive a quote and timeline. Review the project scope and the route to sampling.\n- Review the sample. Examine the physical piece and communicate any required changes before production.\nSamples usually take 30 calendar days. Production takes 30–35 calendar days. Our MOQ is 200 units per style, one colour.\nImproving an existing piece\nYou can also approach Petra with a product that is already being made elsewhere. Explain what you want to improve and provide the references or specifications available to you.\nKeep the problem concrete: a design detail to refine, a finish to review, a component to reconsider or a second manufacturing option to assess. We’ll review the brief and discuss the work it would involve.\nYour first enquiry\nThe following information helps us understand the project:\nInclude\nWhy it helps\nSketch, CAD file or design reference\nShows the design direction and level of development\nMaterial and finish\nDefines the options you want reviewed\nKey dimensions and construction details\nIdentifies features that matter to the piece\nQuantity per style and colour\nEstablishes the requested production scope\nBranding and packaging requirements\nKeeps the product and presentation in the same brief\nTarget date and price, where available\nGives the proposal commercial context\nOriginal design or an existing collection style?\nUse the custom and OEM route when your own design needs development. If you prefer to begin with a Petra collection style and adapt its material, finish, branding or packaging, explore our private-label service.\nSend your brief and tell us which decisions are already made and which options you want to explore. We’ll review the manufacturing requirements and prepare the next step toward sampling.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/about/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/catalog/",
+        "/how-it-works/",
+        "/private-label/",
+        "/quality-control/",
+        "/resources/",
         "/sustainability/",
         "/team/",
         "/services/",
@@ -483,15 +591,113 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/private-label/",
         "/quality-control/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
         "/about/",
         "/contact/",
         "/collections/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+      "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+      "final_url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "How to Evaluate a Jewelry Manufacturer: 10 Questions | Petra Jewelry",
+      "description": "Use ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.",
+      "canonical": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How to evaluate a jewelry manufacturer"
+        },
+        {
+          "level": "h2",
+          "text": "Send the same brief to each factory"
+        },
+        {
+          "level": "h2",
+          "text": "Ask these ten questions on the call"
+        },
+        {
+          "level": "h2",
+          "text": "Jewelry Factory Buyer Workbook"
+        },
+        {
+          "level": "h2",
+          "text": "Compare the cost of the same order"
+        },
+        {
+          "level": "h2",
+          "text": "Make the sample review count"
+        },
+        {
+          "level": "h2",
+          "text": "Decide what must be resolved before ordering"
+        },
+        {
+          "level": "h2",
+          "text": "Related guides"
+        },
+        {
+          "level": "h3",
+          "text": "Copy a manufacturing brief"
+        },
+        {
+          "level": "h3",
+          "text": "Approve a stainless steel sample"
+        },
+        {
+          "level": "h3",
+          "text": "Track drawings, samples and decisions"
+        }
+      ],
+      "word_count": 794,
+      "robots": [
+        "",
+        "index,follow,max-image-preview:large"
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebSite"
+      ],
+      "schema_hash": "c02232ddeaa4b2a32e877cbc7b6d8d8b80d1115a611ee13da9b180ff86a3b2df",
+      "schema_errors": 0,
+      "text": "How to evaluate a jewelry manufacturer\nUse ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.\nGet the buyer workbook ↓\nSend the same brief to each factory\nChoose one representative style. Send its drawing or reference photos, dimensions, requested material and finish, quantity by size and colour, packaging and target delivery date. Mark each requirement as fixed or open. Ask for an itemised quote and a sample plan against that same version of the brief.\nFor example, tell every factory whether “200 rings” means 200 of one colour across four sizes or 200 in each size. Confirm how they split that quantity before comparing unit prices.\nStart with the copyable manufacturing brief if your specs are still in email or chat.\nAsk these ten questions on the call\n- Who makes each part of this style? Ask who handles CAD, forming or casting, finishing, stone setting, assembly and inspection. Get the name of the person accountable for work done by partners.\n- What is the proposed material for each component? Include posts, clasps, solder or other relevant parts. Ask what documentation can be linked to your item or batch.\n- How will you match the finish? Check which physical sample or finish reference controls colour, texture and coverage. Discuss how the agreed finish will be checked on curved and hidden surfaces.\n- What does a sample cost and what does that cover? Ask about CAD, tooling, revision rounds, courier charges and the price of an additional round.\n- How does the minimum order apply? Get it in writing for each style, finish, colour and size split. Ask whether reorders have different minimums.\n- What is included in the unit price? Confirm logos, inserts, packaging and inspection. Record currency, payment terms, quote validity and who pays for shipping.\n- When does each lead time start? Separate CAD, sampling, revisions, production, inspection and transit. Ask which milestones depend on your approval or payment.\n- How will bulk pieces be checked against my approved sample? Ask which dimensions, finish and functions are checked, who signs off and what evidence you receive before shipment.\n- What happens if bulk pieces miss the agreed requirements? Agree how to report issues, the response window, the remedy and who pays for rework or replacement shipping.\n- Who can reuse the design, CAD or tooling? For original work, get ownership, storage and release terms in writing before paying for tooling.\nJewelry Factory Buyer Workbook\nTake six fillable pages to your next call. Record supplier answers, compare three quotes, check the approved sample and decide what needs to happen before you order.\nCompare the cost of the same order\nPut the quotes side by side. Ask each factory to price the missing line items before deciding. Include one-time costs and any freight or import estimates you can reasonably establish for the same destination.\n| Illustrative first order for 200 pieces, in USD |  |  | \n|---|---|---|\n| Comparable item | Factory A | Factory B | \n|---|---|---|\n| Cost for 200 pieces | $840 | $940 | \n| Sampling and tooling | $220 | $90 | \n| Packaging | $80 | Included | \n| Comparable subtotal | $1,140 | $1,030 | \nFactory A quotes $4.20 per piece and Factory B quotes $4.70. Factory B is $110 lower at this stage. Freight, tax and duty are still open in both quotes.\nMake the sample review count\nUse the approved drawing and a physical finish reference. Record the sample revision, then inspect the parts a buyer will see and handle. Compare dimensions with the agreed tolerance, check joins and settings, and open and close any moving parts. Photograph observations against the relevant reference.\n- Record required fixes next to a photo and the affected measurement or detail.\n- Agree who keeps the approved sample and how its revision is identified in the order.\n- Ask for a redacted example of the inspection record your order would receive.\n- Ask for product-specific evidence for any material or performance claims you plan to make.\nA sample can be approved for appearance while packaging or documentation is still open. Label the scope of the approval in writing.\nDecide what must be resolved before ordering\nFor each supplier, mark the brief, quote, sample and inspection plan as documented, needs follow-up or missing. Give every open item an owner and a date. Treat unresolved material requirements, the lack of an approved reference and an unclear defect remedy as reasons to pause the order.\nOne simple test is to hand the quote and sample notes to a colleague. They should be able to tell which revision to order, what is included, and who fixes any issue without reconstructing a message thread.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "https://petrajewelryfactory.com/private-label/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/quality-control/",
+        "/resources/",
+        "/resources/jewelry-manufacturing-brief/",
+        "/resources/stainless-steel-repeat-orders/",
+        "/resources/stainless-steel-vs-silver/"
       ]
     },
     {
@@ -590,6 +796,7 @@
       "issues": [],
       "incoming_links": [
         "/stainless-steel-jewelry-manufacturer/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/quality-control/",
         "/resources/",
         "/resources/jewelry-development-record/",
@@ -597,7 +804,6 @@
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
@@ -824,7 +1030,9 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/quality-control/",
         "/resources/jewelry-development-record/",
@@ -834,9 +1042,7 @@
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/contact/",
         "/resources/stainless-steel-sample-approval/",
@@ -933,11 +1139,11 @@
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/",
         "/resources/jewelry-manufacturing-brief/",
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-repeat-orders/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/resources/stainless-steel-sample-approval/"
       ]
     },
@@ -1025,12 +1231,12 @@
       "issues": [],
       "incoming_links": [
         "/stainless-steel-jewelry-manufacturer/",
+        "/contract-manufacturing/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/resources/",
         "/resources/jewelry-development-record/",
         "/resources/stainless-steel-material-specification/",
-        "/contract-manufacturing/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
         "/silver-jewelry-manufacturer/",
@@ -1483,114 +1689,6 @@
       ]
     },
     {
-      "url": "https://petrajewelryfactory.com/contract-manufacturing/",
-      "path": "/contract-manufacturing/",
-      "final_url": "https://petrajewelryfactory.com/contract-manufacturing/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "Custom & OEM Jewelry Manufacturing | Petra Jewelry",
-      "description": "Bring your jewelry designs to Petra for CAD development, sampling and manufacturing. Stainless steel first, with silver and brass options available.",
-      "canonical": "https://petrajewelryfactory.com/contract-manufacturing/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "Custom & OEM Jewelry Manufacturing"
-        },
-        {
-          "level": "h2",
-          "text": "Start with what matters to the design"
-        },
-        {
-          "level": "h2",
-          "text": "Development and manufacturing support"
-        },
-        {
-          "level": "h3",
-          "text": "CAD and sampling"
-        },
-        {
-          "level": "h3",
-          "text": "Materials and finishing"
-        },
-        {
-          "level": "h3",
-          "text": "Production, inspection and packaging"
-        },
-        {
-          "level": "h2",
-          "text": "From your brief to a production plan"
-        },
-        {
-          "level": "h2",
-          "text": "Improving an existing piece"
-        },
-        {
-          "level": "h2",
-          "text": "Your first enquiry"
-        },
-        {
-          "level": "h2",
-          "text": "Original design or an existing collection style?"
-        },
-        {
-          "level": "h2",
-          "text": "Build a clearer manufacturing brief."
-        },
-        {
-          "level": "h2",
-          "text": "Let’s review your design"
-        }
-      ],
-      "word_count": 668,
-      "robots": [
-        "",
-        "index,follow,max-image-preview:large"
-      ],
-      "schema_types": [
-        "Organization",
-        "WebPage",
-        "WebSite"
-      ],
-      "schema_hash": "09179a3cef36003b1ca0103576c5d3200e1f55d89f3ca509f51f36b2b8a56273",
-      "schema_errors": 0,
-      "text": "Bring your design to Petra and develop it into a piece ready for production. Our custom and OEM jewelry manufacturing service starts with your brief, whether that is a sketch, CAD drawing or a design you want to improve.\nWe focus on stainless steel jewelry, with silver and brass options available. Our services connect design development, sampling, manufacturing, quality control and packaging around the requirements of your project.\nA useful brief tells us both what the piece should look like and which details must be preserved. Share the overall shape, dimensions, construction, finish and branding requirements. If a detail is central to the design, call it out rather than leaving it to interpretation.\nFor a ring, this could be the profile and engraved motif. For a pendant, it might be the proportions and how it connects to the chain. For a bracelet or earring, fastening and movement may be as important as appearance.\nSend the information you already have. Our development services include CAD design, sampling and material sourcing, so a finished technical drawing is not required for the first conversation.\nDevelopment and manufacturing support\nCAD and sampling\nWe review your brief and the development work needed to take it into sampling. The sample gives you a physical piece to examine against the intended design, finish and construction.\nWhen you review it, identify the detail you are commenting on and the change you want. Marked images and concise notes help make the discussion specific.\nMaterials and finishing\nTell us your preferred metal and the finish you want to achieve. We’ll review the options for the design, including the surface treatment and any engraving or laser details.\nWhere colour or texture is important, include a reference. If you are comparing materials, explain the design and commercial priorities so the options can be considered in context.\nProduction, inspection and packaging\nPetra’s services include stone setting, polishing, quality control and packaging. Casting and plating are managed and inspected by our team.\nInclude any specific inspection or documentation requirements in your brief. Custom packaging, assembly and labeling can also be considered as part of the project scope.\nFrom your brief to a production plan\n- Share the design. Send drawings or references, the intended material and finish, and quantities per style.\n- Review the manufacturing options. We assess the design and discuss the proposed materials, construction and development work.\n- Receive a quote and timeline. Review the project scope and the route to sampling.\n- Review the sample. Examine the physical piece and communicate any required changes before production.\nSamples usually take 30 calendar days. Production takes 30–35 calendar days. Our MOQ is 200 units per style, one colour.\nImproving an existing piece\nYou can also approach Petra with a product that is already being made elsewhere. Explain what you want to improve and provide the references or specifications available to you.\nKeep the problem concrete: a design detail to refine, a finish to review, a component to reconsider or a second manufacturing option to assess. We’ll review the brief and discuss the work it would involve.\nYour first enquiry\nThe following information helps us understand the project:\nInclude\nWhy it helps\nSketch, CAD file or design reference\nShows the design direction and level of development\nMaterial and finish\nDefines the options you want reviewed\nKey dimensions and construction details\nIdentifies features that matter to the piece\nQuantity per style and colour\nEstablishes the requested production scope\nBranding and packaging requirements\nKeeps the product and presentation in the same brief\nTarget date and price, where available\nGives the proposal commercial context\nOriginal design or an existing collection style?\nUse the custom and OEM route when your own design needs development. If you prefer to begin with a Petra collection style and adapt its material, finish, branding or packaging, explore our private-label service.\nSend your brief and tell us which decisions are already made and which options you want to explore. We’ll review the manufacturing requirements and prepare the next step toward sampling.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/services/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/",
-        "/stainless-steel-jewelry-manufacturer/",
-        "/catalog/",
-        "/how-it-works/",
-        "/private-label/",
-        "/quality-control/",
-        "/resources/",
-        "/sustainability/",
-        "/team/",
-        "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
-      ]
-    },
-    {
       "url": "https://petrajewelryfactory.com/services/",
       "path": "/services/",
       "final_url": "https://petrajewelryfactory.com/services/",
@@ -1680,112 +1778,14 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
         "/private-label/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/about/",
         "/contact/",
         "/collections/"
-      ]
-    },
-    {
-      "url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-      "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-      "final_url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "How to Evaluate a Jewelry Manufacturer: 10 Questions | Petra Jewelry",
-      "description": "Use ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.",
-      "canonical": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "How to evaluate a jewelry manufacturer"
-        },
-        {
-          "level": "h2",
-          "text": "Send the same brief to each factory"
-        },
-        {
-          "level": "h2",
-          "text": "Ask these ten questions on the call"
-        },
-        {
-          "level": "h2",
-          "text": "Jewelry Factory Buyer Workbook"
-        },
-        {
-          "level": "h2",
-          "text": "Compare the cost of the same order"
-        },
-        {
-          "level": "h2",
-          "text": "Make the sample review count"
-        },
-        {
-          "level": "h2",
-          "text": "Decide what must be resolved before ordering"
-        },
-        {
-          "level": "h2",
-          "text": "Related guides"
-        },
-        {
-          "level": "h3",
-          "text": "Copy a manufacturing brief"
-        },
-        {
-          "level": "h3",
-          "text": "Approve a stainless steel sample"
-        },
-        {
-          "level": "h3",
-          "text": "Track drawings, samples and decisions"
-        }
-      ],
-      "word_count": 794,
-      "robots": [
-        "",
-        "index,follow,max-image-preview:large"
-      ],
-      "schema_types": [
-        "Article",
-        "BreadcrumbList",
-        "ListItem",
-        "Organization",
-        "WebSite"
-      ],
-      "schema_hash": "c02232ddeaa4b2a32e877cbc7b6d8d8b80d1115a611ee13da9b180ff86a3b2df",
-      "schema_errors": 0,
-      "text": "How to evaluate a jewelry manufacturer\nUse ten factory interview questions, a sample checklist and a like-for-like quote comparison to evaluate a jewelry manufacturing partner.\nGet the buyer workbook ↓\nSend the same brief to each factory\nChoose one representative style. Send its drawing or reference photos, dimensions, requested material and finish, quantity by size and colour, packaging and target delivery date. Mark each requirement as fixed or open. Ask for an itemised quote and a sample plan against that same version of the brief.\nFor example, tell every factory whether “200 rings” means 200 of one colour across four sizes or 200 in each size. Confirm how they split that quantity before comparing unit prices.\nStart with the copyable manufacturing brief if your specs are still in email or chat.\nAsk these ten questions on the call\n- Who makes each part of this style? Ask who handles CAD, forming or casting, finishing, stone setting, assembly and inspection. Get the name of the person accountable for work done by partners.\n- What is the proposed material for each component? Include posts, clasps, solder or other relevant parts. Ask what documentation can be linked to your item or batch.\n- How will you match the finish? Check which physical sample or finish reference controls colour, texture and coverage. Discuss how the agreed finish will be checked on curved and hidden surfaces.\n- What does a sample cost and what does that cover? Ask about CAD, tooling, revision rounds, courier charges and the price of an additional round.\n- How does the minimum order apply? Get it in writing for each style, finish, colour and size split. Ask whether reorders have different minimums.\n- What is included in the unit price? Confirm logos, inserts, packaging and inspection. Record currency, payment terms, quote validity and who pays for shipping.\n- When does each lead time start? Separate CAD, sampling, revisions, production, inspection and transit. Ask which milestones depend on your approval or payment.\n- How will bulk pieces be checked against my approved sample? Ask which dimensions, finish and functions are checked, who signs off and what evidence you receive before shipment.\n- What happens if bulk pieces miss the agreed requirements? Agree how to report issues, the response window, the remedy and who pays for rework or replacement shipping.\n- Who can reuse the design, CAD or tooling? For original work, get ownership, storage and release terms in writing before paying for tooling.\nJewelry Factory Buyer Workbook\nTake six fillable pages to your next call. Record supplier answers, compare three quotes, check the approved sample and decide what needs to happen before you order.\nCompare the cost of the same order\nPut the quotes side by side. Ask each factory to price the missing line items before deciding. Include one-time costs and any freight or import estimates you can reasonably establish for the same destination.\n| Illustrative first order for 200 pieces, in USD |  |  | \n|---|---|---|\n| Comparable item | Factory A | Factory B | \n|---|---|---|\n| Cost for 200 pieces | $840 | $940 | \n| Sampling and tooling | $220 | $90 | \n| Packaging | $80 | Included | \n| Comparable subtotal | $1,140 | $1,030 | \nFactory A quotes $4.20 per piece and Factory B quotes $4.70. Factory B is $110 lower at this stage. Freight, tax and duty are still open in both quotes.\nMake the sample review count\nUse the approved drawing and a physical finish reference. Record the sample revision, then inspect the parts a buyer will see and handle. Compare dimensions with the agreed tolerance, check joins and settings, and open and close any moving parts. Photograph observations against the relevant reference.\n- Record required fixes next to a photo and the affected measurement or detail.\n- Agree who keeps the approved sample and how its revision is identified in the order.\n- Ask for a redacted example of the inspection record your order would receive.\n- Ask for product-specific evidence for any material or performance claims you plan to make.\nA sample can be approved for appearance while packaging or documentation is still open. Label the scope of the approval in writing.\nDecide what must be resolved before ordering\nFor each supplier, mark the brief, quote, sample and inspection plan as documented, needs follow-up or missing. Give every open item an owner and a date. Treat unresolved material requirements, the lack of an approved reference and an unclear defect remedy as reasons to pause the order.\nOne simple test is to hand the quote and sample notes to a colleague. They should be able to tell which revision to order, what is included, and who fixes any issue without reconstructing a message thread.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-        "https://petrajewelryfactory.com/private-label/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-        "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-        "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-        "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/quality-control/",
-        "/resources/",
-        "/resources/jewelry-manufacturing-brief/",
-        "/resources/stainless-steel-repeat-orders/",
-        "/resources/stainless-steel-vs-silver/"
       ]
     },
     {
@@ -1876,11 +1876,11 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
         "/private-label/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
         "/contact/",
         "/collections/"
@@ -1957,7 +1957,9 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
@@ -1968,9 +1970,7 @@
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
@@ -2067,12 +2067,12 @@
       "issues": [],
       "incoming_links": [
         "/stainless-steel-jewelry-manufacturer/",
+        "/contract-manufacturing/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/quality-control/",
         "/resources/",
         "/resources/jewelry-development-record/",
         "/resources/stainless-steel-repeat-orders/",
-        "/contract-manufacturing/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/stainless-steel-jewelry-manufacturer/rings/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
         "/resources/jewelry-finish-review/"
@@ -2790,7 +2790,9 @@
         "/",
         "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/contract-manufacturing/",
         "/how-it-works/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
@@ -2801,9 +2803,7 @@
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
         "/team/",
-        "/contract-manufacturing/",
         "/services/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
         "/about/",
         "/contact/",
         "/resources/stainless-steel-sample-approval/",
@@ -2817,6 +2817,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-02T06:15:05.806894+00:00",
+  "generated_at": "2026-12-03T10:47:08.679683+00:00",
   "warnings": []
 }

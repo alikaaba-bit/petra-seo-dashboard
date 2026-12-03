@@ -1,44 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T06:16:09.402974+00:00",
+  "generated_at": "2026-12-03T10:48:11.780891+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-01",
-    "end": "2026-11-28",
+    "start": "2026-11-03",
+    "end": "2026-11-30",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-04",
-    "end": "2026-10-31",
+    "start": "2026-10-06",
+    "end": "2026-11-02",
     "days": 28
   },
   "overall": {
-    "clicks": 4,
-    "impressions": 95,
-    "ctr": 4.211,
-    "position": 20.91
+    "clicks": 6,
+    "impressions": 115,
+    "ctr": 5.217,
+    "position": 20.84
   },
   "previous_overall": {
-    "clicks": 9,
-    "impressions": 92,
-    "ctr": 9.783,
-    "position": 14.3
+    "clicks": 8,
+    "impressions": 90,
+    "ctr": 8.889,
+    "position": 14.36
   },
   "daily": [
-    {
-      "date": "2026-11-01",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 10.0
-    },
-    {
-      "date": "2026-11-02",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 3.0
-    },
     {
       "date": "2026-11-03",
       "clicks": 0,
@@ -220,6 +206,20 @@
       "impressions": 4,
       "ctr": 0.0,
       "position": 8.25
+    },
+    {
+      "date": "2026-11-29",
+      "clicks": 2,
+      "impressions": 11,
+      "ctr": 18.182,
+      "position": 11.73
+    },
+    {
+      "date": "2026-11-30",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0.0,
+      "position": 24.83
     }
   ],
   "pages": [
@@ -343,11 +343,11 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/about/",
           "/contact/",
           "/collections/"
@@ -398,15 +398,15 @@
       "path": "/#/services",
       "current": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 1.0
-      },
-      "previous": {
-        "clicks": 0,
         "impressions": 0,
         "ctr": 0,
         "position": null
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 1.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -446,15 +446,15 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 15,
         "ctr": 0.0,
-        "position": 28.15
+        "position": 24.6
       },
       "previous": {
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 14,
         "ctr": 0.0,
-        "position": 3.33
+        "position": 3.43
       },
       "queries": [
         {
@@ -598,6 +598,7 @@
         "issues": [],
         "incoming_links": [
           "/stainless-steel-jewelry-manufacturer/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/quality-control/",
           "/resources/",
           "/resources/jewelry-development-record/",
@@ -605,7 +606,6 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
           "/stainless-steel-jewelry-manufacturer/rings/",
@@ -675,9 +675,9 @@
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 5,
+        "ctr": 0.0,
+        "position": 44.4
       },
       "previous": {
         "clicks": 0,
@@ -685,7 +685,24 @@
         "ctr": 0.0,
         "position": 23.0
       },
-      "queries": [],
+      "queries": [
+        {
+          "query": "contract jewelry manufacturing",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 26.0,
+          "branded": false
+        },
+        {
+          "query": "draper utah jewelry manufacturers",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 59.0,
+          "branded": false
+        }
+      ],
       "topic": "Contract jewelry manufacturing",
       "intent": "commercial",
       "business_value": 3,
@@ -820,7 +837,10 @@
         "status": "planning",
         "suggested_title": null,
         "suggested_h1": null,
-        "query_review": [],
+        "query_review": [
+          "contract jewelry manufacturing",
+          "draper utah jewelry manufacturers"
+        ],
         "buyer_questions": [
           "Minimum order by design/material",
           "Sample approval process and timing",
@@ -838,9 +858,9 @@
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 2,
+        "ctr": 0.0,
+        "position": 7.0
       },
       "previous": {
         "clicks": 0,
@@ -1127,12 +1147,12 @@
         "issues": [],
         "incoming_links": [
           "/stainless-steel-jewelry-manufacturer/",
+          "/contract-manufacturing/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/resources/",
           "/resources/jewelry-development-record/",
           "/resources/stainless-steel-material-specification/",
-          "/contract-manufacturing/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/stainless-steel-jewelry-manufacturer/rings/",
           "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
           "/silver-jewelry-manufacturer/",
@@ -1358,9 +1378,9 @@
       "path": "/stainless-steel-jewelry-manufacturer/",
       "current": {
         "clicks": 1,
-        "impressions": 3,
-        "ctr": 33.333,
-        "position": 4.0
+        "impressions": 5,
+        "ctr": 20.0,
+        "position": 4.4
       },
       "previous": {
         "clicks": 0,
@@ -1487,6 +1507,8 @@
         "issues": [],
         "incoming_links": [
           "/",
+          "/contract-manufacturing/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/quality-control/",
           "/resources/",
@@ -1495,8 +1517,6 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/contract-manufacturing/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
           "/stainless-steel-jewelry-manufacturer/rings/",
@@ -2091,32 +2111,32 @@
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
-        "clicks": 3,
-        "impressions": 52,
-        "ctr": 5.769,
-        "position": 8.35
+        "clicks": 5,
+        "impressions": 62,
+        "ctr": 8.065,
+        "position": 8.34
       },
       "previous": {
-        "clicks": 9,
+        "clicks": 8,
         "impressions": 75,
-        "ctr": 12.0,
-        "position": 11.71
+        "ctr": 10.667,
+        "position": 11.61
       },
       "queries": [
         {
-          "query": "petra jewellery",
+          "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr": 0.0,
-          "position": 11.0,
+          "position": 8.17,
           "branded": true
         },
         {
-          "query": "petra jewelry",
+          "query": "petra jewellery",
           "clicks": 0,
           "impressions": 4,
           "ctr": 0.0,
-          "position": 7.75,
+          "position": 12.5,
           "branded": true
         },
         {
@@ -2296,7 +2316,9 @@
         "incoming_links": [
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/quality-control/",
           "/resources/",
@@ -2307,9 +2329,7 @@
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/about/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
@@ -2324,7 +2344,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": -6,
+      "click_change": -3,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2344,15 +2364,15 @@
       "path": "/#/about",
       "current": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 1.0
-      },
-      "previous": {
-        "clicks": 0,
         "impressions": 0,
         "ctr": 0,
         "position": null
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 1.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2385,15 +2405,15 @@
       "path": "/#/home:collection",
       "current": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 1.0
-      },
-      "previous": {
-        "clicks": 0,
         "impressions": 0,
         "ctr": 0,
         "position": null
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 1.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2426,15 +2446,15 @@
       "path": "/#/team",
       "current": {
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 1.0
-      },
-      "previous": {
-        "clicks": 0,
         "impressions": 0,
         "ctr": 0,
         "position": null
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 1.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2473,9 +2493,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 11,
         "ctr": 0.0,
-        "position": 16.21
+        "position": 18.91
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2578,11 +2598,11 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
           "/contact/",
           "/collections/"
@@ -2638,9 +2658,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0.0,
-        "position": 3.0
+        "position": 2.5
       },
       "previous": {
         "clicks": 0,
@@ -2991,7 +3011,9 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/quality-control/",
           "/resources/",
@@ -3002,9 +3024,7 @@
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/about/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
@@ -3132,7 +3152,9 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/quality-control/",
           "/resources/",
@@ -3143,9 +3165,7 @@
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/about/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
@@ -3220,9 +3240,9 @@
       "path": "/how-it-works/",
       "current": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 8,
         "ctr": 0.0,
-        "position": 11.5
+        "position": 9.88
       },
       "previous": {
         "clicks": 0,
@@ -3348,11 +3368,11 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/private-label/",
           "/quality-control/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
           "/about/",
           "/contact/",
@@ -3534,9 +3554,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 9,
         "ctr": 0.0,
-        "position": 58.5
+        "position": 52.56
       },
       "previous": {
         "clicks": 0,
@@ -3694,7 +3714,9 @@
           "/",
           "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/contract-manufacturing/",
           "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/private-label/",
           "/quality-control/",
           "/resources/jewelry-development-record/",
@@ -3704,9 +3726,7 @@
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
           "/team/",
-          "/contract-manufacturing/",
           "/services/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/about/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
@@ -3741,9 +3761,9 @@
       "path": "/resources/jewelry-development-record/",
       "current": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0.0,
-        "position": 26.0
+        "position": 33.67
       },
       "previous": {
         "clicks": 0,
@@ -3753,19 +3773,19 @@
       },
       "queries": [
         {
+          "query": "jewelry concept development draper",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0.0,
+          "position": 47.0,
+          "branded": false
+        },
+        {
           "query": "collaborative jewelry design process draper",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0.0,
           "position": 7.0,
-          "branded": false
-        },
-        {
-          "query": "jewelry concept development draper",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 45.0,
           "branded": false
         }
       ],
@@ -3864,11 +3884,11 @@
         "fragment_links": [],
         "issues": [],
         "incoming_links": [
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/resources/",
           "/resources/jewelry-manufacturing-brief/",
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-repeat-orders/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/resources/stainless-steel-sample-approval/"
         ]
       },
@@ -3879,8 +3899,8 @@
         "suggested_title": null,
         "suggested_h1": null,
         "query_review": [
-          "collaborative jewelry design process draper",
-          "jewelry concept development draper"
+          "jewelry concept development draper",
+          "collaborative jewelry design process draper"
         ],
         "buyer_questions": [
           "Answer the actual query intent",
@@ -3889,32 +3909,32 @@
         ],
         "internal_links": [
           {
+            "source": "/",
+            "target": "/resources/jewelry-development-record/",
+            "anchor": "jewelry concept development draper",
+            "reason": "Shared terms: concept, development",
+            "overlap": 2
+          },
+          {
             "source": "/services/",
             "target": "/resources/jewelry-development-record/",
-            "anchor": "collaborative jewelry design process draper",
-            "reason": "Shared terms: design, process",
-            "overlap": 2
+            "anchor": "jewelry concept development draper",
+            "reason": "Shared terms: development",
+            "overlap": 1
           },
           {
-            "source": "/stainless-steel-jewelry-manufacturer/",
+            "source": "/private-label/",
             "target": "/resources/jewelry-development-record/",
-            "anchor": "collaborative jewelry design process draper",
-            "reason": "Shared terms: design, process",
-            "overlap": 2
+            "anchor": "jewelry concept development draper",
+            "reason": "Shared terms: development",
+            "overlap": 1
           },
           {
-            "source": "/stainless-steel-jewelry-manufacturer/rings/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/jewelry-development-record/",
-            "anchor": "collaborative jewelry design process draper",
-            "reason": "Shared terms: design, process",
-            "overlap": 2
-          },
-          {
-            "source": "/about/",
-            "target": "/resources/jewelry-development-record/",
-            "anchor": "collaborative jewelry design process draper",
-            "reason": "Shared terms: design, process",
-            "overlap": 2
+            "anchor": "jewelry concept development draper",
+            "reason": "Shared terms: development",
+            "overlap": 1
           }
         ],
         "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
@@ -4572,9 +4592,9 @@
       "path": "/resources/stainless-steel-repeat-orders/",
       "current": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0.0,
-        "position": 41.67
+        "position": 31.75
       },
       "previous": {
         "clicks": 0,
@@ -4842,12 +4862,12 @@
         "issues": [],
         "incoming_links": [
           "/stainless-steel-jewelry-manufacturer/",
+          "/contract-manufacturing/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/quality-control/",
           "/resources/",
           "/resources/jewelry-development-record/",
           "/resources/stainless-steel-repeat-orders/",
-          "/contract-manufacturing/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
           "/stainless-steel-jewelry-manufacturer/rings/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
           "/resources/jewelry-finish-review/"
@@ -5199,9 +5219,9 @@
       "path": "/team/",
       "current": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 8,
         "ctr": 0.0,
-        "position": 6.6
+        "position": 9.88
       },
       "previous": {
         "clicks": 0,
@@ -5209,7 +5229,16 @@
         "ctr": 0,
         "position": null
       },
-      "queries": [],
+      "queries": [
+        {
+          "query": "petra bijoux capua",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 36.0,
+          "branded": true
+        }
+      ],
       "topic": "Unassigned",
       "intent": "Needs review",
       "business_value": 1,
@@ -5537,26 +5566,34 @@
     {
       "query": "contract jewelry manufacturing",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 50.0,
+      "position": 38.0,
       "branded": false
     },
     {
       "query": "draper utah jewelry manufacturers",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 76.0,
+      "position": 67.5,
       "branded": false
     },
     {
       "query": "jewelry concept development draper",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 47.0,
+      "branded": false
+    },
+    {
+      "query": "petra bijoux capua",
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 45.0,
-      "branded": false
+      "position": 36.0,
+      "branded": true
     },
     {
       "query": "petra jewelers",
@@ -5569,17 +5606,17 @@
     {
       "query": "petra jewellery",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 11.0,
+      "position": 12.5,
       "branded": true
     },
     {
       "query": "petra jewelry",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 7.75,
+      "position": 8.17,
       "branded": true
     },
     {
@@ -5857,7 +5894,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-02T06:15:05.806894+00:00",
+  "content_generated_at": "2026-12-03T10:47:08.679683+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5870,12 +5907,12 @@
     "Priority scores organize review work; they do not forecast traffic gains."
   ],
   "overall_metrics": {
-    "total_clicks": 4,
-    "total_impressions": 95,
-    "avg_ctr": 4.211,
-    "avg_position": 20.91,
-    "period_start": "2026-11-01",
-    "period_end": "2026-11-28"
+    "total_clicks": 6,
+    "total_impressions": 115,
+    "avg_ctr": 5.217,
+    "avg_position": 20.84,
+    "period_start": "2026-11-03",
+    "period_end": "2026-11-30"
   },
   "top_pages": [
     {
@@ -5888,30 +5925,30 @@
     {
       "page": "/#/services",
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
     },
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 15,
       "ctr": 0.0,
-      "position": 28.15
+      "position": 24.6
     },
     {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 5,
+      "ctr": 0.0,
+      "position": 44.4
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 2,
+      "ctr": 0.0,
+      "position": 7.0
     },
     {
       "page": "/resources/jewelry-manufacturing-brief/",
@@ -5930,9 +5967,9 @@
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
       "clicks": 1,
-      "impressions": 3,
-      "ctr": 33.333,
-      "position": 4.0
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 4.4
     },
     {
       "page": "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -5971,31 +6008,31 @@
     },
     {
       "page": "/",
-      "clicks": 3,
-      "impressions": 52,
-      "ctr": 5.769,
-      "position": 8.35
+      "clicks": 5,
+      "impressions": 62,
+      "ctr": 8.065,
+      "position": 8.34
     },
     {
       "page": "/#/about",
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
     },
     {
       "page": "/#/home:collection",
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
     },
     {
       "page": "/#/team",
       "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 1.0
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
     },
     {
       "page": "/about/",
@@ -6007,9 +6044,9 @@
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 3.0
+      "position": 2.5
     },
     {
       "page": "/category/uncategorized/page/2/",
@@ -6042,9 +6079,9 @@
     {
       "page": "/how-it-works/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 11.5
+      "position": 9.88
     },
     {
       "page": "/quality-control/",
@@ -6056,16 +6093,16 @@
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 58.5
+      "position": 52.56
     },
     {
       "page": "/resources/jewelry-development-record/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 26.0
+      "position": 33.67
     },
     {
       "page": "/resources/jewelry-finish-review/",
@@ -6098,9 +6135,9 @@
     {
       "page": "/resources/stainless-steel-repeat-orders/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 41.67
+      "position": 31.75
     },
     {
       "page": "/resources/stainless-steel-sample-approval/",
@@ -6126,9 +6163,9 @@
     {
       "page": "/team/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 6.6
+      "position": 9.88
     }
   ]
 }

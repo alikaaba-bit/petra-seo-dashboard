@@ -147,6 +147,7 @@
       "issues": [],
       "incoming_links": [
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
@@ -160,7 +161,6 @@
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -302,6 +302,94 @@
       ]
     },
     {
+      "url": "https://petrajewelryfactory.com/team/",
+      "path": "/team/",
+      "final_url": "https://petrajewelryfactory.com/team/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "Meet the Petra Jewelry Team | Petra Jewelry",
+      "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
+      "canonical": "https://petrajewelryfactory.com/team/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "A name behind every piece."
+        },
+        {
+          "level": "h2",
+          "text": "Meet our leadership"
+        },
+        {
+          "level": "h2",
+          "text": "We started on your side of the table."
+        },
+        {
+          "level": "h2",
+          "text": "One team. One standard."
+        },
+        {
+          "level": "h3",
+          "text": "We know what it means to trust someone with an idea."
+        },
+        {
+          "level": "h3",
+          "text": "The same bar for every piece, no matter who signs it off."
+        },
+        {
+          "level": "h3",
+          "text": "Your project has a name, a desk, and a phone number."
+        },
+        {
+          "level": "h2",
+          "text": "Let’s make what’s next"
+        },
+        {
+          "level": "h2",
+          "text": "Inside Petra."
+        }
+      ],
+      "word_count": 192,
+      "robots": [
+        ""
+      ],
+      "schema_types": [
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
+      "schema_errors": 0,
+      "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/about/",
+        "https://petrajewelryfactory.com/catalog/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/sustainability/",
+        "https://petrajewelryfactory.com/team/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/contact/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/",
+        "/catalog/",
+        "/how-it-works/",
+        "/sustainability/",
+        "/services/",
+        "/about/",
+        "/contact/",
+        "/collections/"
+      ]
+    },
+    {
       "url": "https://petrajewelryfactory.com/catalog/",
       "path": "/catalog/",
       "final_url": "https://petrajewelryfactory.com/catalog/",
@@ -378,9 +466,9 @@
       "issues": [],
       "incoming_links": [
         "/",
+        "/team/",
         "/how-it-works/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -482,13 +570,13 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/how-it-works/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -590,12 +678,12 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/private-label/",
         "/quality-control/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -1029,6 +1117,7 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
@@ -1041,7 +1130,6 @@
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -1591,97 +1679,9 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/catalog/",
-        "/how-it-works/",
         "/team/",
-        "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
-      ]
-    },
-    {
-      "url": "https://petrajewelryfactory.com/team/",
-      "path": "/team/",
-      "final_url": "https://petrajewelryfactory.com/team/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "Meet the Petra Jewelry Team | Petra Jewelry",
-      "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
-      "canonical": "https://petrajewelryfactory.com/team/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "A name behind every piece."
-        },
-        {
-          "level": "h2",
-          "text": "Meet our leadership"
-        },
-        {
-          "level": "h2",
-          "text": "We started on your side of the table."
-        },
-        {
-          "level": "h2",
-          "text": "One team. One standard."
-        },
-        {
-          "level": "h3",
-          "text": "We know what it means to trust someone with an idea."
-        },
-        {
-          "level": "h3",
-          "text": "The same bar for every piece, no matter who signs it off."
-        },
-        {
-          "level": "h3",
-          "text": "Your project has a name, a desk, and a phone number."
-        },
-        {
-          "level": "h2",
-          "text": "Let’s make what’s next"
-        },
-        {
-          "level": "h2",
-          "text": "Inside Petra."
-        }
-      ],
-      "word_count": 192,
-      "robots": [
-        ""
-      ],
-      "schema_types": [
-        "Organization",
-        "WebPage",
-        "WebSite"
-      ],
-      "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
-      "schema_errors": 0,
-      "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
-        "https://petrajewelryfactory.com/catalog/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/services/",
-        "https://petrajewelryfactory.com/sustainability/",
-        "https://petrajewelryfactory.com/team/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/contact/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/",
         "/catalog/",
         "/how-it-works/",
-        "/sustainability/",
         "/services/",
         "/about/",
         "/contact/",
@@ -1777,12 +1777,12 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/private-label/",
         "/sustainability/",
-        "/team/",
         "/about/",
         "/contact/",
         "/collections/"
@@ -1875,12 +1875,12 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/private-label/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/contact/",
         "/collections/"
@@ -1956,6 +1956,7 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
@@ -1969,7 +1970,6 @@
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/resources/stainless-steel-sample-approval/",
@@ -2789,6 +2789,7 @@
       "incoming_links": [
         "/",
         "/stainless-steel-jewelry-manufacturer/",
+        "/team/",
         "/catalog/",
         "/contract-manufacturing/",
         "/how-it-works/",
@@ -2802,7 +2803,6 @@
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
         "/sustainability/",
-        "/team/",
         "/services/",
         "/about/",
         "/contact/",
@@ -2817,6 +2817,6 @@
       ]
     }
   ],
-  "generated_at": "2026-12-03T10:47:08.679683+00:00",
+  "generated_at": "2026-12-04T17:31:00.336061+00:00",
   "warnings": []
 }

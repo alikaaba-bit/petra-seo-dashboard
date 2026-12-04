@@ -4,8 +4,8 @@
 - Primary term **private label jewelry manufacturer**
 - Status **Held**
 - Exact route and canonical verified · Yes
-- Crawl evidence 2026-12-03T10:47:08.679683+00:00
-- Finalized page/query data through 2026-11-30
+- Crawl evidence 2026-12-04T17:31:00.336061+00:00
+- Finalized page/query data through 2026-12-01
 - Public proof categories documented 0 of 5
 - Confirmed draft fields manufacturing_summary, organization_name
 

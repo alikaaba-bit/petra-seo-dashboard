@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T10:48:11.780891+00:00",
+  "generated_at": "2026-12-04T17:32:03.768229+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-03",
-    "end": "2026-11-30",
+    "start": "2026-11-04",
+    "end": "2026-12-01",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-06",
-    "end": "2026-11-02",
+    "start": "2026-10-07",
+    "end": "2026-11-03",
     "days": 28
   },
   "overall": {
-    "clicks": 6,
-    "impressions": 115,
-    "ctr": 5.217,
-    "position": 20.84
+    "clicks": 8,
+    "impressions": 157,
+    "ctr": 5.096,
+    "position": 24.58
   },
   "previous_overall": {
-    "clicks": 8,
-    "impressions": 90,
-    "ctr": 8.889,
-    "position": 14.36
+    "clicks": 7,
+    "impressions": 89,
+    "ctr": 7.865,
+    "position": 14.4
   },
   "daily": [
-    {
-      "date": "2026-11-03",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 5.0
-    },
     {
       "date": "2026-11-04",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 12,
       "ctr": 0.0,
       "position": 24.83
+    },
+    {
+      "date": "2026-12-01",
+      "clicks": 2,
+      "impressions": 44,
+      "ctr": 4.545,
+      "position": 33.45
     }
   ],
   "pages": [
@@ -342,12 +342,12 @@
         "incoming_links": [
           "/",
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
           "/sustainability/",
-          "/team/",
           "/about/",
           "/contact/",
           "/collections/"
@@ -442,19 +442,202 @@
       }
     },
     {
+      "url": "https://petrajewelryfactory.com/contract-manufacturing/",
+      "path": "/contract-manufacturing/",
+      "current": {
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0.0,
+        "position": 37.17
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0.0,
+        "position": 23.0
+      },
+      "queries": [
+        {
+          "query": "contract jewelry manufacturing",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 26.0,
+          "branded": false
+        },
+        {
+          "query": "draper utah jewelry manufacturers",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 59.0,
+          "branded": false
+        }
+      ],
+      "topic": "Contract jewelry manufacturing",
+      "intent": "commercial",
+      "business_value": 3,
+      "priority_score": 31,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/contract-manufacturing/",
+        "path": "/contract-manufacturing/",
+        "final_url": "https://petrajewelryfactory.com/contract-manufacturing/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Custom & OEM Jewelry Manufacturing | Petra Jewelry",
+        "description": "Bring your jewelry designs to Petra for CAD development, sampling and manufacturing. Stainless steel first, with silver and brass options available.",
+        "canonical": "https://petrajewelryfactory.com/contract-manufacturing/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Custom & OEM Jewelry Manufacturing"
+          },
+          {
+            "level": "h2",
+            "text": "Start with what matters to the design"
+          },
+          {
+            "level": "h2",
+            "text": "Development and manufacturing support"
+          },
+          {
+            "level": "h3",
+            "text": "CAD and sampling"
+          },
+          {
+            "level": "h3",
+            "text": "Materials and finishing"
+          },
+          {
+            "level": "h3",
+            "text": "Production, inspection and packaging"
+          },
+          {
+            "level": "h2",
+            "text": "From your brief to a production plan"
+          },
+          {
+            "level": "h2",
+            "text": "Improving an existing piece"
+          },
+          {
+            "level": "h2",
+            "text": "Your first enquiry"
+          },
+          {
+            "level": "h2",
+            "text": "Original design or an existing collection style?"
+          },
+          {
+            "level": "h2",
+            "text": "Build a clearer manufacturing brief."
+          },
+          {
+            "level": "h2",
+            "text": "Let’s review your design"
+          }
+        ],
+        "word_count": 668,
+        "robots": [
+          "",
+          "index,follow,max-image-preview:large"
+        ],
+        "schema_types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ],
+        "schema_hash": "09179a3cef36003b1ca0103576c5d3200e1f55d89f3ca509f51f36b2b8a56273",
+        "schema_errors": 0,
+        "text": "Bring your design to Petra and develop it into a piece ready for production. Our custom and OEM jewelry manufacturing service starts with your brief, whether that is a sketch, CAD drawing or a design you want to improve.\nWe focus on stainless steel jewelry, with silver and brass options available. Our services connect design development, sampling, manufacturing, quality control and packaging around the requirements of your project.\nA useful brief tells us both what the piece should look like and which details must be preserved. Share the overall shape, dimensions, construction, finish and branding requirements. If a detail is central to the design, call it out rather than leaving it to interpretation.\nFor a ring, this could be the profile and engraved motif. For a pendant, it might be the proportions and how it connects to the chain. For a bracelet or earring, fastening and movement may be as important as appearance.\nSend the information you already have. Our development services include CAD design, sampling and material sourcing, so a finished technical drawing is not required for the first conversation.\nDevelopment and manufacturing support\nCAD and sampling\nWe review your brief and the development work needed to take it into sampling. The sample gives you a physical piece to examine against the intended design, finish and construction.\nWhen you review it, identify the detail you are commenting on and the change you want. Marked images and concise notes help make the discussion specific.\nMaterials and finishing\nTell us your preferred metal and the finish you want to achieve. We’ll review the options for the design, including the surface treatment and any engraving or laser details.\nWhere colour or texture is important, include a reference. If you are comparing materials, explain the design and commercial priorities so the options can be considered in context.\nProduction, inspection and packaging\nPetra’s services include stone setting, polishing, quality control and packaging. Casting and plating are managed and inspected by our team.\nInclude any specific inspection or documentation requirements in your brief. Custom packaging, assembly and labeling can also be considered as part of the project scope.\nFrom your brief to a production plan\n- Share the design. Send drawings or references, the intended material and finish, and quantities per style.\n- Review the manufacturing options. We assess the design and discuss the proposed materials, construction and development work.\n- Receive a quote and timeline. Review the project scope and the route to sampling.\n- Review the sample. Examine the physical piece and communicate any required changes before production.\nSamples usually take 30 calendar days. Production takes 30–35 calendar days. Our MOQ is 200 units per style, one colour.\nImproving an existing piece\nYou can also approach Petra with a product that is already being made elsewhere. Explain what you want to improve and provide the references or specifications available to you.\nKeep the problem concrete: a design detail to refine, a finish to review, a component to reconsider or a second manufacturing option to assess. We’ll review the brief and discuss the work it would involve.\nYour first enquiry\nThe following information helps us understand the project:\nInclude\nWhy it helps\nSketch, CAD file or design reference\nShows the design direction and level of development\nMaterial and finish\nDefines the options you want reviewed\nKey dimensions and construction details\nIdentifies features that matter to the piece\nQuantity per style and colour\nEstablishes the requested production scope\nBranding and packaging requirements\nKeeps the product and presentation in the same brief\nTarget date and price, where available\nGives the proposal commercial context\nOriginal design or an existing collection style?\nUse the custom and OEM route when your own design needs development. If you prefer to begin with a Petra collection style and adapt its material, finish, branding or packaging, explore our private-label service.\nSend your brief and tell us which decisions are already made and which options you want to explore. We’ll review the manufacturing requirements and prepare the next step toward sampling.",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/about/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-it-works/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+          "https://petrajewelryfactory.com/services/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
+          "/catalog/",
+          "/how-it-works/",
+          "/private-label/",
+          "/quality-control/",
+          "/resources/",
+          "/sustainability/",
+          "/services/",
+          "/about/",
+          "/contact/",
+          "/collections/"
+        ]
+      },
+      "index_status": "Submitted and indexed",
+      "click_change": 0,
+      "inspection": {
+        "verdict": "PASS",
+        "lastCrawlTime": "2026-11-28T10:00:01Z",
+        "googleCanonical": "https://petrajewelryfactory.com/contract-manufacturing/",
+        "userCanonical": "https://petrajewelryfactory.com/contract-manufacturing/",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED"
+      },
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [
+          "contract jewelry manufacturing",
+          "draper utah jewelry manufacturers"
+        ],
+        "buyer_questions": [
+          "Minimum order by design/material",
+          "Sample approval process and timing",
+          "Production lead time and what changes it",
+          "Quality checks supported by real evidence",
+          "Customization and packaging options",
+          "Clear next step to request a quote"
+        ],
+        "internal_links": [],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
       "url": "https://petrajewelryfactory.com/private-label/",
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 19,
         "ctr": 0.0,
-        "position": 24.6
+        "position": 24.79
       },
       "previous": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 13,
         "ctr": 0.0,
-        "position": 3.43
+        "position": 3.54
       },
       "queries": [
         {
@@ -463,6 +646,14 @@
           "impressions": 4,
           "ctr": 0.0,
           "position": 14.75,
+          "branded": false
+        },
+        {
+          "query": "private label ring manufacturer",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0.0,
+          "position": 47.0,
           "branded": false
         },
         {
@@ -479,14 +670,6 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 47.0,
-          "branded": false
-        },
-        {
-          "query": "private label ring manufacturer",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 46.0,
           "branded": false
         }
       ],
@@ -632,9 +815,9 @@
         "suggested_h1": null,
         "query_review": [
           "private label bangle manufacturer",
+          "private label ring manufacturer",
           "draper utah jewelry manufacturers",
-          "private label jewelry factory",
-          "private label ring manufacturer"
+          "private label jewelry factory"
         ],
         "buyer_questions": [
           "Minimum order by design/material",
@@ -671,196 +854,13 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/contract-manufacturing/",
-      "path": "/contract-manufacturing/",
-      "current": {
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0.0,
-        "position": 44.4
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0.0,
-        "position": 23.0
-      },
-      "queries": [
-        {
-          "query": "contract jewelry manufacturing",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 26.0,
-          "branded": false
-        },
-        {
-          "query": "draper utah jewelry manufacturers",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 59.0,
-          "branded": false
-        }
-      ],
-      "topic": "Contract jewelry manufacturing",
-      "intent": "commercial",
-      "business_value": 3,
-      "priority_score": 30,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/contract-manufacturing/",
-        "path": "/contract-manufacturing/",
-        "final_url": "https://petrajewelryfactory.com/contract-manufacturing/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Custom & OEM Jewelry Manufacturing | Petra Jewelry",
-        "description": "Bring your jewelry designs to Petra for CAD development, sampling and manufacturing. Stainless steel first, with silver and brass options available.",
-        "canonical": "https://petrajewelryfactory.com/contract-manufacturing/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "Custom & OEM Jewelry Manufacturing"
-          },
-          {
-            "level": "h2",
-            "text": "Start with what matters to the design"
-          },
-          {
-            "level": "h2",
-            "text": "Development and manufacturing support"
-          },
-          {
-            "level": "h3",
-            "text": "CAD and sampling"
-          },
-          {
-            "level": "h3",
-            "text": "Materials and finishing"
-          },
-          {
-            "level": "h3",
-            "text": "Production, inspection and packaging"
-          },
-          {
-            "level": "h2",
-            "text": "From your brief to a production plan"
-          },
-          {
-            "level": "h2",
-            "text": "Improving an existing piece"
-          },
-          {
-            "level": "h2",
-            "text": "Your first enquiry"
-          },
-          {
-            "level": "h2",
-            "text": "Original design or an existing collection style?"
-          },
-          {
-            "level": "h2",
-            "text": "Build a clearer manufacturing brief."
-          },
-          {
-            "level": "h2",
-            "text": "Let’s review your design"
-          }
-        ],
-        "word_count": 668,
-        "robots": [
-          "",
-          "index,follow,max-image-preview:large"
-        ],
-        "schema_types": [
-          "Organization",
-          "WebPage",
-          "WebSite"
-        ],
-        "schema_hash": "09179a3cef36003b1ca0103576c5d3200e1f55d89f3ca509f51f36b2b8a56273",
-        "schema_errors": 0,
-        "text": "Bring your design to Petra and develop it into a piece ready for production. Our custom and OEM jewelry manufacturing service starts with your brief, whether that is a sketch, CAD drawing or a design you want to improve.\nWe focus on stainless steel jewelry, with silver and brass options available. Our services connect design development, sampling, manufacturing, quality control and packaging around the requirements of your project.\nA useful brief tells us both what the piece should look like and which details must be preserved. Share the overall shape, dimensions, construction, finish and branding requirements. If a detail is central to the design, call it out rather than leaving it to interpretation.\nFor a ring, this could be the profile and engraved motif. For a pendant, it might be the proportions and how it connects to the chain. For a bracelet or earring, fastening and movement may be as important as appearance.\nSend the information you already have. Our development services include CAD design, sampling and material sourcing, so a finished technical drawing is not required for the first conversation.\nDevelopment and manufacturing support\nCAD and sampling\nWe review your brief and the development work needed to take it into sampling. The sample gives you a physical piece to examine against the intended design, finish and construction.\nWhen you review it, identify the detail you are commenting on and the change you want. Marked images and concise notes help make the discussion specific.\nMaterials and finishing\nTell us your preferred metal and the finish you want to achieve. We’ll review the options for the design, including the surface treatment and any engraving or laser details.\nWhere colour or texture is important, include a reference. If you are comparing materials, explain the design and commercial priorities so the options can be considered in context.\nProduction, inspection and packaging\nPetra’s services include stone setting, polishing, quality control and packaging. Casting and plating are managed and inspected by our team.\nInclude any specific inspection or documentation requirements in your brief. Custom packaging, assembly and labeling can also be considered as part of the project scope.\nFrom your brief to a production plan\n- Share the design. Send drawings or references, the intended material and finish, and quantities per style.\n- Review the manufacturing options. We assess the design and discuss the proposed materials, construction and development work.\n- Receive a quote and timeline. Review the project scope and the route to sampling.\n- Review the sample. Examine the physical piece and communicate any required changes before production.\nSamples usually take 30 calendar days. Production takes 30–35 calendar days. Our MOQ is 200 units per style, one colour.\nImproving an existing piece\nYou can also approach Petra with a product that is already being made elsewhere. Explain what you want to improve and provide the references or specifications available to you.\nKeep the problem concrete: a design detail to refine, a finish to review, a component to reconsider or a second manufacturing option to assess. We’ll review the brief and discuss the work it would involve.\nYour first enquiry\nThe following information helps us understand the project:\nInclude\nWhy it helps\nSketch, CAD file or design reference\nShows the design direction and level of development\nMaterial and finish\nDefines the options you want reviewed\nKey dimensions and construction details\nIdentifies features that matter to the piece\nQuantity per style and colour\nEstablishes the requested production scope\nBranding and packaging requirements\nKeeps the product and presentation in the same brief\nTarget date and price, where available\nGives the proposal commercial context\nOriginal design or an existing collection style?\nUse the custom and OEM route when your own design needs development. If you prefer to begin with a Petra collection style and adapt its material, finish, branding or packaging, explore our private-label service.\nSend your brief and tell us which decisions are already made and which options you want to explore. We’ll review the manufacturing requirements and prepare the next step toward sampling.",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/about/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-it-works/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-          "https://petrajewelryfactory.com/services/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-        ],
-        "body_links": [
-          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
-        ],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/stainless-steel-jewelry-manufacturer/",
-          "/catalog/",
-          "/how-it-works/",
-          "/private-label/",
-          "/quality-control/",
-          "/resources/",
-          "/sustainability/",
-          "/team/",
-          "/services/",
-          "/about/",
-          "/contact/",
-          "/collections/"
-        ]
-      },
-      "index_status": "Submitted and indexed",
-      "click_change": 0,
-      "inspection": {
-        "verdict": "PASS",
-        "lastCrawlTime": "2026-11-28T10:00:01Z",
-        "googleCanonical": "https://petrajewelryfactory.com/contract-manufacturing/",
-        "userCanonical": "https://petrajewelryfactory.com/contract-manufacturing/",
-        "robotsTxtState": "ALLOWED",
-        "indexingState": "INDEXING_ALLOWED"
-      },
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [
-          "contract jewelry manufacturing",
-          "draper utah jewelry manufacturers"
-        ],
-        "buyer_questions": [
-          "Minimum order by design/material",
-          "Sample approval process and timing",
-          "Production lead time and what changes it",
-          "Quality checks supported by real evidence",
-          "Customization and packaging options",
-          "Clear next step to request a quote"
-        ],
-        "internal_links": [],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 28,
         "ctr": 0.0,
-        "position": 7.0
+        "position": 26.04
       },
       "previous": {
         "clicks": 0,
@@ -872,7 +872,7 @@
       "topic": "Manufacturing partner quality checklist",
       "intent": "research",
       "business_value": 2,
-      "priority_score": 20,
+      "priority_score": 21,
       "confidence": "Low sample",
       "evidence": [
         "Limited search evidence"
@@ -1349,14 +1349,14 @@
             "overlap": 1
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/silver-jewelry-manufacturer/",
             "anchor": "/silver-jewelry-manufacturer/",
             "reason": "Shared terms: silver",
             "overlap": 1
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/silver-jewelry-manufacturer/",
             "anchor": "/silver-jewelry-manufacturer/",
             "reason": "Shared terms: silver",
@@ -1378,9 +1378,9 @@
       "path": "/stainless-steel-jewelry-manufacturer/",
       "current": {
         "clicks": 1,
-        "impressions": 5,
-        "ctr": 20.0,
-        "position": 4.4
+        "impressions": 8,
+        "ctr": 12.5,
+        "position": 28.25
       },
       "previous": {
         "clicks": 0,
@@ -1388,7 +1388,32 @@
         "ctr": 0,
         "position": null
       },
-      "queries": [],
+      "queries": [
+        {
+          "query": "custom stainless steel bridal jewelry set manufacturer",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 76.0,
+          "branded": false
+        },
+        {
+          "query": "custom stainless steel pearl jewelry set manufacturer",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 61.0,
+          "branded": false
+        },
+        {
+          "query": "custom stainless steel pearl necklace manufacturer",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 67.0,
+          "branded": false
+        }
+      ],
       "topic": "Unassigned",
       "intent": "Needs review",
       "business_value": 2,
@@ -1541,7 +1566,11 @@
         "status": "planning",
         "suggested_title": null,
         "suggested_h1": null,
-        "query_review": [],
+        "query_review": [
+          "custom stainless steel bridal jewelry set manufacturer",
+          "custom stainless steel pearl jewelry set manufacturer",
+          "custom stainless steel pearl necklace manufacturer"
+        ],
         "buyer_questions": [
           "Minimum order by design/material",
           "Sample approval process and timing",
@@ -1554,16 +1583,30 @@
           {
             "source": "/services/",
             "target": "/stainless-steel-jewelry-manufacturer/",
-            "anchor": "/stainless-steel-jewelry-manufacturer/",
-            "reason": "Shared terms: stainless, steel",
-            "overlap": 2
+            "anchor": "custom stainless steel bridal jewelry set manufacturer",
+            "reason": "Shared terms: custom, stainless, steel",
+            "overlap": 3
           },
           {
             "source": "/about/",
             "target": "/stainless-steel-jewelry-manufacturer/",
-            "anchor": "/stainless-steel-jewelry-manufacturer/",
+            "anchor": "custom stainless steel bridal jewelry set manufacturer",
             "reason": "Shared terms: stainless, steel",
             "overlap": 2
+          },
+          {
+            "source": "/catalog/",
+            "target": "/stainless-steel-jewelry-manufacturer/",
+            "anchor": "custom stainless steel bridal jewelry set manufacturer",
+            "reason": "Shared terms: set",
+            "overlap": 1
+          },
+          {
+            "source": "/collections/",
+            "target": "/stainless-steel-jewelry-manufacturer/",
+            "anchor": "custom stainless steel bridal jewelry set manufacturer",
+            "reason": "Shared terms: set",
+            "overlap": 1
           }
         ],
         "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
@@ -1715,7 +1758,7 @@
             "overlap": 2
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/stainless-steel-jewelry-manufacturer/earrings/",
             "anchor": "/stainless-steel-jewelry-manufacturer/earrings/",
             "reason": "Shared terms: stainless, steel",
@@ -2111,16 +2154,16 @@
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
-        "clicks": 5,
-        "impressions": 62,
-        "ctr": 8.065,
-        "position": 8.34
+        "clicks": 6,
+        "impressions": 66,
+        "ctr": 9.091,
+        "position": 10.2
       },
       "previous": {
-        "clicks": 8,
-        "impressions": 75,
-        "ctr": 10.667,
-        "position": 11.61
+        "clicks": 7,
+        "impressions": 76,
+        "ctr": 9.211,
+        "position": 11.57
       },
       "queries": [
         {
@@ -2315,6 +2358,7 @@
         "issues": [],
         "incoming_links": [
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
@@ -2328,7 +2372,6 @@
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/about/",
           "/contact/",
@@ -2344,7 +2387,214 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": -3,
+      "click_change": -1,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [
+          "Answer the actual query intent",
+          "Add original examples and evidence",
+          "Link to the relevant service page"
+        ],
+        "internal_links": [],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/resources/",
+      "path": "/resources/",
+      "current": {
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0.0,
+        "position": 54.31
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 11,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/resources/",
+        "path": "/resources/",
+        "final_url": "https://petrajewelryfactory.com/resources/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Jewelry Manufacturing Journal & Guides | Petra Jewelry",
+        "description": "Practical jewelry manufacturing guides and worksheets for briefing a factory, comparing quotes, selecting a finish and reviewing samples.",
+        "canonical": "https://petrajewelryfactory.com/resources/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Jewelry manufacturing journal"
+          },
+          {
+            "level": "h2",
+            "text": "Choosing a jewelry manufacturer"
+          },
+          {
+            "level": "h2",
+            "text": "Brief the project"
+          },
+          {
+            "level": "h3",
+            "text": "Copy a manufacturing brief"
+          },
+          {
+            "level": "h3",
+            "text": "Track drawings, samples and decisions"
+          },
+          {
+            "level": "h2",
+            "text": "Choose materials and finishes"
+          },
+          {
+            "level": "h3",
+            "text": "Specify stainless steel by component"
+          },
+          {
+            "level": "h3",
+            "text": "Specify a stainless steel finish"
+          },
+          {
+            "level": "h3",
+            "text": "Compare stainless steel and silver"
+          },
+          {
+            "level": "h2",
+            "text": "Review samples and reorders"
+          },
+          {
+            "level": "h3",
+            "text": "Approve a stainless steel sample"
+          },
+          {
+            "level": "h3",
+            "text": "Record finish feedback"
+          },
+          {
+            "level": "h3",
+            "text": "Review a silver jewelry sample"
+          },
+          {
+            "level": "h3",
+            "text": "Send a clean reorder brief"
+          },
+          {
+            "level": "h2",
+            "text": "Manufacturing services"
+          }
+        ],
+        "word_count": 269,
+        "robots": [
+          "",
+          "index,follow,max-image-preview:large"
+        ],
+        "schema_types": [
+          "BreadcrumbList",
+          "CollectionPage",
+          "ItemList",
+          "ListItem",
+          "Organization",
+          "WebSite"
+        ],
+        "schema_hash": "a709433a1c95e52605627e577a59a8c93080163d22e190778497b24890a44ed5",
+        "schema_errors": 0,
+        "text": "Jewelry manufacturing journal\nWhat to send a factory, what to ask on a call, and what to check before you approve production.\nFactory sourcing\nChoosing a jewelry manufacturer\nTen questions for the first call, a quote comparison and a sample checklist.\nBrief the project\nCopy a manufacturing brief\nCopy a one-style manufacturing brief with dimensions, material, finish, quantities, artwork and the decisions you want your factory to make.\nTrack drawings, samples and decisions\nKeep a traceable record of jewelry drawing revisions, sample approvals, finish references and open issues. Copy the handover template.\nChoose materials and finishes\nSpecify stainless steel by component\nRecord the proposed steel grade for each jewelry component, what will be applied to its surface, and which documents support the specification.\nSpecify a stainless steel finish\nGive a jewelry factory a clear finish reference for colour, texture, coverage and contrast. See how to brief a mixed finish.\nCompare stainless steel and silver\nDecide between stainless steel and silver using comparable jewelry samples, documented finish requirements and itemised quotes.\nReview samples and reorders\nApprove a stainless steel sample\nReview a stainless steel jewelry sample against its drawing and finish reference, write specific feedback and record what is approved.\nRecord finish feedback\nCopy a finish review worksheet for jewelry samples. Compare appearance under consistent lighting and write feedback your supplier can act on.\nReview a silver jewelry sample\nInspect a silver jewelry sample for dimensions, finish, component materials and agreed marks. Record what is approved before production.\nSend a clean reorder brief\nCopy a reorder note that identifies the approved jewelry sample, proposed changes, variant quantities, inspection and timing.",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "https://petrajewelryfactory.com/private-label/",
+          "https://petrajewelryfactory.com/quality-control/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+          "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
+          "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "https://petrajewelryfactory.com/private-label/",
+          "https://petrajewelryfactory.com/quality-control/",
+          "https://petrajewelryfactory.com/resources/jewelry-development-record/",
+          "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
+          "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
+          "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
+          "/catalog/",
+          "/contract-manufacturing/",
+          "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "/private-label/",
+          "/quality-control/",
+          "/resources/jewelry-development-record/",
+          "/resources/jewelry-manufacturing-brief/",
+          "/resources/silver-jewelry-sampling/",
+          "/resources/stainless-steel-material-specification/",
+          "/resources/stainless-steel-repeat-orders/",
+          "/sustainability/",
+          "/services/",
+          "/about/",
+          "/contact/",
+          "/resources/stainless-steel-sample-approval/",
+          "/resources/stainless-steel-finishes/",
+          "/stainless-steel-jewelry-manufacturer/rings/",
+          "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
+          "/silver-jewelry-manufacturer/",
+          "/resources/stainless-steel-vs-silver/",
+          "/stainless-steel-jewelry-manufacturer/earrings/",
+          "/resources/jewelry-finish-review/",
+          "/collections/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 0,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2493,9 +2743,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 8,
         "ctr": 0.0,
-        "position": 18.91
+        "position": 23.5
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2597,12 +2847,12 @@
         "incoming_links": [
           "/",
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/contact/",
           "/collections/"
@@ -2758,9 +3008,9 @@
         "issues": [],
         "incoming_links": [
           "/",
+          "/team/",
           "/how-it-works/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/about/",
           "/contact/",
@@ -3010,6 +3260,7 @@
         "incoming_links": [
           "/",
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
@@ -3023,7 +3274,6 @@
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/about/",
           "/contact/",
@@ -3151,6 +3401,7 @@
         "incoming_links": [
           "/",
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
@@ -3164,7 +3415,6 @@
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/about/",
           "/resources/stainless-steel-sample-approval/",
@@ -3240,9 +3490,9 @@
       "path": "/how-it-works/",
       "current": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 9,
         "ctr": 0.0,
-        "position": 9.88
+        "position": 9.22
       },
       "previous": {
         "clicks": 0,
@@ -3367,12 +3617,12 @@
         "incoming_links": [
           "/",
           "/stainless-steel-jewelry-manufacturer/",
+          "/team/",
           "/catalog/",
           "/contract-manufacturing/",
           "/private-label/",
           "/quality-control/",
           "/sustainability/",
-          "/team/",
           "/services/",
           "/about/",
           "/contact/",
@@ -3550,213 +3800,6 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/resources/",
-      "path": "/resources/",
-      "current": {
-        "clicks": 0,
-        "impressions": 9,
-        "ctr": 0.0,
-        "position": 52.56
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "queries": [],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 1,
-      "priority_score": 10,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/resources/",
-        "path": "/resources/",
-        "final_url": "https://petrajewelryfactory.com/resources/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Jewelry Manufacturing Journal & Guides | Petra Jewelry",
-        "description": "Practical jewelry manufacturing guides and worksheets for briefing a factory, comparing quotes, selecting a finish and reviewing samples.",
-        "canonical": "https://petrajewelryfactory.com/resources/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "Jewelry manufacturing journal"
-          },
-          {
-            "level": "h2",
-            "text": "Choosing a jewelry manufacturer"
-          },
-          {
-            "level": "h2",
-            "text": "Brief the project"
-          },
-          {
-            "level": "h3",
-            "text": "Copy a manufacturing brief"
-          },
-          {
-            "level": "h3",
-            "text": "Track drawings, samples and decisions"
-          },
-          {
-            "level": "h2",
-            "text": "Choose materials and finishes"
-          },
-          {
-            "level": "h3",
-            "text": "Specify stainless steel by component"
-          },
-          {
-            "level": "h3",
-            "text": "Specify a stainless steel finish"
-          },
-          {
-            "level": "h3",
-            "text": "Compare stainless steel and silver"
-          },
-          {
-            "level": "h2",
-            "text": "Review samples and reorders"
-          },
-          {
-            "level": "h3",
-            "text": "Approve a stainless steel sample"
-          },
-          {
-            "level": "h3",
-            "text": "Record finish feedback"
-          },
-          {
-            "level": "h3",
-            "text": "Review a silver jewelry sample"
-          },
-          {
-            "level": "h3",
-            "text": "Send a clean reorder brief"
-          },
-          {
-            "level": "h2",
-            "text": "Manufacturing services"
-          }
-        ],
-        "word_count": 269,
-        "robots": [
-          "",
-          "index,follow,max-image-preview:large"
-        ],
-        "schema_types": [
-          "BreadcrumbList",
-          "CollectionPage",
-          "ItemList",
-          "ListItem",
-          "Organization",
-          "WebSite"
-        ],
-        "schema_hash": "a709433a1c95e52605627e577a59a8c93080163d22e190778497b24890a44ed5",
-        "schema_errors": 0,
-        "text": "Jewelry manufacturing journal\nWhat to send a factory, what to ask on a call, and what to check before you approve production.\nFactory sourcing\nChoosing a jewelry manufacturer\nTen questions for the first call, a quote comparison and a sample checklist.\nBrief the project\nCopy a manufacturing brief\nCopy a one-style manufacturing brief with dimensions, material, finish, quantities, artwork and the decisions you want your factory to make.\nTrack drawings, samples and decisions\nKeep a traceable record of jewelry drawing revisions, sample approvals, finish references and open issues. Copy the handover template.\nChoose materials and finishes\nSpecify stainless steel by component\nRecord the proposed steel grade for each jewelry component, what will be applied to its surface, and which documents support the specification.\nSpecify a stainless steel finish\nGive a jewelry factory a clear finish reference for colour, texture, coverage and contrast. See how to brief a mixed finish.\nCompare stainless steel and silver\nDecide between stainless steel and silver using comparable jewelry samples, documented finish requirements and itemised quotes.\nReview samples and reorders\nApprove a stainless steel sample\nReview a stainless steel jewelry sample against its drawing and finish reference, write specific feedback and record what is approved.\nRecord finish feedback\nCopy a finish review worksheet for jewelry samples. Compare appearance under consistent lighting and write feedback your supplier can act on.\nReview a silver jewelry sample\nInspect a silver jewelry sample for dimensions, finish, component materials and agreed marks. Record what is approved before production.\nSend a clean reorder brief\nCopy a reorder note that identifies the approved jewelry sample, proposed changes, variant quantities, inspection and timing.",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-          "https://petrajewelryfactory.com/private-label/",
-          "https://petrajewelryfactory.com/quality-control/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-          "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-          "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
-          "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
-        ],
-        "body_links": [
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-          "https://petrajewelryfactory.com/private-label/",
-          "https://petrajewelryfactory.com/quality-control/",
-          "https://petrajewelryfactory.com/resources/jewelry-development-record/",
-          "https://petrajewelryfactory.com/resources/jewelry-finish-review/",
-          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
-          "https://petrajewelryfactory.com/resources/silver-jewelry-sampling/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-finishes/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-material-specification/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-repeat-orders/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-sample-approval/",
-          "https://petrajewelryfactory.com/resources/stainless-steel-vs-silver/",
-          "https://petrajewelryfactory.com/silver-jewelry-manufacturer/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
-        ],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/stainless-steel-jewelry-manufacturer/",
-          "/catalog/",
-          "/contract-manufacturing/",
-          "/how-it-works/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-          "/private-label/",
-          "/quality-control/",
-          "/resources/jewelry-development-record/",
-          "/resources/jewelry-manufacturing-brief/",
-          "/resources/silver-jewelry-sampling/",
-          "/resources/stainless-steel-material-specification/",
-          "/resources/stainless-steel-repeat-orders/",
-          "/sustainability/",
-          "/team/",
-          "/services/",
-          "/about/",
-          "/contact/",
-          "/resources/stainless-steel-sample-approval/",
-          "/resources/stainless-steel-finishes/",
-          "/stainless-steel-jewelry-manufacturer/rings/",
-          "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "/silver-jewelry-manufacturer/",
-          "/resources/stainless-steel-vs-silver/",
-          "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/",
-          "/collections/"
-        ]
-      },
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [
-          "Answer the actual query intent",
-          "Add original examples and evidence",
-          "Link to the relevant service page"
-        ],
-        "internal_links": [],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/resources/jewelry-development-record/",
       "path": "/resources/jewelry-development-record/",
       "current": {
@@ -3923,14 +3966,14 @@
             "overlap": 1
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/jewelry-development-record/",
             "anchor": "jewelry concept development draper",
             "reason": "Shared terms: development",
             "overlap": 1
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/resources/jewelry-development-record/",
             "anchor": "jewelry concept development draper",
             "reason": "Shared terms: development",
@@ -4071,14 +4114,14 @@
         ],
         "internal_links": [
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/jewelry-finish-review/",
             "anchor": "/resources/jewelry-finish-review/",
             "reason": "Shared terms: finish, review",
             "overlap": 2
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/resources/jewelry-finish-review/",
             "anchor": "/resources/jewelry-finish-review/",
             "reason": "Shared terms: finish, review",
@@ -4239,14 +4282,14 @@
             "overlap": 2
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/silver-jewelry-sampling/",
             "anchor": "/resources/silver-jewelry-sampling/",
             "reason": "Shared terms: sampling, silver",
             "overlap": 2
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/resources/silver-jewelry-sampling/",
             "anchor": "/resources/silver-jewelry-sampling/",
             "reason": "Shared terms: sampling, silver",
@@ -4733,14 +4776,14 @@
             "overlap": 3
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/stainless-steel-repeat-orders/",
             "anchor": "/resources/stainless-steel-repeat-orders/",
             "reason": "Shared terms: stainless, steel",
             "overlap": 2
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/resources/stainless-steel-repeat-orders/",
             "anchor": "/resources/stainless-steel-repeat-orders/",
             "reason": "Shared terms: stainless, steel",
@@ -5056,14 +5099,14 @@
             "overlap": 3
           },
           {
-            "source": "/private-label/",
+            "source": "/contract-manufacturing/",
             "target": "/resources/stainless-steel-vs-silver/",
             "anchor": "/resources/stainless-steel-vs-silver/",
             "reason": "Shared terms: silver, stainless, steel",
             "overlap": 3
           },
           {
-            "source": "/contract-manufacturing/",
+            "source": "/private-label/",
             "target": "/resources/stainless-steel-vs-silver/",
             "anchor": "/resources/stainless-steel-vs-silver/",
             "reason": "Shared terms: silver, stainless, steel",
@@ -5189,9 +5232,9 @@
         "issues": [],
         "incoming_links": [
           "/",
+          "/team/",
           "/catalog/",
           "/how-it-works/",
-          "/team/",
           "/services/",
           "/about/",
           "/contact/",
@@ -5218,10 +5261,10 @@
       "url": "https://petrajewelryfactory.com/team/",
       "path": "/team/",
       "current": {
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0.0,
-        "position": 9.88
+        "clicks": 1,
+        "impressions": 10,
+        "ctr": 10.0,
+        "position": 8.6
       },
       "previous": {
         "clicks": 0,
@@ -5340,7 +5383,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 0,
+      "click_change": 1,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -5572,6 +5615,30 @@
       "branded": false
     },
     {
+      "query": "custom stainless steel bridal jewelry set manufacturer",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 76.0,
+      "branded": false
+    },
+    {
+      "query": "custom stainless steel pearl jewelry set manufacturer",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 61.0,
+      "branded": false
+    },
+    {
+      "query": "custom stainless steel pearl necklace manufacturer",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 67.0,
+      "branded": false
+    },
+    {
       "query": "draper utah jewelry manufacturers",
       "clicks": 0,
       "impressions": 2,
@@ -5646,9 +5713,9 @@
     {
       "query": "private label ring manufacturer",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0.0,
-      "position": 46.0,
+      "position": 47.0,
       "branded": false
     }
   ],
@@ -5894,7 +5961,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-03T10:47:08.679683+00:00",
+  "content_generated_at": "2026-12-04T17:31:00.336061+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5907,12 +5974,12 @@
     "Priority scores organize review work; they do not forecast traffic gains."
   ],
   "overall_metrics": {
-    "total_clicks": 6,
-    "total_impressions": 115,
-    "avg_ctr": 5.217,
-    "avg_position": 20.84,
-    "period_start": "2026-11-03",
-    "period_end": "2026-11-30"
+    "total_clicks": 8,
+    "total_impressions": 157,
+    "avg_ctr": 5.096,
+    "avg_position": 24.58,
+    "period_start": "2026-11-04",
+    "period_end": "2026-12-01"
   },
   "top_pages": [
     {
@@ -5930,25 +5997,25 @@
       "position": null
     },
     {
-      "page": "/private-label/",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0.0,
-      "position": 24.6
-    },
-    {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 12,
       "ctr": 0.0,
-      "position": 44.4
+      "position": 37.17
+    },
+    {
+      "page": "/private-label/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0.0,
+      "position": 24.79
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 28,
       "ctr": 0.0,
-      "position": 7.0
+      "position": 26.04
     },
     {
       "page": "/resources/jewelry-manufacturing-brief/",
@@ -5967,9 +6034,9 @@
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 4.4
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 28.25
     },
     {
       "page": "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -6008,10 +6075,17 @@
     },
     {
       "page": "/",
-      "clicks": 5,
-      "impressions": 62,
-      "ctr": 8.065,
-      "position": 8.34
+      "clicks": 6,
+      "impressions": 66,
+      "ctr": 9.091,
+      "position": 10.2
+    },
+    {
+      "page": "/resources/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0.0,
+      "position": 54.31
     },
     {
       "page": "/#/about",
@@ -6079,9 +6153,9 @@
     {
       "page": "/how-it-works/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 9.88
+      "position": 9.22
     },
     {
       "page": "/quality-control/",
@@ -6089,13 +6163,6 @@
       "impressions": 4,
       "ctr": 0.0,
       "position": 71.0
-    },
-    {
-      "page": "/resources/",
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0.0,
-      "position": 52.56
     },
     {
       "page": "/resources/jewelry-development-record/",
@@ -6162,10 +6229,10 @@
     },
     {
       "page": "/team/",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0.0,
-      "position": 9.88
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 8.6
     }
   ]
 }

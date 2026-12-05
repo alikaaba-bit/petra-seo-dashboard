@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T17:32:03.768229+00:00",
+  "generated_at": "2026-12-05T17:36:12.558107+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-04",
-    "end": "2026-12-01",
+    "start": "2026-11-05",
+    "end": "2026-12-02",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-07",
-    "end": "2026-11-03",
+    "start": "2026-10-08",
+    "end": "2026-11-04",
     "days": 28
   },
   "overall": {
     "clicks": 8,
-    "impressions": 157,
-    "ctr": 5.096,
-    "position": 24.58
+    "impressions": 162,
+    "ctr": 4.938,
+    "position": 25.93
   },
   "previous_overall": {
-    "clicks": 7,
-    "impressions": 89,
-    "ctr": 7.865,
-    "position": 14.4
+    "clicks": 5,
+    "impressions": 87,
+    "ctr": 5.747,
+    "position": 13.92
   },
   "daily": [
-    {
-      "date": "2026-11-04",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 6.5
-    },
     {
       "date": "2026-11-05",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 44,
       "ctr": 4.545,
       "position": 33.45
+    },
+    {
+      "date": "2026-12-02",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0.0,
+      "position": 40.89
     }
   ],
   "pages": [
@@ -635,9 +635,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 11,
         "ctr": 0.0,
-        "position": 3.54
+        "position": 3.82
       },
       "queries": [
         {
@@ -803,7 +803,7 @@
       "click_change": 0,
       "inspection": {
         "verdict": "PASS",
-        "lastCrawlTime": "2026-11-22T21:48:16Z",
+        "lastCrawlTime": "2026-11-27T20:14:43Z",
         "googleCanonical": "https://petrajewelryfactory.com/private-label/",
         "userCanonical": "https://petrajewelryfactory.com/private-label/",
         "robotsTxtState": "ALLOWED",
@@ -858,9 +858,9 @@
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 32,
         "ctr": 0.0,
-        "position": 26.04
+        "position": 24.81
       },
       "previous": {
         "clicks": 0,
@@ -872,7 +872,7 @@
       "topic": "Manufacturing partner quality checklist",
       "intent": "research",
       "business_value": 2,
-      "priority_score": 21,
+      "priority_score": 22,
       "confidence": "Low sample",
       "evidence": [
         "Limited search evidence"
@@ -1004,14 +1004,14 @@
         ],
         "internal_links": [
           {
-            "source": "/about/",
+            "source": "/team/",
             "target": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
             "anchor": "Manufacturing partner quality checklist",
             "reason": "Shared terms: partner, quality",
             "overlap": 2
           },
           {
-            "source": "/team/",
+            "source": "/about/",
             "target": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
             "anchor": "Manufacturing partner quality checklist",
             "reason": "Shared terms: partner, quality",
@@ -1163,7 +1163,7 @@
       "click_change": 0,
       "inspection": {
         "verdict": "PASS",
-        "lastCrawlTime": "2026-11-19T07:06:00Z",
+        "lastCrawlTime": "2026-12-04T23:11:25Z",
         "googleCanonical": "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "userCanonical": "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
         "robotsTxtState": "ALLOWED",
@@ -1556,7 +1556,7 @@
       "click_change": 1,
       "inspection": {
         "verdict": "PASS",
-        "lastCrawlTime": "2026-11-22T20:24:04Z",
+        "lastCrawlTime": "2026-12-03T03:10:38Z",
         "googleCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "userCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
         "robotsTxtState": "ALLOWED",
@@ -2155,15 +2155,15 @@
       "path": "/",
       "current": {
         "clicks": 6,
-        "impressions": 66,
-        "ctr": 9.091,
-        "position": 10.2
+        "impressions": 63,
+        "ctr": 9.524,
+        "position": 11.03
       },
       "previous": {
-        "clicks": 7,
+        "clicks": 5,
         "impressions": 76,
-        "ctr": 9.211,
-        "position": 11.57
+        "ctr": 6.579,
+        "position": 11.34
       },
       "queries": [
         {
@@ -2177,9 +2177,9 @@
         {
           "query": "petra jewellery",
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 2,
           "ctr": 0.0,
-          "position": 12.5,
+          "position": 15.5,
           "branded": true
         },
         {
@@ -2387,7 +2387,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": -1,
+      "click_change": 1,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2407,9 +2407,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 14,
         "ctr": 0.0,
-        "position": 54.31
+        "position": 56.86
       },
       "previous": {
         "clicks": 0,
@@ -2610,6 +2610,176 @@
       }
     },
     {
+      "url": "https://petrajewelryfactory.com/team/",
+      "path": "/team/",
+      "current": {
+        "clicks": 1,
+        "impressions": 11,
+        "ctr": 9.091,
+        "position": 8.64
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [
+        {
+          "query": "petra bijoux capua",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 36.0,
+          "branded": true
+        }
+      ],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 11,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/team/",
+        "path": "/team/",
+        "final_url": "https://petrajewelryfactory.com/team/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Meet the Petra Jewelry Team | Petra Jewelry",
+        "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
+        "canonical": "https://petrajewelryfactory.com/team/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "A name behind every piece."
+          },
+          {
+            "level": "h2",
+            "text": "Meet our leadership"
+          },
+          {
+            "level": "h2",
+            "text": "We started on your side of the table."
+          },
+          {
+            "level": "h2",
+            "text": "One team. One standard."
+          },
+          {
+            "level": "h3",
+            "text": "We know what it means to trust someone with an idea."
+          },
+          {
+            "level": "h3",
+            "text": "The same bar for every piece, no matter who signs it off."
+          },
+          {
+            "level": "h3",
+            "text": "Your project has a name, a desk, and a phone number."
+          },
+          {
+            "level": "h2",
+            "text": "Let’s make what’s next"
+          },
+          {
+            "level": "h2",
+            "text": "Inside Petra."
+          }
+        ],
+        "word_count": 192,
+        "robots": [
+          ""
+        ],
+        "schema_types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ],
+        "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
+        "schema_errors": 0,
+        "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/about/",
+          "https://petrajewelryfactory.com/catalog/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-it-works/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/services/",
+          "https://petrajewelryfactory.com/sustainability/",
+          "https://petrajewelryfactory.com/team/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/contact/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/catalog/",
+          "/how-it-works/",
+          "/sustainability/",
+          "/services/",
+          "/about/",
+          "/contact/",
+          "/collections/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 1,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [
+          "Answer the actual query intent",
+          "Add original examples and evidence",
+          "Link to the relevant service page"
+        ],
+        "internal_links": [
+          {
+            "source": "/contract-manufacturing/",
+            "target": "/team/",
+            "anchor": "/team/",
+            "reason": "Shared terms: team",
+            "overlap": 1
+          },
+          {
+            "source": "/stainless-steel-jewelry-manufacturer/",
+            "target": "/team/",
+            "anchor": "/team/",
+            "reason": "Shared terms: team",
+            "overlap": 1
+          },
+          {
+            "source": "/stainless-steel-jewelry-manufacturer/earrings/",
+            "target": "/team/",
+            "anchor": "/team/",
+            "reason": "Shared terms: team",
+            "overlap": 1
+          },
+          {
+            "source": "/quality-control/",
+            "target": "/team/",
+            "anchor": "/team/",
+            "reason": "Shared terms: team",
+            "overlap": 1
+          }
+        ],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
       "url": "https://petrajewelryfactory.com/#/about",
       "path": "/#/about",
       "current": {
@@ -2743,9 +2913,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 4,
         "ctr": 0.0,
-        "position": 23.5
+        "position": 32.5
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2908,9 +3078,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0.0,
-        "position": 2.5
+        "position": 27.67
       },
       "previous": {
         "clicks": 0,
@@ -3789,7 +3959,7 @@
             "overlap": 2
           },
           {
-            "source": "/about/",
+            "source": "/team/",
             "target": "/quality-control/",
             "anchor": "/quality-control/",
             "reason": "Shared terms: quality",
@@ -5256,176 +5426,6 @@
         "internal_links": [],
         "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
       }
-    },
-    {
-      "url": "https://petrajewelryfactory.com/team/",
-      "path": "/team/",
-      "current": {
-        "clicks": 1,
-        "impressions": 10,
-        "ctr": 10.0,
-        "position": 8.6
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "queries": [
-        {
-          "query": "petra bijoux capua",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 36.0,
-          "branded": true
-        }
-      ],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 1,
-      "priority_score": 10,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/team/",
-        "path": "/team/",
-        "final_url": "https://petrajewelryfactory.com/team/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Meet the Petra Jewelry Team | Petra Jewelry",
-        "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
-        "canonical": "https://petrajewelryfactory.com/team/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "A name behind every piece."
-          },
-          {
-            "level": "h2",
-            "text": "Meet our leadership"
-          },
-          {
-            "level": "h2",
-            "text": "We started on your side of the table."
-          },
-          {
-            "level": "h2",
-            "text": "One team. One standard."
-          },
-          {
-            "level": "h3",
-            "text": "We know what it means to trust someone with an idea."
-          },
-          {
-            "level": "h3",
-            "text": "The same bar for every piece, no matter who signs it off."
-          },
-          {
-            "level": "h3",
-            "text": "Your project has a name, a desk, and a phone number."
-          },
-          {
-            "level": "h2",
-            "text": "Let’s make what’s next"
-          },
-          {
-            "level": "h2",
-            "text": "Inside Petra."
-          }
-        ],
-        "word_count": 192,
-        "robots": [
-          ""
-        ],
-        "schema_types": [
-          "Organization",
-          "WebPage",
-          "WebSite"
-        ],
-        "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
-        "schema_errors": 0,
-        "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/about/",
-          "https://petrajewelryfactory.com/catalog/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-it-works/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/services/",
-          "https://petrajewelryfactory.com/sustainability/",
-          "https://petrajewelryfactory.com/team/"
-        ],
-        "body_links": [
-          "https://petrajewelryfactory.com/contact/"
-        ],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/catalog/",
-          "/how-it-works/",
-          "/sustainability/",
-          "/services/",
-          "/about/",
-          "/contact/",
-          "/collections/"
-        ]
-      },
-      "index_status": "Not inspected",
-      "click_change": 1,
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [
-          "Answer the actual query intent",
-          "Add original examples and evidence",
-          "Link to the relevant service page"
-        ],
-        "internal_links": [
-          {
-            "source": "/contract-manufacturing/",
-            "target": "/team/",
-            "anchor": "/team/",
-            "reason": "Shared terms: team",
-            "overlap": 1
-          },
-          {
-            "source": "/stainless-steel-jewelry-manufacturer/",
-            "target": "/team/",
-            "anchor": "/team/",
-            "reason": "Shared terms: team",
-            "overlap": 1
-          },
-          {
-            "source": "/stainless-steel-jewelry-manufacturer/earrings/",
-            "target": "/team/",
-            "anchor": "/team/",
-            "reason": "Shared terms: team",
-            "overlap": 1
-          },
-          {
-            "source": "/quality-control/",
-            "target": "/team/",
-            "anchor": "/team/",
-            "reason": "Shared terms: team",
-            "overlap": 1
-          }
-        ],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
-      }
     }
   ],
   "overlap_candidates": [],
@@ -5673,9 +5673,9 @@
     {
       "query": "petra jewellery",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 12.5,
+      "position": 15.5,
       "branded": true
     },
     {
@@ -5961,7 +5961,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-04T17:31:00.336061+00:00",
+  "content_generated_at": "2026-12-05T17:35:09.221700+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5975,11 +5975,11 @@
   ],
   "overall_metrics": {
     "total_clicks": 8,
-    "total_impressions": 157,
-    "avg_ctr": 5.096,
-    "avg_position": 24.58,
-    "period_start": "2026-11-04",
-    "period_end": "2026-12-01"
+    "total_impressions": 162,
+    "avg_ctr": 4.938,
+    "avg_position": 25.93,
+    "period_start": "2026-11-05",
+    "period_end": "2026-12-02"
   },
   "top_pages": [
     {
@@ -6013,9 +6013,9 @@
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 28,
+      "impressions": 32,
       "ctr": 0.0,
-      "position": 26.04
+      "position": 24.81
     },
     {
       "page": "/resources/jewelry-manufacturing-brief/",
@@ -6076,16 +6076,23 @@
     {
       "page": "/",
       "clicks": 6,
-      "impressions": 66,
-      "ctr": 9.091,
-      "position": 10.2
+      "impressions": 63,
+      "ctr": 9.524,
+      "position": 11.03
     },
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0.0,
-      "position": 54.31
+      "position": 56.86
+    },
+    {
+      "page": "/team/",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr": 9.091,
+      "position": 8.64
     },
     {
       "page": "/#/about",
@@ -6118,9 +6125,9 @@
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 2.5
+      "position": 27.67
     },
     {
       "page": "/category/uncategorized/page/2/",
@@ -6226,13 +6233,6 @@
       "impressions": 3,
       "ctr": 0.0,
       "position": 2.0
-    },
-    {
-      "page": "/team/",
-      "clicks": 1,
-      "impressions": 10,
-      "ctr": 10.0,
-      "position": 8.6
     }
   ]
 }

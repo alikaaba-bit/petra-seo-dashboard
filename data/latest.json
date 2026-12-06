@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T17:36:12.558107+00:00",
+  "generated_at": "2026-12-06T17:32:29.521102+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-05",
-    "end": "2026-12-02",
+    "start": "2026-11-06",
+    "end": "2026-12-03",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-08",
-    "end": "2026-11-04",
+    "start": "2026-10-09",
+    "end": "2026-11-05",
     "days": 28
   },
   "overall": {
     "clicks": 8,
-    "impressions": 162,
-    "ctr": 4.938,
-    "position": 25.93
+    "impressions": 169,
+    "ctr": 4.734,
+    "position": 26.23
   },
   "previous_overall": {
-    "clicks": 5,
-    "impressions": 87,
-    "ctr": 5.747,
-    "position": 13.92
+    "clicks": 4,
+    "impressions": 84,
+    "ctr": 4.762,
+    "position": 13.37
   },
   "daily": [
-    {
-      "date": "2026-11-05",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 4.33
-    },
     {
       "date": "2026-11-06",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 9,
       "ctr": 0.0,
       "position": 40.89
+    },
+    {
+      "date": "2026-12-03",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0.0,
+      "position": 24.5
     }
   ],
   "pages": [
@@ -446,9 +446,9 @@
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 14,
         "ctr": 0.0,
-        "position": 37.17
+        "position": 37.93
       },
       "previous": {
         "clicks": 0,
@@ -629,15 +629,15 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 20,
         "ctr": 0.0,
-        "position": 24.79
+        "position": 25.55
       },
       "previous": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0.0,
-        "position": 3.82
+        "position": 4.0
       },
       "queries": [
         {
@@ -662,6 +662,14 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 76.0,
+          "branded": false
+        },
+        {
+          "query": "private label bracelet factory",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 40.0,
           "branded": false
         },
         {
@@ -817,6 +825,7 @@
           "private label bangle manufacturer",
           "private label ring manufacturer",
           "draper utah jewelry manufacturers",
+          "private label bracelet factory",
           "private label jewelry factory"
         ],
         "buyer_questions": [
@@ -858,9 +867,9 @@
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 36,
         "ctr": 0.0,
-        "position": 24.81
+        "position": 24.42
       },
       "previous": {
         "clicks": 0,
@@ -868,7 +877,16 @@
         "ctr": 0,
         "position": null
       },
-      "queries": [],
+      "queries": [
+        {
+          "query": "jewelry factory audit checklist",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 58.0,
+          "branded": false
+        }
+      ],
       "topic": "Manufacturing partner quality checklist",
       "intent": "research",
       "business_value": 2,
@@ -993,7 +1011,9 @@
         "status": "planning",
         "suggested_title": null,
         "suggested_h1": null,
-        "query_review": [],
+        "query_review": [
+          "jewelry factory audit checklist"
+        ],
         "buyer_questions": [
           "Minimum order by design/material",
           "Sample approval process and timing",
@@ -2069,47 +2089,6 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/the-business-case-for-premium-materials-in-jewelry-manufacturing/",
-      "path": "/the-business-case-for-premium-materials-in-jewelry-manufacturing/",
-      "current": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 7.0
-      },
-      "queries": [],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 2,
-      "priority_score": 20,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {},
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "blocked",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [],
-        "internal_links": [],
-        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
       "path": "/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
       "current": {
@@ -2155,23 +2134,23 @@
       "path": "/",
       "current": {
         "clicks": 6,
-        "impressions": 63,
-        "ctr": 9.524,
-        "position": 11.03
+        "impressions": 61,
+        "ctr": 9.836,
+        "position": 11.41
       },
       "previous": {
-        "clicks": 5,
-        "impressions": 76,
-        "ctr": 6.579,
-        "position": 11.34
+        "clicks": 4,
+        "impressions": 75,
+        "ctr": 5.333,
+        "position": 11.0
       },
       "queries": [
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0.0,
-          "position": 8.17,
+          "position": 9.0,
           "branded": true
         },
         {
@@ -2387,7 +2366,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 1,
+      "click_change": 2,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2407,9 +2386,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 15,
         "ctr": 0.0,
-        "position": 56.86
+        "position": 53.13
       },
       "previous": {
         "clicks": 0,
@@ -2614,9 +2593,9 @@
       "path": "/team/",
       "current": {
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 9.091,
-        "position": 8.64
+        "impressions": 13,
+        "ctr": 7.692,
+        "position": 8.92
       },
       "previous": {
         "clicks": 0,
@@ -2913,9 +2892,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0.0,
-        "position": 32.5
+        "position": 42.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -3078,9 +3057,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0.0,
-        "position": 27.67
+        "position": 24.29
       },
       "previous": {
         "clicks": 0,
@@ -5655,6 +5634,14 @@
       "branded": false
     },
     {
+      "query": "jewelry factory audit checklist",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 58.0,
+      "branded": false
+    },
+    {
       "query": "petra bijoux capua",
       "clicks": 0,
       "impressions": 1,
@@ -5681,9 +5668,9 @@
     {
       "query": "petra jewelry",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0.0,
-      "position": 8.17,
+      "position": 9.0,
       "branded": true
     },
     {
@@ -5700,6 +5687,14 @@
       "impressions": 4,
       "ctr": 0.0,
       "position": 14.75,
+      "branded": false
+    },
+    {
+      "query": "private label bracelet factory",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 40.0,
       "branded": false
     },
     {
@@ -5961,7 +5956,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-05T17:35:09.221700+00:00",
+  "content_generated_at": "2026-12-06T17:31:25.568208+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5975,11 +5970,11 @@
   ],
   "overall_metrics": {
     "total_clicks": 8,
-    "total_impressions": 162,
-    "avg_ctr": 4.938,
-    "avg_position": 25.93,
-    "period_start": "2026-11-05",
-    "period_end": "2026-12-02"
+    "total_impressions": 169,
+    "avg_ctr": 4.734,
+    "avg_position": 26.23,
+    "period_start": "2026-11-06",
+    "period_end": "2026-12-03"
   },
   "top_pages": [
     {
@@ -5999,23 +5994,23 @@
     {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0.0,
-      "position": 37.17
+      "position": 37.93
     },
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0.0,
-      "position": 24.79
+      "position": 25.55
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 36,
       "ctr": 0.0,
-      "position": 24.81
+      "position": 24.42
     },
     {
       "page": "/resources/jewelry-manufacturing-brief/",
@@ -6060,13 +6055,6 @@
       "position": null
     },
     {
-      "page": "/the-business-case-for-premium-materials-in-jewelry-manufacturing/",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
-    },
-    {
       "page": "/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
       "clicks": 0,
       "impressions": 0,
@@ -6076,23 +6064,23 @@
     {
       "page": "/",
       "clicks": 6,
-      "impressions": 63,
-      "ctr": 9.524,
-      "position": 11.03
+      "impressions": 61,
+      "ctr": 9.836,
+      "position": 11.41
     },
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0.0,
-      "position": 56.86
+      "position": 53.13
     },
     {
       "page": "/team/",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 9.091,
-      "position": 8.64
+      "impressions": 13,
+      "ctr": 7.692,
+      "position": 8.92
     },
     {
       "page": "/#/about",
@@ -6125,9 +6113,9 @@
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0.0,
-      "position": 27.67
+      "position": 24.29
     },
     {
       "page": "/category/uncategorized/page/2/",

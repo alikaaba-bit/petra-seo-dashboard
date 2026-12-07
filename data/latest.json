@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T17:32:29.521102+00:00",
+  "generated_at": "2026-12-07T22:15:31.036707+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-06",
-    "end": "2026-12-03",
+    "start": "2026-11-07",
+    "end": "2026-12-04",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-09",
-    "end": "2026-11-05",
+    "start": "2026-10-10",
+    "end": "2026-11-06",
     "days": 28
   },
   "overall": {
-    "clicks": 8,
-    "impressions": 169,
-    "ctr": 4.734,
-    "position": 26.23
+    "clicks": 10,
+    "impressions": 173,
+    "ctr": 5.78,
+    "position": 26.06
   },
   "previous_overall": {
     "clicks": 4,
     "impressions": 84,
     "ctr": 4.762,
-    "position": 13.37
+    "position": 12.86
   },
   "daily": [
-    {
-      "date": "2026-11-06",
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0.0,
-      "position": 12.25
-    },
     {
       "date": "2026-11-07",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 10,
       "ctr": 0.0,
       "position": 24.5
+    },
+    {
+      "date": "2026-12-04",
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 25.0,
+      "position": 15.62
     }
   ],
   "pages": [
@@ -228,9 +228,9 @@
       "path": "/services/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 2.0
       },
       "previous": {
         "clicks": 0,
@@ -341,16 +341,16 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
           "/sustainability/",
-          "/about/",
-          "/contact/",
-          "/collections/"
+          "/contact/"
         ]
       },
       "index_status": "Not found (404)",
@@ -442,13 +442,157 @@
       }
     },
     {
+      "url": "https://petrajewelryfactory.com/contract-manufacturing/#development-and-manufacturing-support",
+      "path": "/contract-manufacturing/#development-and-manufacturing-support",
+      "current": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 3.0
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 2,
+      "priority_score": 35,
+      "confidence": "Low sample",
+      "evidence": [
+        "Index inspection: URL is unknown to Google",
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Investigate index coverage and page usefulness before expanding this content.",
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {},
+      "index_status": "URL is unknown to Google",
+      "click_change": 0,
+      "inspection": {
+        "verdict": "NEUTRAL",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      },
+      "brief": {
+        "status": "blocked",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [],
+        "internal_links": [],
+        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/contract-manufacturing/#from-your-brief-to-a-production-plan",
+      "path": "/contract-manufacturing/#from-your-brief-to-a-production-plan",
+      "current": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 3.0
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 2,
+      "priority_score": 35,
+      "confidence": "Low sample",
+      "evidence": [
+        "Index inspection: URL is unknown to Google",
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Investigate index coverage and page usefulness before expanding this content.",
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {},
+      "index_status": "URL is unknown to Google",
+      "click_change": 0,
+      "inspection": {
+        "verdict": "NEUTRAL",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      },
+      "brief": {
+        "status": "blocked",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [],
+        "internal_links": [],
+        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/contract-manufacturing/#start-with-what-matters-to-the-design",
+      "path": "/contract-manufacturing/#start-with-what-matters-to-the-design",
+      "current": {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 3.0
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 2,
+      "priority_score": 35,
+      "confidence": "Low sample",
+      "evidence": [
+        "Index inspection: URL is unknown to Google",
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Investigate index coverage and page usefulness before expanding this content.",
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {},
+      "index_status": "URL is unknown to Google",
+      "click_change": 0,
+      "inspection": {
+        "verdict": "NEUTRAL",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      },
+      "brief": {
+        "status": "blocked",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [],
+        "internal_links": [],
+        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
+      }
+    },
+    {
       "url": "https://petrajewelryfactory.com/contract-manufacturing/",
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 16,
         "ctr": 0.0,
-        "position": 37.93
+        "position": 33.44
       },
       "previous": {
         "clicks": 0,
@@ -580,18 +724,18 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/how-it-works/",
           "/private-label/",
           "/quality-control/",
           "/resources/",
-          "/sustainability/",
           "/services/",
-          "/about/",
-          "/contact/",
-          "/collections/"
+          "/sustainability/",
+          "/contact/"
         ]
       },
       "index_status": "Submitted and indexed",
@@ -629,9 +773,9 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 20,
+        "impressions": 23,
         "ctr": 0.0,
-        "position": 25.55
+        "position": 25.09
       },
       "previous": {
         "clicks": 0,
@@ -670,6 +814,14 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 40.0,
+          "branded": false
+        },
+        {
+          "query": "private label fine jewelry",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 54.0,
           "branded": false
         },
         {
@@ -826,6 +978,7 @@
           "private label ring manufacturer",
           "draper utah jewelry manufacturers",
           "private label bracelet factory",
+          "private label fine jewelry",
           "private label jewelry factory"
         ],
         "buyer_questions": [
@@ -1398,9 +1551,9 @@
       "path": "/stainless-steel-jewelry-manufacturer/",
       "current": {
         "clicks": 1,
-        "impressions": 8,
-        "ctr": 12.5,
-        "position": 28.25
+        "impressions": 10,
+        "ctr": 10.0,
+        "position": 27.7
       },
       "previous": {
         "clicks": 0,
@@ -1415,6 +1568,14 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 76.0,
+          "branded": false
+        },
+        {
+          "query": "custom stainless steel pearl bracelet manufacturer",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 47.0,
           "branded": false
         },
         {
@@ -1572,22 +1733,15 @@
           "/resources/jewelry-finish-review/"
         ]
       },
-      "index_status": "Submitted and indexed",
+      "index_status": "Not inspected",
       "click_change": 1,
-      "inspection": {
-        "verdict": "PASS",
-        "lastCrawlTime": "2026-12-03T03:10:38Z",
-        "googleCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
-        "userCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
-        "robotsTxtState": "ALLOWED",
-        "indexingState": "INDEXING_ALLOWED"
-      },
       "brief": {
         "status": "planning",
         "suggested_title": null,
         "suggested_h1": null,
         "query_review": [
           "custom stainless steel bridal jewelry set manufacturer",
+          "custom stainless steel pearl bracelet manufacturer",
           "custom stainless steel pearl jewelry set manufacturer",
           "custom stainless steel pearl necklace manufacturer"
         ],
@@ -1732,16 +1886,8 @@
           "/resources/"
         ]
       },
-      "index_status": "Submitted and indexed",
+      "index_status": "Not inspected",
       "click_change": 0,
-      "inspection": {
-        "verdict": "PASS",
-        "lastCrawlTime": "2026-11-20T05:14:52Z",
-        "googleCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
-        "userCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
-        "robotsTxtState": "ALLOWED",
-        "indexingState": "INDEXING_ALLOWED"
-      },
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -1884,16 +2030,8 @@
           "/resources/"
         ]
       },
-      "index_status": "Submitted and indexed",
+      "index_status": "Not inspected",
       "click_change": 0,
-      "inspection": {
-        "verdict": "PASS",
-        "lastCrawlTime": "2026-11-19T06:36:32Z",
-        "googleCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "userCanonical": "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "robotsTxtState": "ALLOWED",
-        "indexingState": "INDEXING_ALLOWED"
-      },
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2133,24 +2271,24 @@
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
-        "clicks": 6,
-        "impressions": 61,
-        "ctr": 9.836,
-        "position": 11.41
+        "clicks": 7,
+        "impressions": 62,
+        "ctr": 11.29,
+        "position": 10.82
       },
       "previous": {
         "clicks": 4,
-        "impressions": 75,
-        "ctr": 5.333,
-        "position": 11.0
+        "impressions": 76,
+        "ctr": 5.263,
+        "position": 10.86
       },
       "queries": [
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 8,
           "ctr": 0.0,
-          "position": 9.0,
+          "position": 8.88,
           "branded": true
         },
         {
@@ -2336,9 +2474,11 @@
         "fragment_links": [],
         "issues": [],
         "incoming_links": [
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -2350,9 +2490,8 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/sustainability/",
           "/services/",
-          "/about/",
+          "/sustainability/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
@@ -2361,12 +2500,11 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/",
-          "/collections/"
+          "/resources/jewelry-finish-review/"
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 2,
+      "click_change": 3,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2386,9 +2524,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 16,
         "ctr": 0.0,
-        "position": 53.13
+        "position": 49.94
       },
       "previous": {
         "clicks": 0,
@@ -2544,9 +2682,11 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -2557,9 +2697,8 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/sustainability/",
           "/services/",
-          "/about/",
+          "/sustainability/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
@@ -2568,8 +2707,7 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/",
-          "/collections/"
+          "/resources/jewelry-finish-review/"
         ]
       },
       "index_status": "Not inspected",
@@ -2592,10 +2730,10 @@
       "url": "https://petrajewelryfactory.com/team/",
       "path": "/team/",
       "current": {
-        "clicks": 1,
-        "impressions": 13,
-        "ctr": 7.692,
-        "position": 8.92
+        "clicks": 2,
+        "impressions": 16,
+        "ctr": 12.5,
+        "position": 8.0
       },
       "previous": {
         "clicks": 0,
@@ -2704,17 +2842,17 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/catalog/",
-          "/how-it-works/",
-          "/sustainability/",
-          "/services/",
           "/about/",
-          "/contact/",
-          "/collections/"
+          "/catalog/",
+          "/collections/",
+          "/how-it-works/",
+          "/services/",
+          "/sustainability/",
+          "/contact/"
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 1,
+      "click_change": 2,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2886,15 +3024,15 @@
       "path": "/about/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 2.0
       },
       "previous": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0.0,
-        "position": 42.0
+        "position": 41.0
       },
       "queries": [],
       "topic": "Unassigned",
@@ -2995,16 +3133,16 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/private-label/",
-          "/sustainability/",
           "/services/",
-          "/contact/",
-          "/collections/"
+          "/sustainability/",
+          "/contact/"
         ]
       },
       "index_status": "Not inspected",
@@ -3057,9 +3195,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 9,
         "ctr": 0.0,
-        "position": 24.29
+        "position": 19.56
       },
       "previous": {
         "clicks": 0,
@@ -3158,12 +3296,12 @@
         "incoming_links": [
           "/",
           "/team/",
-          "/how-it-works/",
-          "/sustainability/",
-          "/services/",
           "/about/",
-          "/contact/",
-          "/collections/"
+          "/collections/",
+          "/how-it-works/",
+          "/services/",
+          "/sustainability/",
+          "/contact/"
         ]
       },
       "index_status": "Not inspected",
@@ -3228,9 +3366,9 @@
       "path": "/collections/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 2.0
       },
       "previous": {
         "clicks": 0,
@@ -3408,8 +3546,9 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
           "/contract-manufacturing/",
           "/how-it-works/",
@@ -3422,9 +3561,8 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/sustainability/",
           "/services/",
-          "/about/",
+          "/sustainability/",
           "/contact/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
@@ -3549,9 +3687,11 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/how-it-works/",
           "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -3563,9 +3703,8 @@
           "/resources/silver-jewelry-sampling/",
           "/resources/stainless-steel-material-specification/",
           "/resources/stainless-steel-repeat-orders/",
-          "/sustainability/",
           "/services/",
-          "/about/",
+          "/sustainability/",
           "/resources/stainless-steel-sample-approval/",
           "/resources/stainless-steel-finishes/",
           "/stainless-steel-jewelry-manufacturer/rings/",
@@ -3573,8 +3712,7 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/",
-          "/collections/"
+          "/resources/jewelry-finish-review/"
         ]
       },
       "index_status": "Not inspected",
@@ -3641,13 +3779,13 @@
         "clicks": 0,
         "impressions": 9,
         "ctr": 0.0,
-        "position": 9.22
+        "position": 9.44
       },
       "previous": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 6,
         "ctr": 0.0,
-        "position": 7.67
+        "position": 5.33
       },
       "queries": [
         {
@@ -3765,17 +3903,17 @@
         "issues": [],
         "incoming_links": [
           "/",
-          "/stainless-steel-jewelry-manufacturer/",
           "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/contract-manufacturing/",
           "/private-label/",
           "/quality-control/",
-          "/sustainability/",
           "/services/",
-          "/about/",
-          "/contact/",
-          "/collections/"
+          "/sustainability/",
+          "/contact/"
         ]
       },
       "index_status": "Not inspected",
@@ -5277,15 +5415,15 @@
       "path": "/sustainability/",
       "current": {
         "clicks": 0,
-        "impressions": 3,
-        "ctr": 0.0,
-        "position": 2.0
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
       },
       "previous": {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 5,
         "ctr": 0.0,
-        "position": 3.0
+        "position": 2.4
       },
       "queries": [],
       "topic": "Unassigned",
@@ -5382,12 +5520,12 @@
         "incoming_links": [
           "/",
           "/team/",
+          "/about/",
           "/catalog/",
+          "/collections/",
           "/how-it-works/",
           "/services/",
-          "/about/",
-          "/contact/",
-          "/collections/"
+          "/contact/"
         ]
       },
       "index_status": "Not inspected",
@@ -5417,6 +5555,16 @@
         "https://petrajewelryfactory.com/#/home:collection",
         "https://petrajewelryfactory.com/#/services",
         "https://petrajewelryfactory.com/#/team"
+      ],
+      "note": "URL variants share one HTTP document. Review routing; do not merge automatically."
+    },
+    {
+      "request_url": "https://petrajewelryfactory.com/contract-manufacturing/",
+      "urls": [
+        "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/contract-manufacturing/#development-and-manufacturing-support",
+        "https://petrajewelryfactory.com/contract-manufacturing/#from-your-brief-to-a-production-plan",
+        "https://petrajewelryfactory.com/contract-manufacturing/#start-with-what-matters-to-the-design"
       ],
       "note": "URL variants share one HTTP document. Review routing; do not merge automatically."
     }
@@ -5602,6 +5750,14 @@
       "branded": false
     },
     {
+      "query": "custom stainless steel pearl bracelet manufacturer",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 47.0,
+      "branded": false
+    },
+    {
       "query": "custom stainless steel pearl jewelry set manufacturer",
       "clicks": 0,
       "impressions": 1,
@@ -5668,9 +5824,9 @@
     {
       "query": "petra jewelry",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 9.0,
+      "position": 8.88,
       "branded": true
     },
     {
@@ -5695,6 +5851,14 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 40.0,
+      "branded": false
+    },
+    {
+      "query": "private label fine jewelry",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 54.0,
       "branded": false
     },
     {
@@ -5956,7 +6120,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-06T17:31:25.568208+00:00",
+  "content_generated_at": "2026-12-07T22:14:27.228499+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -5969,20 +6133,20 @@
     "Priority scores organize review work; they do not forecast traffic gains."
   ],
   "overall_metrics": {
-    "total_clicks": 8,
-    "total_impressions": 169,
-    "avg_ctr": 4.734,
-    "avg_position": 26.23,
-    "period_start": "2026-11-06",
-    "period_end": "2026-12-03"
+    "total_clicks": 10,
+    "total_impressions": 173,
+    "avg_ctr": 5.78,
+    "avg_position": 26.06,
+    "period_start": "2026-11-07",
+    "period_end": "2026-12-04"
   },
   "top_pages": [
     {
       "page": "/services/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 2.0
     },
     {
       "page": "/#/services",
@@ -5992,18 +6156,39 @@
       "position": null
     },
     {
+      "page": "/contract-manufacturing/#development-and-manufacturing-support",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 3.0
+    },
+    {
+      "page": "/contract-manufacturing/#from-your-brief-to-a-production-plan",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 3.0
+    },
+    {
+      "page": "/contract-manufacturing/#start-with-what-matters-to-the-design",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 3.0
+    },
+    {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 16,
       "ctr": 0.0,
-      "position": 37.93
+      "position": 33.44
     },
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 23,
       "ctr": 0.0,
-      "position": 25.55
+      "position": 25.09
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -6029,9 +6214,9 @@
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
       "clicks": 1,
-      "impressions": 8,
-      "ctr": 12.5,
-      "position": 28.25
+      "impressions": 10,
+      "ctr": 10.0,
+      "position": 27.7
     },
     {
       "page": "/stainless-steel-jewelry-manufacturer/earrings/",
@@ -6063,24 +6248,24 @@
     },
     {
       "page": "/",
-      "clicks": 6,
-      "impressions": 61,
-      "ctr": 9.836,
-      "position": 11.41
+      "clicks": 7,
+      "impressions": 62,
+      "ctr": 11.29,
+      "position": 10.82
     },
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0.0,
-      "position": 53.13
+      "position": 49.94
     },
     {
       "page": "/team/",
-      "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.692,
-      "position": 8.92
+      "clicks": 2,
+      "impressions": 16,
+      "ctr": 12.5,
+      "position": 8.0
     },
     {
       "page": "/#/about",
@@ -6106,16 +6291,16 @@
     {
       "page": "/about/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 2.0
     },
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 9,
       "ctr": 0.0,
-      "position": 24.29
+      "position": 19.56
     },
     {
       "page": "/category/uncategorized/page/2/",
@@ -6127,9 +6312,9 @@
     {
       "page": "/collections/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 2.0
     },
     {
       "page": "/contact/",
@@ -6150,7 +6335,7 @@
       "clicks": 0,
       "impressions": 9,
       "ctr": 0.0,
-      "position": 9.22
+      "position": 9.44
     },
     {
       "page": "/quality-control/",
@@ -6218,9 +6403,9 @@
     {
       "page": "/sustainability/",
       "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 2.0
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
     }
   ]
 }

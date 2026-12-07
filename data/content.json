@@ -146,9 +146,11 @@
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -160,9 +162,8 @@
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
-        "/sustainability/",
         "/services/",
-        "/about/",
+        "/sustainability/",
         "/contact/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
@@ -171,8 +172,95 @@
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
-        "/resources/jewelry-finish-review/",
-        "/collections/"
+        "/resources/jewelry-finish-review/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/team/",
+      "path": "/team/",
+      "final_url": "https://petrajewelryfactory.com/team/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "Meet the Petra Jewelry Team | Petra Jewelry",
+      "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
+      "canonical": "https://petrajewelryfactory.com/team/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "A name behind every piece."
+        },
+        {
+          "level": "h2",
+          "text": "Meet our leadership"
+        },
+        {
+          "level": "h2",
+          "text": "We started on your side of the table."
+        },
+        {
+          "level": "h2",
+          "text": "One team. One standard."
+        },
+        {
+          "level": "h3",
+          "text": "We know what it means to trust someone with an idea."
+        },
+        {
+          "level": "h3",
+          "text": "The same bar for every piece, no matter who signs it off."
+        },
+        {
+          "level": "h3",
+          "text": "Your project has a name, a desk, and a phone number."
+        },
+        {
+          "level": "h2",
+          "text": "Let’s make what’s next"
+        },
+        {
+          "level": "h2",
+          "text": "Inside Petra."
+        }
+      ],
+      "word_count": 192,
+      "robots": [
+        ""
+      ],
+      "schema_types": [
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
+      "schema_errors": 0,
+      "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/about/",
+        "https://petrajewelryfactory.com/catalog/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/sustainability/",
+        "https://petrajewelryfactory.com/team/"
+      ],
+      "body_links": [
+        "https://petrajewelryfactory.com/contact/"
+      ],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/",
+        "/about/",
+        "/catalog/",
+        "/collections/",
+        "/how-it-works/",
+        "/services/",
+        "/sustainability/",
+        "/contact/"
       ]
     },
     {
@@ -302,42 +390,46 @@
       ]
     },
     {
-      "url": "https://petrajewelryfactory.com/team/",
-      "path": "/team/",
-      "final_url": "https://petrajewelryfactory.com/team/",
+      "url": "https://petrajewelryfactory.com/about/",
+      "path": "/about/",
+      "final_url": "https://petrajewelryfactory.com/about/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "Meet the Petra Jewelry Team | Petra Jewelry",
-      "description": "Meet the people behind Petra Jewelry’s design, development, production and quality work. Start a conversation about your next jewelry collection.",
-      "canonical": "https://petrajewelryfactory.com/team/",
+      "title": "About Petra Jewelry | Manufacturing for Brands",
+      "description": "Meet Petra Jewelry and explore our approach to jewelry development and manufacturing, with factories in Dongguan and a design studio in Shenzhen.",
+      "canonical": "https://petrajewelryfactory.com/about/",
       "headings": [
         {
           "level": "h1",
-          "text": "A name behind every piece."
+          "text": "Rooted in craft. Driven by precision."
         },
         {
           "level": "h2",
-          "text": "Meet our leadership"
+          "text": "Our story"
         },
         {
           "level": "h2",
-          "text": "We started on your side of the table."
+          "text": "What sets us apart"
+        },
+        {
+          "level": "h3",
+          "text": "One managed process"
+        },
+        {
+          "level": "h3",
+          "text": "On-ground team"
+        },
+        {
+          "level": "h3",
+          "text": "Transparency-first"
+        },
+        {
+          "level": "h3",
+          "text": "Scalable support"
         },
         {
           "level": "h2",
-          "text": "One team. One standard."
-        },
-        {
-          "level": "h3",
-          "text": "We know what it means to trust someone with an idea."
-        },
-        {
-          "level": "h3",
-          "text": "The same bar for every piece, no matter who signs it off."
-        },
-        {
-          "level": "h3",
-          "text": "Your project has a name, a desk, and a phone number."
+          "text": "Global meets local"
         },
         {
           "level": "h2",
@@ -348,7 +440,7 @@
           "text": "Inside Petra."
         }
       ],
-      "word_count": 192,
+      "word_count": 179,
       "robots": [
         ""
       ],
@@ -357,9 +449,9 @@
         "WebPage",
         "WebSite"
       ],
-      "schema_hash": "cc1ca1a92f8ec83a82b5f3ba945706ad8d4946ea9354f3a952ce9daec942b53f",
+      "schema_hash": "8fe5fa1327abdb0700e24cb7582821cce36c2f54b30b40e565e053be38a1afbb",
       "schema_errors": 0,
-      "text": "A name behind every piece.\nEvery promise has a face.\nMeet the people you would work with. Western and Chinese leadership, united by one standard: standing behind your product.\nWe started on your side of the table.\nWe were jewelry designers and brand builders, sending files into a black box and waiting to see what came back.\nBeautiful work arrived too slowly. Faster production fell short. Middlemen stood between the brand and the people making it.\nSo we built a different kind of partner.\nOne team. One standard.\nFrom the master you sign\nto the carton we seal.\nWe know what it means to trust someone with an idea.\nWe began as jewelry designers and brand builders. Your point of view is where our story started.\nThe same bar for every piece, no matter who signs it off.\nWestern and Chinese leadership share one quality standard. A sample passes or it goes back, and you hear about it either way.\nYour project has a name, a desk, and a phone number.\nNo agents, no middlemen. You work directly with the people in Shenzhen and Dongguan who design, make, and ship your product.",
+      "text": "About us\nA trusted manufacturing partner to today’s most forward-thinking jewelry brands, built on experience, integrity, and relentless attention to detail.\nOur story\nFounded in 2017, Petra Jewelry bridges creative brands and expert manufacturing. Our team brings decades of combined experience in global brand-building and high-volume production.\nTrusted by brands like ASOS, Guess and Nordstrom, we make fashion jewelry in sterling silver and stainless steel, and run one of the region’s largest chain-making facilities.\nWhy Petra\n- 01 One managed process Design, sampling, setting, QC and fulfillment, with casting and plating managed and inspected by our team\n- 02 On-ground team Western-Chinese leadership with strong factory ties\n- 03 Transparency-first Clear pricing, real timelines, and open communication\n- 04 Scalable support From small runs to mass-market rollouts\nTell us what you want to make.\nWe reply within 24 hours. Minimums start from 200 units.\nOur hybrid leadership structure means you’re getting the best of both worlds: international quality standards with the speed and cost-efficiency of Chinese manufacturing.\n- Countries\nserved\n  30\n- Global\npartners\n  15\n- Skilled\nartisans\n  200",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/about/",
@@ -374,19 +466,25 @@
         "https://petrajewelryfactory.com/team/"
       ],
       "body_links": [
-        "https://petrajewelryfactory.com/contact/"
+        "https://petrajewelryfactory.com/catalog/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/sustainability/",
+        "https://petrajewelryfactory.com/team/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/",
+        "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
         "/catalog/",
+        "/collections/",
+        "/contract-manufacturing/",
         "/how-it-works/",
-        "/sustainability/",
+        "/private-label/",
         "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
+        "/sustainability/",
+        "/contact/"
       ]
     },
     {
@@ -467,12 +565,197 @@
       "incoming_links": [
         "/",
         "/team/",
-        "/how-it-works/",
-        "/sustainability/",
-        "/services/",
         "/about/",
+        "/collections/",
+        "/how-it-works/",
+        "/services/",
+        "/sustainability/",
+        "/contact/"
+      ]
+    },
+    {
+      "url": "https://petrajewelryfactory.com/collections/",
+      "path": "/collections/",
+      "final_url": "https://petrajewelryfactory.com/collections/",
+      "http_status": 200,
+      "crawl_status": "checked",
+      "title": "Jewelry Collections for Brands | Petra Jewelry",
+      "description": "Browse Petra Jewelry collection designs, shortlist pieces and request manufacturing options for your brand. Explore rings, necklaces, earrings and bracelets.",
+      "canonical": "https://petrajewelryfactory.com/collections/",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Start with ours. Make it yours."
+        },
+        {
+          "level": "h2",
+          "text": "Fine"
+        },
+        {
+          "level": "h3",
+          "text": "Necklaces"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h3",
+          "text": "Rings"
+        },
+        {
+          "level": "h3",
+          "text": "Earrings"
+        },
+        {
+          "level": "h2",
+          "text": "Light"
+        },
+        {
+          "level": "h3",
+          "text": "Necklaces"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h3",
+          "text": "Rings"
+        },
+        {
+          "level": "h3",
+          "text": "Earrings"
+        },
+        {
+          "level": "h2",
+          "text": "Links"
+        },
+        {
+          "level": "h3",
+          "text": "Necklaces"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h2",
+          "text": "Signet"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h3",
+          "text": "Rings"
+        },
+        {
+          "level": "h2",
+          "text": "Talisman"
+        },
+        {
+          "level": "h3",
+          "text": "Necklaces"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h3",
+          "text": "Earrings"
+        },
+        {
+          "level": "h3",
+          "text": "Charms"
+        },
+        {
+          "level": "h2",
+          "text": "Sculpted"
+        },
+        {
+          "level": "h3",
+          "text": "Necklaces"
+        },
+        {
+          "level": "h3",
+          "text": "Bracelets"
+        },
+        {
+          "level": "h3",
+          "text": "Rings"
+        },
+        {
+          "level": "h3",
+          "text": "Earrings"
+        },
+        {
+          "level": "h2",
+          "text": "Let’s make what’s next"
+        },
+        {
+          "level": "h2",
+          "text": "Inside Petra."
+        }
+      ],
+      "word_count": 1521,
+      "robots": [
+        ""
+      ],
+      "schema_types": [
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_hash": "e2cbd5c272e882b810fe024038efb911c62731b3fb0e21a1597113323843f40a",
+      "schema_errors": 0,
+      "text": "The collection\nCollection 01\nFine\nThin chains, bangles and bands.\nNecklaces\nFine\n- Herringbone ChainPJ-FN-01 · Gold\n- Twist ChainPJ-FN-02 · Gold\n- Slider LariatPJ-FN-03 · Gold\n- Oval Link ChainPJ-FN-04 · Gold\n- Rice Bead ChainPJ-FN-05 · Gold\n- Bead Link ChainPJ-FN-06 · Gold\n- Fine Curb ChainPJ-FN-11 · Gold\n- Stone Station ChainPJ-FN-34 · Gold\n- Bar Station ChainPJ-FN-35 · Gold\n- Twist Bar ChainPJ-FN-36 · Gold\n- Wire CollarPJ-FN-37 · Gold\n- Drop Fringe CollarPJ-FN-38 · Gold\nBracelets\nFine\n- Polished BanglePJ-FN-12 · Gold\n- Open BanglePJ-FN-13 · Gold\n- Oval BanglePJ-FN-14 · Gold\n- Oval Link BraceletPJ-FN-15 · Gold\n- Bead Station BraceletPJ-FN-16 · Gold\n- Fine Curb BraceletPJ-FN-18 · Gold\n- Drop Charm ChainPJ-FN-19 · Gold\n- Seed Pearl StrandPJ-FN-20 · Gold\n- Double ChainPJ-FN-21 · Gold\n- Bezel Station BraceletPJ-FN-39 · Gold\n- Half-Round BanglePJ-FN-40 · Gold\n- Flat BanglePJ-FN-41 · Gold\nRings\nFine\n- Open OvalPJ-FN-22 · Gold\n- Wire BandPJ-FN-23 · Gold\n- Diamond-Cut BandPJ-FN-24 · Gold\n- Love Knot RingPJ-FN-25 · Gold\n- Knot RingPJ-FN-26 · Gold\n- Beaded BandPJ-FN-27 · Gold\n- Satin SpherePJ-FN-28 · Gold\n- Half-Round BandPJ-FN-29 · Gold\n- Sphere RingPJ-FN-30 · Gold\n- Chain RingPJ-FN-31 · Gold\nEarrings\nFine\n- Wire Hoop DropsPJ-FN-32 · Gold\n- Long TeardropsPJ-FN-33 · Gold\n- Oval Hoop DropsPJ-FN-42 · Gold\n- Spike ThreadersPJ-FN-43 · Silver\nCollection 02\nLight\nStone-set and pearl pieces, from tennis bracelets to studs.\nNecklaces\nLight\n- Bloom PendantPJ-LT-01 · Gold\n- Marquise StationPJ-LT-02 · Gold\n- Cushion StationPJ-LT-03 · Gold\n- Riviera NecklacePJ-LT-04 · Gold\n- Open DropPJ-LT-05 · Gold\n- Pearl TeardropPJ-LT-06 · Gold\n- Twist DropPJ-LT-07 · Gold\n- Pearl Y-LariatPJ-LT-08 · Gold\n- Pear Duo NecklacePJ-LT-33 · Gold\n- Pear Trefoil NecklacePJ-LT-34 · Gold\n- Asscher Bezel PendantPJ-LT-35 · Gold\nBracelets\nLight\n- Knot TennisPJ-LT-09 · Gold\n- Twist TennisPJ-LT-10 · Gold\n- Graduated TennisPJ-LT-11 · Gold\n- Wave Bezel BanglePJ-LT-12 · Gold\n- Bezel LinePJ-LT-13 · Gold\n- Three Stone BanglePJ-LT-14 · Gold\n- Solitaire ChainPJ-LT-15 · Gold\n- Station ChainPJ-LT-16 · Gold\n- Bezel LinkPJ-LT-17 · Gold\n- Double Chain SolitairePJ-LT-36 · Gold\n- Bezel TennisPJ-LT-37 · Gold\n- Marquise Station BraceletPJ-LT-38 · Gold\n- Marquise TennisPJ-LT-39 · Gold\nRings\nLight\n- Marquise BandPJ-LT-18 · Gold\n- Baguette BezelPJ-LT-19 · Gold\n- Duo BezelPJ-LT-20 · Gold\n- TrilogyPJ-LT-21 · Gold\n- Star SolitairePJ-LT-22 · Gold\n- Cushion DuoPJ-LT-23 · Gold\n- Asscher BezelPJ-LT-24 · Gold\n- Infinity LinkPJ-LT-25 · Gold\n- Pavé KnotPJ-LT-26 · Gold\n- Scatter DomePJ-LT-40 · Gold\n- Pear Duo RingPJ-LT-41 · Gold\n- Wave Pavé BandPJ-LT-42 · Gold\n- Trio Cluster RingPJ-LT-43 · Gold\n- Trillion BandPJ-LT-44 · Gold\n- Marquise Bloom RingPJ-LT-45 · Gold\n- Pavé BandPJ-LT-46 · Silver\n- Two Stone RingPJ-LT-47 · Gold\nEarrings\nLight\n- Pendulum DropsPJ-LT-27 · Gold\n- Cushion Halo StudsPJ-LT-28 · Gold\n- Pear Halo StudsPJ-LT-29 · Gold\n- Flower Cluster StudsPJ-LT-30 · Gold\n- Pear Bezel StudsPJ-LT-31 · Gold\n- Oval Bezel StudsPJ-LT-32 · Gold\n- Cushion Dot StudsPJ-LT-48 · Gold\n- Asscher StudsPJ-LT-49 · Gold\n- Pebble Trillion StudsPJ-LT-50 · Gold\n- Duo Bezel StudsPJ-LT-51 · Gold\n- Trillion StudsPJ-LT-52 · Gold\n- Oval Cluster StudsPJ-LT-53 · Gold\n- Quad StudsPJ-LT-54 · Gold\n- Baguette HuggiesPJ-LT-55 · Gold\n- Halo DropsPJ-LT-56 · Gold\n- Triangle Frame DropsPJ-LT-57 · Silver\nCollection 03\nLinks\nChunkier chains: curb, paperclip and bead links.\nNecklaces\nLinks\n- Curb ChainPJ-LK-04 · Gold\n- Curb Drop NecklacePJ-LK-17 · Gold\n- Ring Pendant ChainPJ-LK-18 · Gold\n- Link Ring NecklacePJ-LK-19 · Gold\nBracelets\nLinks\n- Bold PaperclipPJ-LK-07 · Gold\n- Paperclip ChainPJ-LK-08 · Gold\n- Pavé Link ChainPJ-LK-09 · Gold\n- Link & LightPJ-LK-10 · Gold\n- Curb BraceletPJ-LK-11 · Gold\n- Olive Bead ChainPJ-LK-12 · Gold\n- Pebble ChainPJ-LK-13 · Gold\n- Bezel Oval LinkPJ-LK-20 · Gold\n- Disc Link BraceletPJ-LK-21 · Gold\n- Stone Paperclip BraceletPJ-LK-22 · Gold\n- Square Link BraceletPJ-LK-23 · Gold\n- Slim Paperclip BraceletPJ-LK-24 · Gold\n- Twist Link BraceletPJ-LK-25 · Silver\nCollection 04\nSignet\nSignet rings, dome rings and bangles.\nBracelets\nSignet\n- Signet BanglePJ-SG-06 · Gold\n- Dome BanglePJ-SG-07 · Gold\n- Bezel BanglePJ-SG-22 · Gold\nRings\nSignet\n- Square SignetPJ-SG-08 · Gold\n- Cushion SignetPJ-SG-10 · Gold\n- Oval SignetPJ-SG-11 · Gold\n- Five RidgePJ-SG-18 · Gold\n- Pebble DomePJ-SG-19 · Gold\n- Polished DomePJ-SG-20 · Silver\n- Cable DomePJ-SG-21 · Silver\n- Pear SignetPJ-SG-23 · Gold\n- Open Cushion SignetPJ-SG-24 · Gold\n- Constellation SignetPJ-SG-25 · Gold\n- Baguette SignetPJ-SG-26 · Silver\n- Frame SignetPJ-SG-27 · Silver\n- Open Facet SignetPJ-SG-28 · Silver\n- Split SignetPJ-SG-29 · Silver\n- Hammered BandPJ-SG-30 · Silver\n- Hammered DomePJ-SG-31 · Silver\nCollection 05\nTalisman\nPendants with meaning: compasses, coins and locks.\nNecklaces\nTalisman\n- Engraved CompassPJ-TL-01 · Gold\n- Compass on Rope ChainPJ-TL-02 · Gold\n- Spiral CoinPJ-TL-03 · Gold\n- PadlockPJ-TL-04 · Gold\n- Lock & KeyPJ-TL-05 · Gold\n- Mobile PendantPJ-TL-06 · Gold\n- Turning PointPJ-TL-07 · Gold\n- Turning Point OvalPJ-TL-08 · Gold\n- Star Compass CoinPJ-TL-12 · Gold\n- Rose CoinPJ-TL-13 · Gold\n- Bar TagPJ-TL-14 · Gold\n- Scroll CapsulePJ-TL-15 · Gold\n- Double HeartPJ-TL-16 · Gold\n- Five Charm NecklacePJ-TL-17 · Gold\n- Layered Charm NecklacePJ-TL-18 · Gold\n- Charm Bar NecklacePJ-TL-19 · Gold\n- Hammered Split CoinPJ-TL-20 · Silver\n- Toggle PendantPJ-TL-21 · Silver\n- Spike PendantPJ-TL-22 · Silver\nBracelets\nTalisman\n- Turning Point BraceletPJ-TL-11 · Gold\n- Charm Paperclip BraceletPJ-TL-23 · Gold\n- Star Paperclip BraceletPJ-TL-24 · Gold\n- Daisy BanglePJ-TL-25 · Gold\n- Eye BraceletPJ-TL-26 · Silver\nEarrings\nTalisman\n- Moon & Star HuggiesPJ-TL-27 · Gold\nCharms\nTalisman\n- Charm Set: Star, Bow, MoonPJ-TL-28 · Gold\n- Charm Set: Shell, Pearl, SunPJ-TL-29 · Gold\nCollection 06\nSculpted\nSoft, molten shapes across cuffs, rings, hoops and studs.\nNecklaces\nSculpted\n- Orbit LoopPJ-SC-01 · Silver\n- Open OrbitPJ-SC-02 · Silver\n- Open FramePJ-SC-03 · Gold\n- Molten HeartPJ-SC-04 · Gold\n- Knotted LariatPJ-SC-05 · Gold\n- WavePJ-SC-06 · Gold\n- Tide PendantPJ-SC-07 · Gold\n- Open ArcPJ-SC-08 · Gold\n- Möbius TrianglePJ-SC-09 · Silver\n- Draped SquarePJ-SC-10 · Silver\n- Trefoil FoldPJ-SC-11 · Silver\n- Rose SpiralPJ-SC-12 · Silver\n- Shell RidgePJ-SC-13 · Silver\n- SailPJ-SC-14 · Silver\n- Bean FoldPJ-SC-15 · Silver\n- Open TeardropPJ-SC-16 · Silver\n- Open FigurePJ-SC-17 · Silver\n- Crescent TrioPJ-SC-18 · Silver\n- Twisted FramePJ-SC-19 · Silver\n- Triple Drop NecklacePJ-SC-76 · Gold\n- Open Form PendantPJ-SC-77 · Silver\n- Twist Halo PendantPJ-SC-78 · Silver\n- Fan PendantPJ-SC-79 · Silver\n- Kite PendantPJ-SC-80 · Silver\nBracelets\nSculpted\n- Three Waves CuffPJ-SC-20 · Gold\n- Ridge BanglePJ-SC-21 · Gold\n- Woven CuffPJ-SC-22 · Gold\n- Knotted Mesh CuffPJ-SC-23 · Gold\n- Double Wave BanglePJ-SC-24 · Gold\n- Coil BanglePJ-SC-25 · Gold\n- Rolling Bead CuffPJ-SC-26 · Gold\n- Fold CuffPJ-SC-27 · Silver\n- Hollow CuffPJ-SC-28 · Silver\n- Möbius LinkPJ-SC-29 · Silver\n- Möbius BanglePJ-SC-30 · Silver\n- Bent BanglePJ-SC-31 · Silver\n- Overlap CuffPJ-SC-32 · Silver\n- Two Pebble CuffPJ-SC-33 · Silver\n- Horn CuffPJ-SC-34 · Silver\n- Twist Pavé BanglePJ-SC-35 · Silver\n- Channel Wave BanglePJ-SC-36 · Silver\n- Ripple LinkPJ-SC-37 · Silver\n- Pebble Station BraceletPJ-SC-81 · Silver\n- Wave Bar BraceletPJ-SC-82 · Silver\n- Wave Hinged BanglePJ-SC-83 · Silver\n- Double Chain WavePJ-SC-84 · Silver\n- Crater CuffPJ-SC-85 · Silver\nRings\nSculpted\n- Fan DomePJ-SC-38 · Silver\n- Fold RingPJ-SC-39 · Silver\n- Bridge RingPJ-SC-40 · Silver\n- Double Wave DomePJ-SC-41 · Silver\n- Saddle SignetPJ-SC-42 · Silver\n- Dune SignetPJ-SC-43 · Silver\n- River DomePJ-SC-44 · Silver\n- Outline RingPJ-SC-45 · Silver\n- Shell RingPJ-SC-46 · Silver\n- Pivot RingPJ-SC-47 · Silver\n- Hollow & PebblePJ-SC-48 · Silver\n- Petal DishPJ-SC-49 · Silver\n- Half ShellPJ-SC-50 · Silver\n- Plume WrapPJ-SC-51 · Silver\n- Crest TrioPJ-SC-52 · Silver\n- Open Wave RingPJ-SC-53 · Silver\n- Crescent & StonePJ-SC-54 · Silver\n- Crest RingPJ-SC-86 · Gold\n- Branch WrapPJ-SC-87 · Silver\n- Loop WrapPJ-SC-88 · Silver\n- Open Square RingPJ-SC-89 · Silver\n- Fin WrapPJ-SC-90 · Silver\n- Outline DuoPJ-SC-91 · Silver\n- Step RingPJ-SC-92 · Silver\n- Swirl SolitairePJ-SC-93 · Silver\n- Ribbon DomePJ-SC-94 · Silver\n- Ripple Shield RingPJ-SC-95 · Silver\nEarrings\nSculpted\n- Twist DropsPJ-SC-55 · Silver\n- Molten HoopsPJ-SC-56 · Silver\n- Door KnockersPJ-SC-57 · Silver\n- Pear Fold DropsPJ-SC-58 · Silver\n- Open Link DropsPJ-SC-59 · Silver\n- Leaf DropsPJ-SC-60 · Silver\n- Petal HooksPJ-SC-61 · Silver\n- Spiral HoopsPJ-SC-62 · Silver\n- Fold HoopsPJ-SC-63 · Silver\n- Dome HuggiesPJ-SC-64 · Silver\n- Ribbon Drop HuggiesPJ-SC-65 · Silver\n- Flame HuggiesPJ-SC-66 · Silver\n- Fold HuggiesPJ-SC-67 · Silver\n- Pebble ClimberPJ-SC-68 · Silver\n- Sprout ClimbersPJ-SC-69 · Silver\n- Curl StudsPJ-SC-70 · Silver\n- Cushion StudsPJ-SC-71 · Silver\n- Rose StudsPJ-SC-72 · Silver\n- Pebble StudsPJ-SC-73 · Silver\n- Twist StudsPJ-SC-74 · Silver\n- Arch StudsPJ-SC-75 · Silver\n- Molten Pearl StudsPJ-SC-96 · Gold\n- Twist HoopsPJ-SC-97 · Gold\n- Puff Heart StudsPJ-SC-98 · Silver\n- Drip EarringsPJ-SC-99 · Silver\n- Mobile StudsPJ-SC-100 · Silver\n- Step ClimbersPJ-SC-101 · Silver\n- Fan StudsPJ-SC-102 · Silver\n- Leaf Drop StudsPJ-SC-103 · Silver\n- Curve Drop HuggiePJ-SC-104 · Silver\n- Folded Cushion StudsPJ-SC-105 · Silver\n- Shell Fan StudsPJ-SC-106 · Silver",
+      "links": [
+        "https://petrajewelryfactory.com/",
+        "https://petrajewelryfactory.com/about/",
+        "https://petrajewelryfactory.com/catalog/",
+        "https://petrajewelryfactory.com/collections/",
+        "https://petrajewelryfactory.com/contact/",
+        "https://petrajewelryfactory.com/contract-manufacturing/",
+        "https://petrajewelryfactory.com/how-it-works/",
+        "https://petrajewelryfactory.com/resources/",
+        "https://petrajewelryfactory.com/services/",
+        "https://petrajewelryfactory.com/sustainability/",
+        "https://petrajewelryfactory.com/team/"
+      ],
+      "body_links": [],
+      "fragment_links": [],
+      "issues": [],
+      "incoming_links": [
+        "/",
+        "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
+        "/catalog/",
+        "/contract-manufacturing/",
+        "/how-it-works/",
+        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+        "/private-label/",
+        "/quality-control/",
+        "/resources/",
+        "/resources/jewelry-development-record/",
+        "/resources/jewelry-manufacturing-brief/",
+        "/resources/silver-jewelry-sampling/",
+        "/resources/stainless-steel-material-specification/",
+        "/resources/stainless-steel-repeat-orders/",
+        "/services/",
+        "/sustainability/",
         "/contact/",
-        "/collections/"
+        "/resources/stainless-steel-sample-approval/",
+        "/resources/stainless-steel-finishes/",
+        "/stainless-steel-jewelry-manufacturer/rings/",
+        "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
+        "/silver-jewelry-manufacturer/",
+        "/resources/stainless-steel-vs-silver/",
+        "/stainless-steel-jewelry-manufacturer/earrings/",
+        "/resources/jewelry-finish-review/"
       ]
     },
     {
@@ -569,18 +852,18 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/how-it-works/",
         "/private-label/",
         "/quality-control/",
         "/resources/",
-        "/sustainability/",
         "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
+        "/sustainability/",
+        "/contact/"
       ]
     },
     {
@@ -677,17 +960,17 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/contract-manufacturing/",
         "/private-label/",
         "/quality-control/",
-        "/sustainability/",
         "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
+        "/sustainability/",
+        "/contact/"
       ]
     },
     {
@@ -1116,9 +1399,11 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -1129,9 +1414,8 @@
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
-        "/sustainability/",
         "/services/",
-        "/about/",
+        "/sustainability/",
         "/contact/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
@@ -1140,8 +1424,7 @@
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
-        "/resources/jewelry-finish-review/",
-        "/collections/"
+        "/resources/jewelry-finish-review/"
       ]
     },
     {
@@ -1599,96 +1882,6 @@
       ]
     },
     {
-      "url": "https://petrajewelryfactory.com/sustainability/",
-      "path": "/sustainability/",
-      "final_url": "https://petrajewelryfactory.com/sustainability/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "Our Manufacturing Approach | Petra Jewelry",
-      "description": "Explore Petra Jewelry’s approach to responsible manufacturing, materials, quality checks and production. Discuss requirements and evidence for your project.",
-      "canonical": "https://petrajewelryfactory.com/sustainability/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "Our commitment to sustainability"
-        },
-        {
-          "level": "h2",
-          "text": "Global perspective. Local precision."
-        },
-        {
-          "level": "h2",
-          "text": "Our approach"
-        },
-        {
-          "level": "h3",
-          "text": "Ethical Sourcing"
-        },
-        {
-          "level": "h3",
-          "text": "Eco-Conscious Manufacturing"
-        },
-        {
-          "level": "h3",
-          "text": "Waste Management & Recycling"
-        },
-        {
-          "level": "h2",
-          "text": "Continuous Improvement"
-        },
-        {
-          "level": "h2",
-          "text": "Let’s make what’s next"
-        },
-        {
-          "level": "h2",
-          "text": "Inside Petra."
-        }
-      ],
-      "word_count": 151,
-      "robots": [
-        ""
-      ],
-      "schema_types": [
-        "Organization",
-        "WebPage",
-        "WebSite"
-      ],
-      "schema_hash": "4199516e088f8f04c677c007133da5888bd224f392db49a45111168d0577b7f2",
-      "schema_errors": 0,
-      "text": "Sustainability is part of how we manufacture, not an afterthought. Below are our memberships and certifications, and what we do day to day.\n- Sedex member\n- amfori BSCI\n- ISO certified\n- FSC Packaging\n- Recycled Metals\n- Ethical Sourcing\nOur approach\nEthical Sourcing\nWe work only with vetted suppliers who meet strict ethical and environmental standards, ensuring our metals, stones, and materials are responsibly sourced.\nEco-Conscious Manufacturing\nOur managed production process allows us to minimize waste and energy use at every stage, from design and casting to finishing and fulfillment.\nWaste Management & Recycling\nWe recycle precious metals, reuse materials, and responsibly dispose of manufacturing byproducts.\nTell us what you want to make.\nWe reply within 24 hours. Minimums start from 200 units.\nContinuous\nImprovement\nWe regularly review and refine our processes, working closely with our partners to raise the bar on responsibility and transparency across the supply chain.",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
-        "https://petrajewelryfactory.com/catalog/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/services/",
-        "https://petrajewelryfactory.com/sustainability/",
-        "https://petrajewelryfactory.com/team/"
-      ],
-      "body_links": [
-        "https://petrajewelryfactory.com/about/",
-        "https://petrajewelryfactory.com/catalog/",
-        "https://petrajewelryfactory.com/contact/"
-      ],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/",
-        "/team/",
-        "/catalog/",
-        "/how-it-works/",
-        "/services/",
-        "/about/",
-        "/contact/",
-        "/collections/"
-      ]
-    },
-    {
       "url": "https://petrajewelryfactory.com/services/",
       "path": "/services/",
       "final_url": "https://petrajewelryfactory.com/services/",
@@ -1776,59 +1969,55 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/private-label/",
         "/sustainability/",
-        "/about/",
-        "/contact/",
-        "/collections/"
+        "/contact/"
       ]
     },
     {
-      "url": "https://petrajewelryfactory.com/about/",
-      "path": "/about/",
-      "final_url": "https://petrajewelryfactory.com/about/",
+      "url": "https://petrajewelryfactory.com/sustainability/",
+      "path": "/sustainability/",
+      "final_url": "https://petrajewelryfactory.com/sustainability/",
       "http_status": 200,
       "crawl_status": "checked",
-      "title": "About Petra Jewelry | Manufacturing for Brands",
-      "description": "Meet Petra Jewelry and explore our approach to jewelry development and manufacturing, with factories in Dongguan and a design studio in Shenzhen.",
-      "canonical": "https://petrajewelryfactory.com/about/",
+      "title": "Our Manufacturing Approach | Petra Jewelry",
+      "description": "Explore Petra Jewelry’s approach to responsible manufacturing, materials, quality checks and production. Discuss requirements and evidence for your project.",
+      "canonical": "https://petrajewelryfactory.com/sustainability/",
       "headings": [
         {
           "level": "h1",
-          "text": "Rooted in craft. Driven by precision."
+          "text": "Our commitment to sustainability"
         },
         {
           "level": "h2",
-          "text": "Our story"
+          "text": "Global perspective. Local precision."
         },
         {
           "level": "h2",
-          "text": "What sets us apart"
+          "text": "Our approach"
         },
         {
           "level": "h3",
-          "text": "One managed process"
+          "text": "Ethical Sourcing"
         },
         {
           "level": "h3",
-          "text": "On-ground team"
+          "text": "Eco-Conscious Manufacturing"
         },
         {
           "level": "h3",
-          "text": "Transparency-first"
-        },
-        {
-          "level": "h3",
-          "text": "Scalable support"
+          "text": "Waste Management & Recycling"
         },
         {
           "level": "h2",
-          "text": "Global meets local"
+          "text": "Continuous Improvement"
         },
         {
           "level": "h2",
@@ -1839,7 +2028,7 @@
           "text": "Inside Petra."
         }
       ],
-      "word_count": 179,
+      "word_count": 151,
       "robots": [
         ""
       ],
@@ -1848,9 +2037,9 @@
         "WebPage",
         "WebSite"
       ],
-      "schema_hash": "8fe5fa1327abdb0700e24cb7582821cce36c2f54b30b40e565e053be38a1afbb",
+      "schema_hash": "4199516e088f8f04c677c007133da5888bd224f392db49a45111168d0577b7f2",
       "schema_errors": 0,
-      "text": "About us\nA trusted manufacturing partner to today’s most forward-thinking jewelry brands, built on experience, integrity, and relentless attention to detail.\nOur story\nFounded in 2017, Petra Jewelry bridges creative brands and expert manufacturing. Our team brings decades of combined experience in global brand-building and high-volume production.\nTrusted by brands like ASOS, Guess and Nordstrom, we make fashion jewelry in sterling silver and stainless steel, and run one of the region’s largest chain-making facilities.\nWhy Petra\n- 01 One managed process Design, sampling, setting, QC and fulfillment, with casting and plating managed and inspected by our team\n- 02 On-ground team Western-Chinese leadership with strong factory ties\n- 03 Transparency-first Clear pricing, real timelines, and open communication\n- 04 Scalable support From small runs to mass-market rollouts\nTell us what you want to make.\nWe reply within 24 hours. Minimums start from 200 units.\nOur hybrid leadership structure means you’re getting the best of both worlds: international quality standards with the speed and cost-efficiency of Chinese manufacturing.\n- Countries\nserved\n  30\n- Global\npartners\n  15\n- Skilled\nartisans\n  200",
+      "text": "Sustainability is part of how we manufacture, not an afterthought. Below are our memberships and certifications, and what we do day to day.\n- Sedex member\n- amfori BSCI\n- ISO certified\n- FSC Packaging\n- Recycled Metals\n- Ethical Sourcing\nOur approach\nEthical Sourcing\nWe work only with vetted suppliers who meet strict ethical and environmental standards, ensuring our metals, stones, and materials are responsibly sourced.\nEco-Conscious Manufacturing\nOur managed production process allows us to minimize waste and energy use at every stage, from design and casting to finishing and fulfillment.\nWaste Management & Recycling\nWe recycle precious metals, reuse materials, and responsibly dispose of manufacturing byproducts.\nTell us what you want to make.\nWe reply within 24 hours. Minimums start from 200 units.\nContinuous\nImprovement\nWe regularly review and refine our processes, working closely with our partners to raise the bar on responsibility and transparency across the supply chain.",
       "links": [
         "https://petrajewelryfactory.com/",
         "https://petrajewelryfactory.com/about/",
@@ -1865,25 +2054,21 @@
         "https://petrajewelryfactory.com/team/"
       ],
       "body_links": [
+        "https://petrajewelryfactory.com/about/",
         "https://petrajewelryfactory.com/catalog/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/sustainability/",
-        "https://petrajewelryfactory.com/team/"
+        "https://petrajewelryfactory.com/contact/"
       ],
       "fragment_links": [],
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/about/",
         "/catalog/",
-        "/contract-manufacturing/",
+        "/collections/",
         "/how-it-works/",
-        "/private-label/",
-        "/sustainability/",
         "/services/",
-        "/contact/",
-        "/collections/"
+        "/contact/"
       ]
     },
     {
@@ -1955,9 +2140,11 @@
       "issues": [],
       "incoming_links": [
         "/",
-        "/stainless-steel-jewelry-manufacturer/",
         "/team/",
+        "/stainless-steel-jewelry-manufacturer/",
+        "/about/",
         "/catalog/",
+        "/collections/",
         "/contract-manufacturing/",
         "/how-it-works/",
         "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -1969,9 +2156,8 @@
         "/resources/silver-jewelry-sampling/",
         "/resources/stainless-steel-material-specification/",
         "/resources/stainless-steel-repeat-orders/",
-        "/sustainability/",
         "/services/",
-        "/about/",
+        "/sustainability/",
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/",
         "/stainless-steel-jewelry-manufacturer/rings/",
@@ -1979,8 +2165,7 @@
         "/silver-jewelry-manufacturer/",
         "/resources/stainless-steel-vs-silver/",
         "/stainless-steel-jewelry-manufacturer/earrings/",
-        "/resources/jewelry-finish-review/",
-        "/collections/"
+        "/resources/jewelry-finish-review/"
       ]
     },
     {
@@ -2630,193 +2815,8 @@
         "/resources/stainless-steel-sample-approval/",
         "/resources/stainless-steel-finishes/"
       ]
-    },
-    {
-      "url": "https://petrajewelryfactory.com/collections/",
-      "path": "/collections/",
-      "final_url": "https://petrajewelryfactory.com/collections/",
-      "http_status": 200,
-      "crawl_status": "checked",
-      "title": "Jewelry Collections for Brands | Petra Jewelry",
-      "description": "Browse Petra Jewelry collection designs, shortlist pieces and request manufacturing options for your brand. Explore rings, necklaces, earrings and bracelets.",
-      "canonical": "https://petrajewelryfactory.com/collections/",
-      "headings": [
-        {
-          "level": "h1",
-          "text": "Start with ours. Make it yours."
-        },
-        {
-          "level": "h2",
-          "text": "Fine"
-        },
-        {
-          "level": "h3",
-          "text": "Necklaces"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h3",
-          "text": "Rings"
-        },
-        {
-          "level": "h3",
-          "text": "Earrings"
-        },
-        {
-          "level": "h2",
-          "text": "Light"
-        },
-        {
-          "level": "h3",
-          "text": "Necklaces"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h3",
-          "text": "Rings"
-        },
-        {
-          "level": "h3",
-          "text": "Earrings"
-        },
-        {
-          "level": "h2",
-          "text": "Links"
-        },
-        {
-          "level": "h3",
-          "text": "Necklaces"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h2",
-          "text": "Signet"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h3",
-          "text": "Rings"
-        },
-        {
-          "level": "h2",
-          "text": "Talisman"
-        },
-        {
-          "level": "h3",
-          "text": "Necklaces"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h3",
-          "text": "Earrings"
-        },
-        {
-          "level": "h3",
-          "text": "Charms"
-        },
-        {
-          "level": "h2",
-          "text": "Sculpted"
-        },
-        {
-          "level": "h3",
-          "text": "Necklaces"
-        },
-        {
-          "level": "h3",
-          "text": "Bracelets"
-        },
-        {
-          "level": "h3",
-          "text": "Rings"
-        },
-        {
-          "level": "h3",
-          "text": "Earrings"
-        },
-        {
-          "level": "h2",
-          "text": "Let’s make what’s next"
-        },
-        {
-          "level": "h2",
-          "text": "Inside Petra."
-        }
-      ],
-      "word_count": 1521,
-      "robots": [
-        ""
-      ],
-      "schema_types": [
-        "Organization",
-        "WebPage",
-        "WebSite"
-      ],
-      "schema_hash": "e2cbd5c272e882b810fe024038efb911c62731b3fb0e21a1597113323843f40a",
-      "schema_errors": 0,
-      "text": "The collection\nCollection 01\nFine\nThin chains, bangles and bands.\nNecklaces\nFine\n- Herringbone ChainPJ-FN-01 · Gold\n- Twist ChainPJ-FN-02 · Gold\n- Slider LariatPJ-FN-03 · Gold\n- Oval Link ChainPJ-FN-04 · Gold\n- Rice Bead ChainPJ-FN-05 · Gold\n- Bead Link ChainPJ-FN-06 · Gold\n- Fine Curb ChainPJ-FN-11 · Gold\n- Stone Station ChainPJ-FN-34 · Gold\n- Bar Station ChainPJ-FN-35 · Gold\n- Twist Bar ChainPJ-FN-36 · Gold\n- Wire CollarPJ-FN-37 · Gold\n- Drop Fringe CollarPJ-FN-38 · Gold\nBracelets\nFine\n- Polished BanglePJ-FN-12 · Gold\n- Open BanglePJ-FN-13 · Gold\n- Oval BanglePJ-FN-14 · Gold\n- Oval Link BraceletPJ-FN-15 · Gold\n- Bead Station BraceletPJ-FN-16 · Gold\n- Fine Curb BraceletPJ-FN-18 · Gold\n- Drop Charm ChainPJ-FN-19 · Gold\n- Seed Pearl StrandPJ-FN-20 · Gold\n- Double ChainPJ-FN-21 · Gold\n- Bezel Station BraceletPJ-FN-39 · Gold\n- Half-Round BanglePJ-FN-40 · Gold\n- Flat BanglePJ-FN-41 · Gold\nRings\nFine\n- Open OvalPJ-FN-22 · Gold\n- Wire BandPJ-FN-23 · Gold\n- Diamond-Cut BandPJ-FN-24 · Gold\n- Love Knot RingPJ-FN-25 · Gold\n- Knot RingPJ-FN-26 · Gold\n- Beaded BandPJ-FN-27 · Gold\n- Satin SpherePJ-FN-28 · Gold\n- Half-Round BandPJ-FN-29 · Gold\n- Sphere RingPJ-FN-30 · Gold\n- Chain RingPJ-FN-31 · Gold\nEarrings\nFine\n- Wire Hoop DropsPJ-FN-32 · Gold\n- Long TeardropsPJ-FN-33 · Gold\n- Oval Hoop DropsPJ-FN-42 · Gold\n- Spike ThreadersPJ-FN-43 · Silver\nCollection 02\nLight\nStone-set and pearl pieces, from tennis bracelets to studs.\nNecklaces\nLight\n- Bloom PendantPJ-LT-01 · Gold\n- Marquise StationPJ-LT-02 · Gold\n- Cushion StationPJ-LT-03 · Gold\n- Riviera NecklacePJ-LT-04 · Gold\n- Open DropPJ-LT-05 · Gold\n- Pearl TeardropPJ-LT-06 · Gold\n- Twist DropPJ-LT-07 · Gold\n- Pearl Y-LariatPJ-LT-08 · Gold\n- Pear Duo NecklacePJ-LT-33 · Gold\n- Pear Trefoil NecklacePJ-LT-34 · Gold\n- Asscher Bezel PendantPJ-LT-35 · Gold\nBracelets\nLight\n- Knot TennisPJ-LT-09 · Gold\n- Twist TennisPJ-LT-10 · Gold\n- Graduated TennisPJ-LT-11 · Gold\n- Wave Bezel BanglePJ-LT-12 · Gold\n- Bezel LinePJ-LT-13 · Gold\n- Three Stone BanglePJ-LT-14 · Gold\n- Solitaire ChainPJ-LT-15 · Gold\n- Station ChainPJ-LT-16 · Gold\n- Bezel LinkPJ-LT-17 · Gold\n- Double Chain SolitairePJ-LT-36 · Gold\n- Bezel TennisPJ-LT-37 · Gold\n- Marquise Station BraceletPJ-LT-38 · Gold\n- Marquise TennisPJ-LT-39 · Gold\nRings\nLight\n- Marquise BandPJ-LT-18 · Gold\n- Baguette BezelPJ-LT-19 · Gold\n- Duo BezelPJ-LT-20 · Gold\n- TrilogyPJ-LT-21 · Gold\n- Star SolitairePJ-LT-22 · Gold\n- Cushion DuoPJ-LT-23 · Gold\n- Asscher BezelPJ-LT-24 · Gold\n- Infinity LinkPJ-LT-25 · Gold\n- Pavé KnotPJ-LT-26 · Gold\n- Scatter DomePJ-LT-40 · Gold\n- Pear Duo RingPJ-LT-41 · Gold\n- Wave Pavé BandPJ-LT-42 · Gold\n- Trio Cluster RingPJ-LT-43 · Gold\n- Trillion BandPJ-LT-44 · Gold\n- Marquise Bloom RingPJ-LT-45 · Gold\n- Pavé BandPJ-LT-46 · Silver\n- Two Stone RingPJ-LT-47 · Gold\nEarrings\nLight\n- Pendulum DropsPJ-LT-27 · Gold\n- Cushion Halo StudsPJ-LT-28 · Gold\n- Pear Halo StudsPJ-LT-29 · Gold\n- Flower Cluster StudsPJ-LT-30 · Gold\n- Pear Bezel StudsPJ-LT-31 · Gold\n- Oval Bezel StudsPJ-LT-32 · Gold\n- Cushion Dot StudsPJ-LT-48 · Gold\n- Asscher StudsPJ-LT-49 · Gold\n- Pebble Trillion StudsPJ-LT-50 · Gold\n- Duo Bezel StudsPJ-LT-51 · Gold\n- Trillion StudsPJ-LT-52 · Gold\n- Oval Cluster StudsPJ-LT-53 · Gold\n- Quad StudsPJ-LT-54 · Gold\n- Baguette HuggiesPJ-LT-55 · Gold\n- Halo DropsPJ-LT-56 · Gold\n- Triangle Frame DropsPJ-LT-57 · Silver\nCollection 03\nLinks\nChunkier chains: curb, paperclip and bead links.\nNecklaces\nLinks\n- Curb ChainPJ-LK-04 · Gold\n- Curb Drop NecklacePJ-LK-17 · Gold\n- Ring Pendant ChainPJ-LK-18 · Gold\n- Link Ring NecklacePJ-LK-19 · Gold\nBracelets\nLinks\n- Bold PaperclipPJ-LK-07 · Gold\n- Paperclip ChainPJ-LK-08 · Gold\n- Pavé Link ChainPJ-LK-09 · Gold\n- Link & LightPJ-LK-10 · Gold\n- Curb BraceletPJ-LK-11 · Gold\n- Olive Bead ChainPJ-LK-12 · Gold\n- Pebble ChainPJ-LK-13 · Gold\n- Bezel Oval LinkPJ-LK-20 · Gold\n- Disc Link BraceletPJ-LK-21 · Gold\n- Stone Paperclip BraceletPJ-LK-22 · Gold\n- Square Link BraceletPJ-LK-23 · Gold\n- Slim Paperclip BraceletPJ-LK-24 · Gold\n- Twist Link BraceletPJ-LK-25 · Silver\nCollection 04\nSignet\nSignet rings, dome rings and bangles.\nBracelets\nSignet\n- Signet BanglePJ-SG-06 · Gold\n- Dome BanglePJ-SG-07 · Gold\n- Bezel BanglePJ-SG-22 · Gold\nRings\nSignet\n- Square SignetPJ-SG-08 · Gold\n- Cushion SignetPJ-SG-10 · Gold\n- Oval SignetPJ-SG-11 · Gold\n- Five RidgePJ-SG-18 · Gold\n- Pebble DomePJ-SG-19 · Gold\n- Polished DomePJ-SG-20 · Silver\n- Cable DomePJ-SG-21 · Silver\n- Pear SignetPJ-SG-23 · Gold\n- Open Cushion SignetPJ-SG-24 · Gold\n- Constellation SignetPJ-SG-25 · Gold\n- Baguette SignetPJ-SG-26 · Silver\n- Frame SignetPJ-SG-27 · Silver\n- Open Facet SignetPJ-SG-28 · Silver\n- Split SignetPJ-SG-29 · Silver\n- Hammered BandPJ-SG-30 · Silver\n- Hammered DomePJ-SG-31 · Silver\nCollection 05\nTalisman\nPendants with meaning: compasses, coins and locks.\nNecklaces\nTalisman\n- Engraved CompassPJ-TL-01 · Gold\n- Compass on Rope ChainPJ-TL-02 · Gold\n- Spiral CoinPJ-TL-03 · Gold\n- PadlockPJ-TL-04 · Gold\n- Lock & KeyPJ-TL-05 · Gold\n- Mobile PendantPJ-TL-06 · Gold\n- Turning PointPJ-TL-07 · Gold\n- Turning Point OvalPJ-TL-08 · Gold\n- Star Compass CoinPJ-TL-12 · Gold\n- Rose CoinPJ-TL-13 · Gold\n- Bar TagPJ-TL-14 · Gold\n- Scroll CapsulePJ-TL-15 · Gold\n- Double HeartPJ-TL-16 · Gold\n- Five Charm NecklacePJ-TL-17 · Gold\n- Layered Charm NecklacePJ-TL-18 · Gold\n- Charm Bar NecklacePJ-TL-19 · Gold\n- Hammered Split CoinPJ-TL-20 · Silver\n- Toggle PendantPJ-TL-21 · Silver\n- Spike PendantPJ-TL-22 · Silver\nBracelets\nTalisman\n- Turning Point BraceletPJ-TL-11 · Gold\n- Charm Paperclip BraceletPJ-TL-23 · Gold\n- Star Paperclip BraceletPJ-TL-24 · Gold\n- Daisy BanglePJ-TL-25 · Gold\n- Eye BraceletPJ-TL-26 · Silver\nEarrings\nTalisman\n- Moon & Star HuggiesPJ-TL-27 · Gold\nCharms\nTalisman\n- Charm Set: Star, Bow, MoonPJ-TL-28 · Gold\n- Charm Set: Shell, Pearl, SunPJ-TL-29 · Gold\nCollection 06\nSculpted\nSoft, molten shapes across cuffs, rings, hoops and studs.\nNecklaces\nSculpted\n- Orbit LoopPJ-SC-01 · Silver\n- Open OrbitPJ-SC-02 · Silver\n- Open FramePJ-SC-03 · Gold\n- Molten HeartPJ-SC-04 · Gold\n- Knotted LariatPJ-SC-05 · Gold\n- WavePJ-SC-06 · Gold\n- Tide PendantPJ-SC-07 · Gold\n- Open ArcPJ-SC-08 · Gold\n- Möbius TrianglePJ-SC-09 · Silver\n- Draped SquarePJ-SC-10 · Silver\n- Trefoil FoldPJ-SC-11 · Silver\n- Rose SpiralPJ-SC-12 · Silver\n- Shell RidgePJ-SC-13 · Silver\n- SailPJ-SC-14 · Silver\n- Bean FoldPJ-SC-15 · Silver\n- Open TeardropPJ-SC-16 · Silver\n- Open FigurePJ-SC-17 · Silver\n- Crescent TrioPJ-SC-18 · Silver\n- Twisted FramePJ-SC-19 · Silver\n- Triple Drop NecklacePJ-SC-76 · Gold\n- Open Form PendantPJ-SC-77 · Silver\n- Twist Halo PendantPJ-SC-78 · Silver\n- Fan PendantPJ-SC-79 · Silver\n- Kite PendantPJ-SC-80 · Silver\nBracelets\nSculpted\n- Three Waves CuffPJ-SC-20 · Gold\n- Ridge BanglePJ-SC-21 · Gold\n- Woven CuffPJ-SC-22 · Gold\n- Knotted Mesh CuffPJ-SC-23 · Gold\n- Double Wave BanglePJ-SC-24 · Gold\n- Coil BanglePJ-SC-25 · Gold\n- Rolling Bead CuffPJ-SC-26 · Gold\n- Fold CuffPJ-SC-27 · Silver\n- Hollow CuffPJ-SC-28 · Silver\n- Möbius LinkPJ-SC-29 · Silver\n- Möbius BanglePJ-SC-30 · Silver\n- Bent BanglePJ-SC-31 · Silver\n- Overlap CuffPJ-SC-32 · Silver\n- Two Pebble CuffPJ-SC-33 · Silver\n- Horn CuffPJ-SC-34 · Silver\n- Twist Pavé BanglePJ-SC-35 · Silver\n- Channel Wave BanglePJ-SC-36 · Silver\n- Ripple LinkPJ-SC-37 · Silver\n- Pebble Station BraceletPJ-SC-81 · Silver\n- Wave Bar BraceletPJ-SC-82 · Silver\n- Wave Hinged BanglePJ-SC-83 · Silver\n- Double Chain WavePJ-SC-84 · Silver\n- Crater CuffPJ-SC-85 · Silver\nRings\nSculpted\n- Fan DomePJ-SC-38 · Silver\n- Fold RingPJ-SC-39 · Silver\n- Bridge RingPJ-SC-40 · Silver\n- Double Wave DomePJ-SC-41 · Silver\n- Saddle SignetPJ-SC-42 · Silver\n- Dune SignetPJ-SC-43 · Silver\n- River DomePJ-SC-44 · Silver\n- Outline RingPJ-SC-45 · Silver\n- Shell RingPJ-SC-46 · Silver\n- Pivot RingPJ-SC-47 · Silver\n- Hollow & PebblePJ-SC-48 · Silver\n- Petal DishPJ-SC-49 · Silver\n- Half ShellPJ-SC-50 · Silver\n- Plume WrapPJ-SC-51 · Silver\n- Crest TrioPJ-SC-52 · Silver\n- Open Wave RingPJ-SC-53 · Silver\n- Crescent & StonePJ-SC-54 · Silver\n- Crest RingPJ-SC-86 · Gold\n- Branch WrapPJ-SC-87 · Silver\n- Loop WrapPJ-SC-88 · Silver\n- Open Square RingPJ-SC-89 · Silver\n- Fin WrapPJ-SC-90 · Silver\n- Outline DuoPJ-SC-91 · Silver\n- Step RingPJ-SC-92 · Silver\n- Swirl SolitairePJ-SC-93 · Silver\n- Ribbon DomePJ-SC-94 · Silver\n- Ripple Shield RingPJ-SC-95 · Silver\nEarrings\nSculpted\n- Twist DropsPJ-SC-55 · Silver\n- Molten HoopsPJ-SC-56 · Silver\n- Door KnockersPJ-SC-57 · Silver\n- Pear Fold DropsPJ-SC-58 · Silver\n- Open Link DropsPJ-SC-59 · Silver\n- Leaf DropsPJ-SC-60 · Silver\n- Petal HooksPJ-SC-61 · Silver\n- Spiral HoopsPJ-SC-62 · Silver\n- Fold HoopsPJ-SC-63 · Silver\n- Dome HuggiesPJ-SC-64 · Silver\n- Ribbon Drop HuggiesPJ-SC-65 · Silver\n- Flame HuggiesPJ-SC-66 · Silver\n- Fold HuggiesPJ-SC-67 · Silver\n- Pebble ClimberPJ-SC-68 · Silver\n- Sprout ClimbersPJ-SC-69 · Silver\n- Curl StudsPJ-SC-70 · Silver\n- Cushion StudsPJ-SC-71 · Silver\n- Rose StudsPJ-SC-72 · Silver\n- Pebble StudsPJ-SC-73 · Silver\n- Twist StudsPJ-SC-74 · Silver\n- Arch StudsPJ-SC-75 · Silver\n- Molten Pearl StudsPJ-SC-96 · Gold\n- Twist HoopsPJ-SC-97 · Gold\n- Puff Heart StudsPJ-SC-98 · Silver\n- Drip EarringsPJ-SC-99 · Silver\n- Mobile StudsPJ-SC-100 · Silver\n- Step ClimbersPJ-SC-101 · Silver\n- Fan StudsPJ-SC-102 · Silver\n- Leaf Drop StudsPJ-SC-103 · Silver\n- Curve Drop HuggiePJ-SC-104 · Silver\n- Folded Cushion StudsPJ-SC-105 · Silver\n- Shell Fan StudsPJ-SC-106 · Silver",
-      "links": [
-        "https://petrajewelryfactory.com/",
-        "https://petrajewelryfactory.com/about/",
-        "https://petrajewelryfactory.com/catalog/",
-        "https://petrajewelryfactory.com/collections/",
-        "https://petrajewelryfactory.com/contact/",
-        "https://petrajewelryfactory.com/contract-manufacturing/",
-        "https://petrajewelryfactory.com/how-it-works/",
-        "https://petrajewelryfactory.com/resources/",
-        "https://petrajewelryfactory.com/services/",
-        "https://petrajewelryfactory.com/sustainability/",
-        "https://petrajewelryfactory.com/team/"
-      ],
-      "body_links": [],
-      "fragment_links": [],
-      "issues": [],
-      "incoming_links": [
-        "/",
-        "/stainless-steel-jewelry-manufacturer/",
-        "/team/",
-        "/catalog/",
-        "/contract-manufacturing/",
-        "/how-it-works/",
-        "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-        "/private-label/",
-        "/quality-control/",
-        "/resources/",
-        "/resources/jewelry-development-record/",
-        "/resources/jewelry-manufacturing-brief/",
-        "/resources/silver-jewelry-sampling/",
-        "/resources/stainless-steel-material-specification/",
-        "/resources/stainless-steel-repeat-orders/",
-        "/sustainability/",
-        "/services/",
-        "/about/",
-        "/contact/",
-        "/resources/stainless-steel-sample-approval/",
-        "/resources/stainless-steel-finishes/",
-        "/stainless-steel-jewelry-manufacturer/rings/",
-        "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-        "/silver-jewelry-manufacturer/",
-        "/resources/stainless-steel-vs-silver/",
-        "/stainless-steel-jewelry-manufacturer/earrings/",
-        "/resources/jewelry-finish-review/"
-      ]
     }
   ],
-  "generated_at": "2026-12-06T17:31:25.568208+00:00",
+  "generated_at": "2026-12-07T22:14:27.228499+00:00",
   "warnings": []
 }

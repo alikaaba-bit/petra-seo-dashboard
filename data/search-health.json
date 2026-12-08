@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T22:15:31.047906+00:00",
+  "attempted_at": "2026-12-08T21:00:45.920649+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "source": "Google Search Console",
   "status": "success",
   "last_successful_snapshot": {
-    "generated_at": "2026-12-07T22:15:31.036707+00:00",
+    "generated_at": "2026-12-08T21:00:45.905933+00:00",
     "period": {
-      "start": "2026-11-07",
-      "end": "2026-12-04",
+      "start": "2026-11-08",
+      "end": "2026-12-05",
       "days": 28
     }
   },

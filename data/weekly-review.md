@@ -5,12 +5,12 @@ Draft planning output. Human approval and publication required.
 ## Source dates
 ```json
 {
-  "search": "2026-12-09T23:46:16.701331+00:00",
-  "search_through": "2026-12-06",
-  "crawl": "2026-12-09T23:45:10.096130+00:00",
+  "search": "2026-12-11T02:08:56.785207+00:00",
+  "search_through": "2026-12-07",
+  "crawl": "2026-12-11T02:07:54.028526+00:00",
   "lab": "2026-11-17T16:01:25.064015+00:00",
   "browser": "2026-11-24T01:37:31.257Z",
-  "search_attempt": "2026-12-09T23:46:16.715256+00:00"
+  "search_attempt": "2026-12-11T02:08:56.799221+00:00"
 }
 ```
 

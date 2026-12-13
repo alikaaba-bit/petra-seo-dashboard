@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T01:59:34.469995+00:00",
+  "generated_at": "2026-12-13T00:43:54.246071+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-11",
-    "end": "2026-12-08",
+    "start": "2026-11-12",
+    "end": "2026-12-09",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-14",
-    "end": "2026-11-10",
+    "start": "2026-10-15",
+    "end": "2026-11-11",
     "days": 28
   },
   "overall": {
     "clicks": 13,
-    "impressions": 197,
-    "ctr": 6.599,
-    "position": 25.75
+    "impressions": 212,
+    "ctr": 6.132,
+    "position": 24.85
   },
   "previous_overall": {
-    "clicks": 3,
-    "impressions": 72,
-    "ctr": 4.167,
-    "position": 10.75
+    "clicks": 2,
+    "impressions": 70,
+    "ctr": 2.857,
+    "position": 9.61
   },
   "daily": [
-    {
-      "date": "2026-11-11",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0.0,
-      "position": 12.33
-    },
     {
       "date": "2026-11-12",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 8,
       "ctr": 12.5,
       "position": 22.38
+    },
+    {
+      "date": "2026-12-09",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0.0,
+      "position": 12.94
     }
   ],
   "pages": [
@@ -596,9 +596,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0.0,
-        "position": 1.33
+        "position": 1.5
       },
       "queries": [
         {
@@ -788,9 +788,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 9,
         "ctr": 0.0,
-        "position": 4.0
+        "position": 4.22
       },
       "queries": [
         {
@@ -1029,9 +1029,9 @@
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 39,
+        "impressions": 43,
         "ctr": 0.0,
-        "position": 23.18
+        "position": 21.49
       },
       "previous": {
         "clicks": 0,
@@ -2236,76 +2236,27 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
-      "path": "/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
-      "current": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0.0,
-        "position": 52.0
-      },
-      "queries": [],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 2,
-      "priority_score": 20,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {},
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "blocked",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [],
-        "internal_links": [],
-        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
         "clicks": 10,
-        "impressions": 69,
-        "ctr": 14.493,
-        "position": 11.93
+        "impressions": 71,
+        "ctr": 14.085,
+        "position": 12.17
       },
       "previous": {
-        "clicks": 3,
-        "impressions": 68,
-        "ctr": 4.412,
-        "position": 10.29
+        "clicks": 2,
+        "impressions": 67,
+        "ctr": 2.985,
+        "position": 9.72
       },
       "queries": [
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0.0,
-          "position": 8.88,
-          "branded": true
-        },
-        {
-          "query": "petra jewellery",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0.0,
-          "position": 15.5,
+          "position": 8.67,
           "branded": true
         },
         {
@@ -2322,6 +2273,14 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 7.0,
+          "branded": true
+        },
+        {
+          "query": "petra jewellery",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 11.0,
           "branded": true
         },
         {
@@ -2344,7 +2303,7 @@
       "topic": "Unassigned",
       "intent": "Needs review",
       "business_value": 1,
-      "priority_score": 13,
+      "priority_score": 14,
       "confidence": "Low sample",
       "evidence": [
         "Limited search evidence"
@@ -2529,7 +2488,137 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 7,
+      "click_change": 8,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [
+          "Answer the actual query intent",
+          "Add original examples and evidence",
+          "Link to the relevant service page"
+        ],
+        "internal_links": [],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/catalog/",
+      "path": "/catalog/",
+      "current": {
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0.0,
+        "position": 21.55
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 11,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/catalog/",
+        "path": "/catalog/",
+        "final_url": "https://petrajewelryfactory.com/catalog/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Request the Jewelry Catalog | Petra Jewelry",
+        "description": "Explore Petra Jewelry catalog collections and request the styles relevant to your brand. Share your material preferences and planned jewelry range.",
+        "canonical": "https://petrajewelryfactory.com/catalog/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Get the Petra catalog."
+          },
+          {
+            "level": "h2",
+            "text": "The general catalog"
+          },
+          {
+            "level": "h2",
+            "text": "Six catalogs, one for each style"
+          },
+          {
+            "level": "h2",
+            "text": "Product and capability examples"
+          },
+          {
+            "level": "h2",
+            "text": "Get the catalog"
+          },
+          {
+            "level": "h2",
+            "text": "Request received."
+          },
+          {
+            "level": "h2",
+            "text": "Let’s make what’s next"
+          },
+          {
+            "level": "h2",
+            "text": "Inside Petra."
+          }
+        ],
+        "word_count": 91,
+        "robots": [
+          ""
+        ],
+        "schema_types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ],
+        "schema_hash": "30525a9d3542ad81e0efb90cb271ab59a3591a7583816c01cb8aefddfa94bc09",
+        "schema_errors": 0,
+        "text": "Fine38 styles · 8 pages\nThin chains, bangles and bands.\nGet this catalog \nLight57 styles · 9 pages\nStone-set and pearl pieces, from tennis bracelets to studs.\nGet this catalog \nLinks17 styles · 6 pages\nChunkier chains: curb, paperclip and bead links.\nGet this catalog \nSignet19 styles · 6 pages\nSignet rings, dome rings and bangles.\nGet this catalog \nTalisman27 styles · 7 pages\nPendants with meaning: compasses, coins and locks.\nGet this catalog \nSculpted106 styles · 14 pages\nSoft, molten shapes across cuffs, rings, hoops and studs.\nGet this catalog",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/about/",
+          "https://petrajewelryfactory.com/catalog/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-it-works/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/services/",
+          "https://petrajewelryfactory.com/sustainability/",
+          "https://petrajewelryfactory.com/team/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/team/",
+          "/about/",
+          "/collections/",
+          "/how-it-works/",
+          "/services/",
+          "/sustainability/",
+          "/contact/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 0,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2549,9 +2638,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 18,
         "ctr": 0.0,
-        "position": 49.94
+        "position": 45.33
       },
       "previous": {
         "clicks": 0,
@@ -3216,136 +3305,6 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/catalog/",
-      "path": "/catalog/",
-      "current": {
-        "clicks": 0,
-        "impressions": 10,
-        "ctr": 0.0,
-        "position": 20.7
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "queries": [],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 1,
-      "priority_score": 10,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/catalog/",
-        "path": "/catalog/",
-        "final_url": "https://petrajewelryfactory.com/catalog/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Request the Jewelry Catalog | Petra Jewelry",
-        "description": "Explore Petra Jewelry catalog collections and request the styles relevant to your brand. Share your material preferences and planned jewelry range.",
-        "canonical": "https://petrajewelryfactory.com/catalog/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "Get the Petra catalog."
-          },
-          {
-            "level": "h2",
-            "text": "The general catalog"
-          },
-          {
-            "level": "h2",
-            "text": "Six catalogs, one for each style"
-          },
-          {
-            "level": "h2",
-            "text": "Product and capability examples"
-          },
-          {
-            "level": "h2",
-            "text": "Get the catalog"
-          },
-          {
-            "level": "h2",
-            "text": "Request received."
-          },
-          {
-            "level": "h2",
-            "text": "Let’s make what’s next"
-          },
-          {
-            "level": "h2",
-            "text": "Inside Petra."
-          }
-        ],
-        "word_count": 91,
-        "robots": [
-          ""
-        ],
-        "schema_types": [
-          "Organization",
-          "WebPage",
-          "WebSite"
-        ],
-        "schema_hash": "30525a9d3542ad81e0efb90cb271ab59a3591a7583816c01cb8aefddfa94bc09",
-        "schema_errors": 0,
-        "text": "Fine38 styles · 8 pages\nThin chains, bangles and bands.\nGet this catalog \nLight57 styles · 9 pages\nStone-set and pearl pieces, from tennis bracelets to studs.\nGet this catalog \nLinks17 styles · 6 pages\nChunkier chains: curb, paperclip and bead links.\nGet this catalog \nSignet19 styles · 6 pages\nSignet rings, dome rings and bangles.\nGet this catalog \nTalisman27 styles · 7 pages\nPendants with meaning: compasses, coins and locks.\nGet this catalog \nSculpted106 styles · 14 pages\nSoft, molten shapes across cuffs, rings, hoops and studs.\nGet this catalog",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/about/",
-          "https://petrajewelryfactory.com/catalog/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-it-works/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/services/",
-          "https://petrajewelryfactory.com/sustainability/",
-          "https://petrajewelryfactory.com/team/"
-        ],
-        "body_links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/"
-        ],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/team/",
-          "/about/",
-          "/collections/",
-          "/how-it-works/",
-          "/services/",
-          "/sustainability/",
-          "/contact/"
-        ]
-      },
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [
-          "Answer the actual query intent",
-          "Add original examples and evidence",
-          "Link to the relevant service page"
-        ],
-        "internal_links": [],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/category/uncategorized/page/2/",
       "path": "/category/uncategorized/page/2/",
       "current": {
@@ -3391,9 +3350,9 @@
       "path": "/collections/",
       "current": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 10,
         "ctr": 0.0,
-        "position": 5.6
+        "position": 10.1
       },
       "previous": {
         "clicks": 0,
@@ -3401,7 +3360,16 @@
         "ctr": 0,
         "position": null
       },
-      "queries": [],
+      "queries": [
+        {
+          "query": "petra jewelry",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 7.0,
+          "branded": true
+        }
+      ],
       "topic": "Unassigned",
       "intent": "Needs review",
       "business_value": 1,
@@ -5440,9 +5408,9 @@
       "path": "/sustainability/",
       "current": {
         "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 15.0
       },
       "previous": {
         "clicks": 0,
@@ -5857,17 +5825,17 @@
     {
       "query": "petra jewellery",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 15.5,
+      "position": 11.0,
       "branded": true
     },
     {
       "query": "petra jewelry",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 8.88,
+      "position": 8.5,
       "branded": true
     },
     {
@@ -6169,7 +6137,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-12T01:58:30.992011+00:00",
+  "content_generated_at": "2026-12-13T00:42:25.509590+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -6183,11 +6151,11 @@
   ],
   "overall_metrics": {
     "total_clicks": 13,
-    "total_impressions": 197,
-    "avg_ctr": 6.599,
-    "avg_position": 25.75,
-    "period_start": "2026-11-11",
-    "period_end": "2026-12-08"
+    "total_impressions": 212,
+    "avg_ctr": 6.132,
+    "avg_position": 24.85,
+    "period_start": "2026-11-12",
+    "period_end": "2026-12-09"
   },
   "top_pages": [
     {
@@ -6242,9 +6210,9 @@
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 43,
       "ctr": 0.0,
-      "position": 23.18
+      "position": 21.49
     },
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
@@ -6289,25 +6257,25 @@
       "position": null
     },
     {
-      "page": "/the-complete-jewelry-manufacturing-process-from-design-to-finished-product/",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
-    },
-    {
       "page": "/",
       "clicks": 10,
-      "impressions": 69,
-      "ctr": 14.493,
-      "position": 11.93
+      "impressions": 71,
+      "ctr": 14.085,
+      "position": 12.17
+    },
+    {
+      "page": "/catalog/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0.0,
+      "position": 21.55
     },
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 18,
       "ctr": 0.0,
-      "position": 49.94
+      "position": 45.33
     },
     {
       "page": "/team/",
@@ -6345,13 +6313,6 @@
       "position": 2.0
     },
     {
-      "page": "/catalog/",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 20.7
-    },
-    {
       "page": "/category/uncategorized/page/2/",
       "clicks": 0,
       "impressions": 0,
@@ -6361,9 +6322,9 @@
     {
       "page": "/collections/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 5.6
+      "position": 10.1
     },
     {
       "page": "/contact/",
@@ -6452,9 +6413,9 @@
     {
       "page": "/sustainability/",
       "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 15.0
     }
   ]
 }

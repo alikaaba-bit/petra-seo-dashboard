@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T00:43:54.246071+00:00",
+  "generated_at": "2026-12-14T00:18:00.128191+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-12",
-    "end": "2026-12-09",
+    "start": "2026-11-13",
+    "end": "2026-12-10",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-15",
-    "end": "2026-11-11",
+    "start": "2026-10-16",
+    "end": "2026-11-12",
     "days": 28
   },
   "overall": {
-    "clicks": 13,
-    "impressions": 212,
-    "ctr": 6.132,
-    "position": 24.85
+    "clicks": 15,
+    "impressions": 222,
+    "ctr": 6.757,
+    "position": 24.05
   },
   "previous_overall": {
     "clicks": 2,
-    "impressions": 70,
-    "ctr": 2.857,
-    "position": 9.61
+    "impressions": 67,
+    "ctr": 2.985,
+    "position": 9.73
   },
   "daily": [
-    {
-      "date": "2026-11-12",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null
-    },
     {
       "date": "2026-11-13",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 18,
       "ctr": 0.0,
       "position": 12.94
+    },
+    {
+      "date": "2026-12-10",
+      "clicks": 2,
+      "impressions": 10,
+      "ctr": 20.0,
+      "position": 6.9
     }
   ],
   "pages": [
@@ -590,9 +590,9 @@
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 24,
         "ctr": 0.0,
-        "position": 36.73
+        "position": 34.12
       },
       "previous": {
         "clicks": 0,
@@ -782,15 +782,15 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 25,
+        "impressions": 26,
         "ctr": 0.0,
-        "position": 24.48
+        "position": 23.58
       },
       "previous": {
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 7,
         "ctr": 0.0,
-        "position": 4.22
+        "position": 2.57
       },
       "queries": [
         {
@@ -1029,9 +1029,9 @@
       "path": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "current": {
         "clicks": 0,
-        "impressions": 43,
+        "impressions": 44,
         "ctr": 0.0,
-        "position": 21.49
+        "position": 21.02
       },
       "previous": {
         "clicks": 0,
@@ -2239,24 +2239,24 @@
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
-        "clicks": 10,
-        "impressions": 71,
-        "ctr": 14.085,
-        "position": 12.17
+        "clicks": 12,
+        "impressions": 75,
+        "ctr": 16.0,
+        "position": 11.81
       },
       "previous": {
         "clicks": 2,
-        "impressions": 67,
-        "ctr": 2.985,
-        "position": 9.72
+        "impressions": 66,
+        "ctr": 3.03,
+        "position": 9.85
       },
       "queries": [
         {
           "query": "petra jewelry",
-          "clicks": 0,
-          "impressions": 9,
-          "ctr": 0.0,
-          "position": 8.67,
+          "clicks": 1,
+          "impressions": 10,
+          "ctr": 10.0,
+          "position": 8.6,
           "branded": true
         },
         {
@@ -2488,7 +2488,7 @@
         ]
       },
       "index_status": "Not inspected",
-      "click_change": 8,
+      "click_change": 10,
       "brief": {
         "status": "planning",
         "suggested_title": null,
@@ -2508,9 +2508,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr": 0.0,
-        "position": 21.55
+        "position": 19.83
       },
       "previous": {
         "clicks": 0,
@@ -2624,6 +2624,406 @@
         "suggested_title": null,
         "suggested_h1": null,
         "query_review": [],
+        "buyer_questions": [
+          "Answer the actual query intent",
+          "Add original examples and evidence",
+          "Link to the relevant service page"
+        ],
+        "internal_links": [],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/collections/",
+      "path": "/collections/",
+      "current": {
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0.0,
+        "position": 9.2
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [
+        {
+          "query": "petra jewelry",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0.0,
+          "position": 6.5,
+          "branded": true
+        }
+      ],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 11,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/collections/",
+        "path": "/collections/",
+        "final_url": "https://petrajewelryfactory.com/collections/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Jewelry Collections for Brands | Petra Jewelry",
+        "description": "Browse Petra Jewelry collection designs, shortlist pieces and request manufacturing options for your brand. Explore rings, necklaces, earrings and bracelets.",
+        "canonical": "https://petrajewelryfactory.com/collections/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Start with ours. Make it yours."
+          },
+          {
+            "level": "h2",
+            "text": "Fine"
+          },
+          {
+            "level": "h3",
+            "text": "Necklaces"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h3",
+            "text": "Rings"
+          },
+          {
+            "level": "h3",
+            "text": "Earrings"
+          },
+          {
+            "level": "h2",
+            "text": "Light"
+          },
+          {
+            "level": "h3",
+            "text": "Necklaces"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h3",
+            "text": "Rings"
+          },
+          {
+            "level": "h3",
+            "text": "Earrings"
+          },
+          {
+            "level": "h2",
+            "text": "Links"
+          },
+          {
+            "level": "h3",
+            "text": "Necklaces"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h2",
+            "text": "Signet"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h3",
+            "text": "Rings"
+          },
+          {
+            "level": "h2",
+            "text": "Talisman"
+          },
+          {
+            "level": "h3",
+            "text": "Necklaces"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h3",
+            "text": "Earrings"
+          },
+          {
+            "level": "h3",
+            "text": "Charms"
+          },
+          {
+            "level": "h2",
+            "text": "Sculpted"
+          },
+          {
+            "level": "h3",
+            "text": "Necklaces"
+          },
+          {
+            "level": "h3",
+            "text": "Bracelets"
+          },
+          {
+            "level": "h3",
+            "text": "Rings"
+          },
+          {
+            "level": "h3",
+            "text": "Earrings"
+          },
+          {
+            "level": "h2",
+            "text": "Let’s make what’s next"
+          },
+          {
+            "level": "h2",
+            "text": "Inside Petra."
+          }
+        ],
+        "word_count": 1521,
+        "robots": [
+          ""
+        ],
+        "schema_types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ],
+        "schema_hash": "e2cbd5c272e882b810fe024038efb911c62731b3fb0e21a1597113323843f40a",
+        "schema_errors": 0,
+        "text": "The collection\nCollection 01\nFine\nThin chains, bangles and bands.\nNecklaces\nFine\n- Herringbone ChainPJ-FN-01 · Gold\n- Twist ChainPJ-FN-02 · Gold\n- Slider LariatPJ-FN-03 · Gold\n- Oval Link ChainPJ-FN-04 · Gold\n- Rice Bead ChainPJ-FN-05 · Gold\n- Bead Link ChainPJ-FN-06 · Gold\n- Fine Curb ChainPJ-FN-11 · Gold\n- Stone Station ChainPJ-FN-34 · Gold\n- Bar Station ChainPJ-FN-35 · Gold\n- Twist Bar ChainPJ-FN-36 · Gold\n- Wire CollarPJ-FN-37 · Gold\n- Drop Fringe CollarPJ-FN-38 · Gold\nBracelets\nFine\n- Polished BanglePJ-FN-12 · Gold\n- Open BanglePJ-FN-13 · Gold\n- Oval BanglePJ-FN-14 · Gold\n- Oval Link BraceletPJ-FN-15 · Gold\n- Bead Station BraceletPJ-FN-16 · Gold\n- Fine Curb BraceletPJ-FN-18 · Gold\n- Drop Charm ChainPJ-FN-19 · Gold\n- Seed Pearl StrandPJ-FN-20 · Gold\n- Double ChainPJ-FN-21 · Gold\n- Bezel Station BraceletPJ-FN-39 · Gold\n- Half-Round BanglePJ-FN-40 · Gold\n- Flat BanglePJ-FN-41 · Gold\nRings\nFine\n- Open OvalPJ-FN-22 · Gold\n- Wire BandPJ-FN-23 · Gold\n- Diamond-Cut BandPJ-FN-24 · Gold\n- Love Knot RingPJ-FN-25 · Gold\n- Knot RingPJ-FN-26 · Gold\n- Beaded BandPJ-FN-27 · Gold\n- Satin SpherePJ-FN-28 · Gold\n- Half-Round BandPJ-FN-29 · Gold\n- Sphere RingPJ-FN-30 · Gold\n- Chain RingPJ-FN-31 · Gold\nEarrings\nFine\n- Wire Hoop DropsPJ-FN-32 · Gold\n- Long TeardropsPJ-FN-33 · Gold\n- Oval Hoop DropsPJ-FN-42 · Gold\n- Spike ThreadersPJ-FN-43 · Silver\nCollection 02\nLight\nStone-set and pearl pieces, from tennis bracelets to studs.\nNecklaces\nLight\n- Bloom PendantPJ-LT-01 · Gold\n- Marquise StationPJ-LT-02 · Gold\n- Cushion StationPJ-LT-03 · Gold\n- Riviera NecklacePJ-LT-04 · Gold\n- Open DropPJ-LT-05 · Gold\n- Pearl TeardropPJ-LT-06 · Gold\n- Twist DropPJ-LT-07 · Gold\n- Pearl Y-LariatPJ-LT-08 · Gold\n- Pear Duo NecklacePJ-LT-33 · Gold\n- Pear Trefoil NecklacePJ-LT-34 · Gold\n- Asscher Bezel PendantPJ-LT-35 · Gold\nBracelets\nLight\n- Knot TennisPJ-LT-09 · Gold\n- Twist TennisPJ-LT-10 · Gold\n- Graduated TennisPJ-LT-11 · Gold\n- Wave Bezel BanglePJ-LT-12 · Gold\n- Bezel LinePJ-LT-13 · Gold\n- Three Stone BanglePJ-LT-14 · Gold\n- Solitaire ChainPJ-LT-15 · Gold\n- Station ChainPJ-LT-16 · Gold\n- Bezel LinkPJ-LT-17 · Gold\n- Double Chain SolitairePJ-LT-36 · Gold\n- Bezel TennisPJ-LT-37 · Gold\n- Marquise Station BraceletPJ-LT-38 · Gold\n- Marquise TennisPJ-LT-39 · Gold\nRings\nLight\n- Marquise BandPJ-LT-18 · Gold\n- Baguette BezelPJ-LT-19 · Gold\n- Duo BezelPJ-LT-20 · Gold\n- TrilogyPJ-LT-21 · Gold\n- Star SolitairePJ-LT-22 · Gold\n- Cushion DuoPJ-LT-23 · Gold\n- Asscher BezelPJ-LT-24 · Gold\n- Infinity LinkPJ-LT-25 · Gold\n- Pavé KnotPJ-LT-26 · Gold\n- Scatter DomePJ-LT-40 · Gold\n- Pear Duo RingPJ-LT-41 · Gold\n- Wave Pavé BandPJ-LT-42 · Gold\n- Trio Cluster RingPJ-LT-43 · Gold\n- Trillion BandPJ-LT-44 · Gold\n- Marquise Bloom RingPJ-LT-45 · Gold\n- Pavé BandPJ-LT-46 · Silver\n- Two Stone RingPJ-LT-47 · Gold\nEarrings\nLight\n- Pendulum DropsPJ-LT-27 · Gold\n- Cushion Halo StudsPJ-LT-28 · Gold\n- Pear Halo StudsPJ-LT-29 · Gold\n- Flower Cluster StudsPJ-LT-30 · Gold\n- Pear Bezel StudsPJ-LT-31 · Gold\n- Oval Bezel StudsPJ-LT-32 · Gold\n- Cushion Dot StudsPJ-LT-48 · Gold\n- Asscher StudsPJ-LT-49 · Gold\n- Pebble Trillion StudsPJ-LT-50 · Gold\n- Duo Bezel StudsPJ-LT-51 · Gold\n- Trillion StudsPJ-LT-52 · Gold\n- Oval Cluster StudsPJ-LT-53 · Gold\n- Quad StudsPJ-LT-54 · Gold\n- Baguette HuggiesPJ-LT-55 · Gold\n- Halo DropsPJ-LT-56 · Gold\n- Triangle Frame DropsPJ-LT-57 · Silver\nCollection 03\nLinks\nChunkier chains: curb, paperclip and bead links.\nNecklaces\nLinks\n- Curb ChainPJ-LK-04 · Gold\n- Curb Drop NecklacePJ-LK-17 · Gold\n- Ring Pendant ChainPJ-LK-18 · Gold\n- Link Ring NecklacePJ-LK-19 · Gold\nBracelets\nLinks\n- Bold PaperclipPJ-LK-07 · Gold\n- Paperclip ChainPJ-LK-08 · Gold\n- Pavé Link ChainPJ-LK-09 · Gold\n- Link & LightPJ-LK-10 · Gold\n- Curb BraceletPJ-LK-11 · Gold\n- Olive Bead ChainPJ-LK-12 · Gold\n- Pebble ChainPJ-LK-13 · Gold\n- Bezel Oval LinkPJ-LK-20 · Gold\n- Disc Link BraceletPJ-LK-21 · Gold\n- Stone Paperclip BraceletPJ-LK-22 · Gold\n- Square Link BraceletPJ-LK-23 · Gold\n- Slim Paperclip BraceletPJ-LK-24 · Gold\n- Twist Link BraceletPJ-LK-25 · Silver\nCollection 04\nSignet\nSignet rings, dome rings and bangles.\nBracelets\nSignet\n- Signet BanglePJ-SG-06 · Gold\n- Dome BanglePJ-SG-07 · Gold\n- Bezel BanglePJ-SG-22 · Gold\nRings\nSignet\n- Square SignetPJ-SG-08 · Gold\n- Cushion SignetPJ-SG-10 · Gold\n- Oval SignetPJ-SG-11 · Gold\n- Five RidgePJ-SG-18 · Gold\n- Pebble DomePJ-SG-19 · Gold\n- Polished DomePJ-SG-20 · Silver\n- Cable DomePJ-SG-21 · Silver\n- Pear SignetPJ-SG-23 · Gold\n- Open Cushion SignetPJ-SG-24 · Gold\n- Constellation SignetPJ-SG-25 · Gold\n- Baguette SignetPJ-SG-26 · Silver\n- Frame SignetPJ-SG-27 · Silver\n- Open Facet SignetPJ-SG-28 · Silver\n- Split SignetPJ-SG-29 · Silver\n- Hammered BandPJ-SG-30 · Silver\n- Hammered DomePJ-SG-31 · Silver\nCollection 05\nTalisman\nPendants with meaning: compasses, coins and locks.\nNecklaces\nTalisman\n- Engraved CompassPJ-TL-01 · Gold\n- Compass on Rope ChainPJ-TL-02 · Gold\n- Spiral CoinPJ-TL-03 · Gold\n- PadlockPJ-TL-04 · Gold\n- Lock & KeyPJ-TL-05 · Gold\n- Mobile PendantPJ-TL-06 · Gold\n- Turning PointPJ-TL-07 · Gold\n- Turning Point OvalPJ-TL-08 · Gold\n- Star Compass CoinPJ-TL-12 · Gold\n- Rose CoinPJ-TL-13 · Gold\n- Bar TagPJ-TL-14 · Gold\n- Scroll CapsulePJ-TL-15 · Gold\n- Double HeartPJ-TL-16 · Gold\n- Five Charm NecklacePJ-TL-17 · Gold\n- Layered Charm NecklacePJ-TL-18 · Gold\n- Charm Bar NecklacePJ-TL-19 · Gold\n- Hammered Split CoinPJ-TL-20 · Silver\n- Toggle PendantPJ-TL-21 · Silver\n- Spike PendantPJ-TL-22 · Silver\nBracelets\nTalisman\n- Turning Point BraceletPJ-TL-11 · Gold\n- Charm Paperclip BraceletPJ-TL-23 · Gold\n- Star Paperclip BraceletPJ-TL-24 · Gold\n- Daisy BanglePJ-TL-25 · Gold\n- Eye BraceletPJ-TL-26 · Silver\nEarrings\nTalisman\n- Moon & Star HuggiesPJ-TL-27 · Gold\nCharms\nTalisman\n- Charm Set: Star, Bow, MoonPJ-TL-28 · Gold\n- Charm Set: Shell, Pearl, SunPJ-TL-29 · Gold\nCollection 06\nSculpted\nSoft, molten shapes across cuffs, rings, hoops and studs.\nNecklaces\nSculpted\n- Orbit LoopPJ-SC-01 · Silver\n- Open OrbitPJ-SC-02 · Silver\n- Open FramePJ-SC-03 · Gold\n- Molten HeartPJ-SC-04 · Gold\n- Knotted LariatPJ-SC-05 · Gold\n- WavePJ-SC-06 · Gold\n- Tide PendantPJ-SC-07 · Gold\n- Open ArcPJ-SC-08 · Gold\n- Möbius TrianglePJ-SC-09 · Silver\n- Draped SquarePJ-SC-10 · Silver\n- Trefoil FoldPJ-SC-11 · Silver\n- Rose SpiralPJ-SC-12 · Silver\n- Shell RidgePJ-SC-13 · Silver\n- SailPJ-SC-14 · Silver\n- Bean FoldPJ-SC-15 · Silver\n- Open TeardropPJ-SC-16 · Silver\n- Open FigurePJ-SC-17 · Silver\n- Crescent TrioPJ-SC-18 · Silver\n- Twisted FramePJ-SC-19 · Silver\n- Triple Drop NecklacePJ-SC-76 · Gold\n- Open Form PendantPJ-SC-77 · Silver\n- Twist Halo PendantPJ-SC-78 · Silver\n- Fan PendantPJ-SC-79 · Silver\n- Kite PendantPJ-SC-80 · Silver\nBracelets\nSculpted\n- Three Waves CuffPJ-SC-20 · Gold\n- Ridge BanglePJ-SC-21 · Gold\n- Woven CuffPJ-SC-22 · Gold\n- Knotted Mesh CuffPJ-SC-23 · Gold\n- Double Wave BanglePJ-SC-24 · Gold\n- Coil BanglePJ-SC-25 · Gold\n- Rolling Bead CuffPJ-SC-26 · Gold\n- Fold CuffPJ-SC-27 · Silver\n- Hollow CuffPJ-SC-28 · Silver\n- Möbius LinkPJ-SC-29 · Silver\n- Möbius BanglePJ-SC-30 · Silver\n- Bent BanglePJ-SC-31 · Silver\n- Overlap CuffPJ-SC-32 · Silver\n- Two Pebble CuffPJ-SC-33 · Silver\n- Horn CuffPJ-SC-34 · Silver\n- Twist Pavé BanglePJ-SC-35 · Silver\n- Channel Wave BanglePJ-SC-36 · Silver\n- Ripple LinkPJ-SC-37 · Silver\n- Pebble Station BraceletPJ-SC-81 · Silver\n- Wave Bar BraceletPJ-SC-82 · Silver\n- Wave Hinged BanglePJ-SC-83 · Silver\n- Double Chain WavePJ-SC-84 · Silver\n- Crater CuffPJ-SC-85 · Silver\nRings\nSculpted\n- Fan DomePJ-SC-38 · Silver\n- Fold RingPJ-SC-39 · Silver\n- Bridge RingPJ-SC-40 · Silver\n- Double Wave DomePJ-SC-41 · Silver\n- Saddle SignetPJ-SC-42 · Silver\n- Dune SignetPJ-SC-43 · Silver\n- River DomePJ-SC-44 · Silver\n- Outline RingPJ-SC-45 · Silver\n- Shell RingPJ-SC-46 · Silver\n- Pivot RingPJ-SC-47 · Silver\n- Hollow & PebblePJ-SC-48 · Silver\n- Petal DishPJ-SC-49 · Silver\n- Half ShellPJ-SC-50 · Silver\n- Plume WrapPJ-SC-51 · Silver\n- Crest TrioPJ-SC-52 · Silver\n- Open Wave RingPJ-SC-53 · Silver\n- Crescent & StonePJ-SC-54 · Silver\n- Crest RingPJ-SC-86 · Gold\n- Branch WrapPJ-SC-87 · Silver\n- Loop WrapPJ-SC-88 · Silver\n- Open Square RingPJ-SC-89 · Silver\n- Fin WrapPJ-SC-90 · Silver\n- Outline DuoPJ-SC-91 · Silver\n- Step RingPJ-SC-92 · Silver\n- Swirl SolitairePJ-SC-93 · Silver\n- Ribbon DomePJ-SC-94 · Silver\n- Ripple Shield RingPJ-SC-95 · Silver\nEarrings\nSculpted\n- Twist DropsPJ-SC-55 · Silver\n- Molten HoopsPJ-SC-56 · Silver\n- Door KnockersPJ-SC-57 · Silver\n- Pear Fold DropsPJ-SC-58 · Silver\n- Open Link DropsPJ-SC-59 · Silver\n- Leaf DropsPJ-SC-60 · Silver\n- Petal HooksPJ-SC-61 · Silver\n- Spiral HoopsPJ-SC-62 · Silver\n- Fold HoopsPJ-SC-63 · Silver\n- Dome HuggiesPJ-SC-64 · Silver\n- Ribbon Drop HuggiesPJ-SC-65 · Silver\n- Flame HuggiesPJ-SC-66 · Silver\n- Fold HuggiesPJ-SC-67 · Silver\n- Pebble ClimberPJ-SC-68 · Silver\n- Sprout ClimbersPJ-SC-69 · Silver\n- Curl StudsPJ-SC-70 · Silver\n- Cushion StudsPJ-SC-71 · Silver\n- Rose StudsPJ-SC-72 · Silver\n- Pebble StudsPJ-SC-73 · Silver\n- Twist StudsPJ-SC-74 · Silver\n- Arch StudsPJ-SC-75 · Silver\n- Molten Pearl StudsPJ-SC-96 · Gold\n- Twist HoopsPJ-SC-97 · Gold\n- Puff Heart StudsPJ-SC-98 · Silver\n- Drip EarringsPJ-SC-99 · Silver\n- Mobile StudsPJ-SC-100 · Silver\n- Step ClimbersPJ-SC-101 · Silver\n- Fan StudsPJ-SC-102 · Silver\n- Leaf Drop StudsPJ-SC-103 · Silver\n- Curve Drop HuggiePJ-SC-104 · Silver\n- Folded Cushion StudsPJ-SC-105 · Silver\n- Shell Fan StudsPJ-SC-106 · Silver",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/about/",
+          "https://petrajewelryfactory.com/catalog/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-it-works/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/services/",
+          "https://petrajewelryfactory.com/sustainability/",
+          "https://petrajewelryfactory.com/team/"
+        ],
+        "body_links": [],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
+          "/catalog/",
+          "/contract-manufacturing/",
+          "/how-it-works/",
+          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "/private-label/",
+          "/quality-control/",
+          "/resources/",
+          "/resources/jewelry-development-record/",
+          "/resources/jewelry-manufacturing-brief/",
+          "/resources/silver-jewelry-sampling/",
+          "/resources/stainless-steel-material-specification/",
+          "/resources/stainless-steel-repeat-orders/",
+          "/services/",
+          "/sustainability/",
+          "/contact/",
+          "/resources/stainless-steel-sample-approval/",
+          "/resources/stainless-steel-finishes/",
+          "/stainless-steel-jewelry-manufacturer/rings/",
+          "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
+          "/silver-jewelry-manufacturer/",
+          "/resources/stainless-steel-vs-silver/",
+          "/stainless-steel-jewelry-manufacturer/earrings/",
+          "/resources/jewelry-finish-review/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 0,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [
+          "Answer the actual query intent",
+          "Add original examples and evidence",
+          "Link to the relevant service page"
+        ],
+        "internal_links": [],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/how-it-works/",
+      "path": "/how-it-works/",
+      "current": {
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0.0,
+        "position": 8.0
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0.0,
+        "position": 5.33
+      },
+      "queries": [
+        {
+          "query": "contract jewelry manufacturing",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 50.0,
+          "branded": false
+        }
+      ],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 11,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/how-it-works/",
+        "path": "/how-it-works/",
+        "final_url": "https://petrajewelryfactory.com/how-it-works/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Jewelry Manufacturing Process | Petra Jewelry",
+        "description": "See the path from your jewelry brief to a quote and sampling plan. Review materials, finishes, construction and project requirements with Petra Jewelry.",
+        "canonical": "https://petrajewelryfactory.com/how-it-works/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Bring your brief. Get a clear route to sampling."
+          },
+          {
+            "level": "h2",
+            "text": "The path to sampling"
+          },
+          {
+            "level": "h3",
+            "text": "Send your brief"
+          },
+          {
+            "level": "h3",
+            "text": "We review it"
+          },
+          {
+            "level": "h3",
+            "text": "You get your quote"
+          },
+          {
+            "level": "h3",
+            "text": "We agree the sampling route"
+          },
+          {
+            "level": "h2",
+            "text": "Two ways to work with us."
+          },
+          {
+            "level": "h3",
+            "text": "Start from our designs"
+          },
+          {
+            "level": "h3",
+            "text": "Bring your own design"
+          },
+          {
+            "level": "h2",
+            "text": "Relevant work"
+          },
+          {
+            "level": "h2",
+            "text": "Let’s make what’s next"
+          },
+          {
+            "level": "h2",
+            "text": "Inside Petra."
+          }
+        ],
+        "word_count": 50,
+        "robots": [
+          ""
+        ],
+        "schema_types": [
+          "Organization",
+          "WebPage",
+          "WebSite"
+        ],
+        "schema_hash": "443e4b63a0ae264b0cbc44b23144af069e8235c5c2dc972ad95f23222ae447e5",
+        "schema_errors": 0,
+        "text": "01Private label\nStart from our designs\nChoose from 260+ ready-to-brand styles. We make them in your metal, plating and packaging.\n- You send\n  A shortlist of the styles you like, with quantity if you know it.\n- You receive\n  A quote with a confirmed timeline, and the route to sampling.",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/about/",
+          "https://petrajewelryfactory.com/catalog/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/",
+          "https://petrajewelryfactory.com/how-it-works/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/services/",
+          "https://petrajewelryfactory.com/sustainability/",
+          "https://petrajewelryfactory.com/team/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/catalog/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/contract-manufacturing/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/",
+          "/team/",
+          "/stainless-steel-jewelry-manufacturer/",
+          "/about/",
+          "/catalog/",
+          "/collections/",
+          "/contract-manufacturing/",
+          "/private-label/",
+          "/quality-control/",
+          "/services/",
+          "/sustainability/",
+          "/contact/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 0,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [
+          "contract jewelry manufacturing"
+        ],
         "buyer_questions": [
           "Answer the actual query intent",
           "Add original examples and evidence",
@@ -3346,244 +3746,6 @@
       }
     },
     {
-      "url": "https://petrajewelryfactory.com/collections/",
-      "path": "/collections/",
-      "current": {
-        "clicks": 0,
-        "impressions": 10,
-        "ctr": 0.0,
-        "position": 10.1
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": null
-      },
-      "queries": [
-        {
-          "query": "petra jewelry",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 7.0,
-          "branded": true
-        }
-      ],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 1,
-      "priority_score": 10,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/collections/",
-        "path": "/collections/",
-        "final_url": "https://petrajewelryfactory.com/collections/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Jewelry Collections for Brands | Petra Jewelry",
-        "description": "Browse Petra Jewelry collection designs, shortlist pieces and request manufacturing options for your brand. Explore rings, necklaces, earrings and bracelets.",
-        "canonical": "https://petrajewelryfactory.com/collections/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "Start with ours. Make it yours."
-          },
-          {
-            "level": "h2",
-            "text": "Fine"
-          },
-          {
-            "level": "h3",
-            "text": "Necklaces"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h3",
-            "text": "Rings"
-          },
-          {
-            "level": "h3",
-            "text": "Earrings"
-          },
-          {
-            "level": "h2",
-            "text": "Light"
-          },
-          {
-            "level": "h3",
-            "text": "Necklaces"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h3",
-            "text": "Rings"
-          },
-          {
-            "level": "h3",
-            "text": "Earrings"
-          },
-          {
-            "level": "h2",
-            "text": "Links"
-          },
-          {
-            "level": "h3",
-            "text": "Necklaces"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h2",
-            "text": "Signet"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h3",
-            "text": "Rings"
-          },
-          {
-            "level": "h2",
-            "text": "Talisman"
-          },
-          {
-            "level": "h3",
-            "text": "Necklaces"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h3",
-            "text": "Earrings"
-          },
-          {
-            "level": "h3",
-            "text": "Charms"
-          },
-          {
-            "level": "h2",
-            "text": "Sculpted"
-          },
-          {
-            "level": "h3",
-            "text": "Necklaces"
-          },
-          {
-            "level": "h3",
-            "text": "Bracelets"
-          },
-          {
-            "level": "h3",
-            "text": "Rings"
-          },
-          {
-            "level": "h3",
-            "text": "Earrings"
-          },
-          {
-            "level": "h2",
-            "text": "Let’s make what’s next"
-          },
-          {
-            "level": "h2",
-            "text": "Inside Petra."
-          }
-        ],
-        "word_count": 1521,
-        "robots": [
-          ""
-        ],
-        "schema_types": [
-          "Organization",
-          "WebPage",
-          "WebSite"
-        ],
-        "schema_hash": "e2cbd5c272e882b810fe024038efb911c62731b3fb0e21a1597113323843f40a",
-        "schema_errors": 0,
-        "text": "The collection\nCollection 01\nFine\nThin chains, bangles and bands.\nNecklaces\nFine\n- Herringbone ChainPJ-FN-01 · Gold\n- Twist ChainPJ-FN-02 · Gold\n- Slider LariatPJ-FN-03 · Gold\n- Oval Link ChainPJ-FN-04 · Gold\n- Rice Bead ChainPJ-FN-05 · Gold\n- Bead Link ChainPJ-FN-06 · Gold\n- Fine Curb ChainPJ-FN-11 · Gold\n- Stone Station ChainPJ-FN-34 · Gold\n- Bar Station ChainPJ-FN-35 · Gold\n- Twist Bar ChainPJ-FN-36 · Gold\n- Wire CollarPJ-FN-37 · Gold\n- Drop Fringe CollarPJ-FN-38 · Gold\nBracelets\nFine\n- Polished BanglePJ-FN-12 · Gold\n- Open BanglePJ-FN-13 · Gold\n- Oval BanglePJ-FN-14 · Gold\n- Oval Link BraceletPJ-FN-15 · Gold\n- Bead Station BraceletPJ-FN-16 · Gold\n- Fine Curb BraceletPJ-FN-18 · Gold\n- Drop Charm ChainPJ-FN-19 · Gold\n- Seed Pearl StrandPJ-FN-20 · Gold\n- Double ChainPJ-FN-21 · Gold\n- Bezel Station BraceletPJ-FN-39 · Gold\n- Half-Round BanglePJ-FN-40 · Gold\n- Flat BanglePJ-FN-41 · Gold\nRings\nFine\n- Open OvalPJ-FN-22 · Gold\n- Wire BandPJ-FN-23 · Gold\n- Diamond-Cut BandPJ-FN-24 · Gold\n- Love Knot RingPJ-FN-25 · Gold\n- Knot RingPJ-FN-26 · Gold\n- Beaded BandPJ-FN-27 · Gold\n- Satin SpherePJ-FN-28 · Gold\n- Half-Round BandPJ-FN-29 · Gold\n- Sphere RingPJ-FN-30 · Gold\n- Chain RingPJ-FN-31 · Gold\nEarrings\nFine\n- Wire Hoop DropsPJ-FN-32 · Gold\n- Long TeardropsPJ-FN-33 · Gold\n- Oval Hoop DropsPJ-FN-42 · Gold\n- Spike ThreadersPJ-FN-43 · Silver\nCollection 02\nLight\nStone-set and pearl pieces, from tennis bracelets to studs.\nNecklaces\nLight\n- Bloom PendantPJ-LT-01 · Gold\n- Marquise StationPJ-LT-02 · Gold\n- Cushion StationPJ-LT-03 · Gold\n- Riviera NecklacePJ-LT-04 · Gold\n- Open DropPJ-LT-05 · Gold\n- Pearl TeardropPJ-LT-06 · Gold\n- Twist DropPJ-LT-07 · Gold\n- Pearl Y-LariatPJ-LT-08 · Gold\n- Pear Duo NecklacePJ-LT-33 · Gold\n- Pear Trefoil NecklacePJ-LT-34 · Gold\n- Asscher Bezel PendantPJ-LT-35 · Gold\nBracelets\nLight\n- Knot TennisPJ-LT-09 · Gold\n- Twist TennisPJ-LT-10 · Gold\n- Graduated TennisPJ-LT-11 · Gold\n- Wave Bezel BanglePJ-LT-12 · Gold\n- Bezel LinePJ-LT-13 · Gold\n- Three Stone BanglePJ-LT-14 · Gold\n- Solitaire ChainPJ-LT-15 · Gold\n- Station ChainPJ-LT-16 · Gold\n- Bezel LinkPJ-LT-17 · Gold\n- Double Chain SolitairePJ-LT-36 · Gold\n- Bezel TennisPJ-LT-37 · Gold\n- Marquise Station BraceletPJ-LT-38 · Gold\n- Marquise TennisPJ-LT-39 · Gold\nRings\nLight\n- Marquise BandPJ-LT-18 · Gold\n- Baguette BezelPJ-LT-19 · Gold\n- Duo BezelPJ-LT-20 · Gold\n- TrilogyPJ-LT-21 · Gold\n- Star SolitairePJ-LT-22 · Gold\n- Cushion DuoPJ-LT-23 · Gold\n- Asscher BezelPJ-LT-24 · Gold\n- Infinity LinkPJ-LT-25 · Gold\n- Pavé KnotPJ-LT-26 · Gold\n- Scatter DomePJ-LT-40 · Gold\n- Pear Duo RingPJ-LT-41 · Gold\n- Wave Pavé BandPJ-LT-42 · Gold\n- Trio Cluster RingPJ-LT-43 · Gold\n- Trillion BandPJ-LT-44 · Gold\n- Marquise Bloom RingPJ-LT-45 · Gold\n- Pavé BandPJ-LT-46 · Silver\n- Two Stone RingPJ-LT-47 · Gold\nEarrings\nLight\n- Pendulum DropsPJ-LT-27 · Gold\n- Cushion Halo StudsPJ-LT-28 · Gold\n- Pear Halo StudsPJ-LT-29 · Gold\n- Flower Cluster StudsPJ-LT-30 · Gold\n- Pear Bezel StudsPJ-LT-31 · Gold\n- Oval Bezel StudsPJ-LT-32 · Gold\n- Cushion Dot StudsPJ-LT-48 · Gold\n- Asscher StudsPJ-LT-49 · Gold\n- Pebble Trillion StudsPJ-LT-50 · Gold\n- Duo Bezel StudsPJ-LT-51 · Gold\n- Trillion StudsPJ-LT-52 · Gold\n- Oval Cluster StudsPJ-LT-53 · Gold\n- Quad StudsPJ-LT-54 · Gold\n- Baguette HuggiesPJ-LT-55 · Gold\n- Halo DropsPJ-LT-56 · Gold\n- Triangle Frame DropsPJ-LT-57 · Silver\nCollection 03\nLinks\nChunkier chains: curb, paperclip and bead links.\nNecklaces\nLinks\n- Curb ChainPJ-LK-04 · Gold\n- Curb Drop NecklacePJ-LK-17 · Gold\n- Ring Pendant ChainPJ-LK-18 · Gold\n- Link Ring NecklacePJ-LK-19 · Gold\nBracelets\nLinks\n- Bold PaperclipPJ-LK-07 · Gold\n- Paperclip ChainPJ-LK-08 · Gold\n- Pavé Link ChainPJ-LK-09 · Gold\n- Link & LightPJ-LK-10 · Gold\n- Curb BraceletPJ-LK-11 · Gold\n- Olive Bead ChainPJ-LK-12 · Gold\n- Pebble ChainPJ-LK-13 · Gold\n- Bezel Oval LinkPJ-LK-20 · Gold\n- Disc Link BraceletPJ-LK-21 · Gold\n- Stone Paperclip BraceletPJ-LK-22 · Gold\n- Square Link BraceletPJ-LK-23 · Gold\n- Slim Paperclip BraceletPJ-LK-24 · Gold\n- Twist Link BraceletPJ-LK-25 · Silver\nCollection 04\nSignet\nSignet rings, dome rings and bangles.\nBracelets\nSignet\n- Signet BanglePJ-SG-06 · Gold\n- Dome BanglePJ-SG-07 · Gold\n- Bezel BanglePJ-SG-22 · Gold\nRings\nSignet\n- Square SignetPJ-SG-08 · Gold\n- Cushion SignetPJ-SG-10 · Gold\n- Oval SignetPJ-SG-11 · Gold\n- Five RidgePJ-SG-18 · Gold\n- Pebble DomePJ-SG-19 · Gold\n- Polished DomePJ-SG-20 · Silver\n- Cable DomePJ-SG-21 · Silver\n- Pear SignetPJ-SG-23 · Gold\n- Open Cushion SignetPJ-SG-24 · Gold\n- Constellation SignetPJ-SG-25 · Gold\n- Baguette SignetPJ-SG-26 · Silver\n- Frame SignetPJ-SG-27 · Silver\n- Open Facet SignetPJ-SG-28 · Silver\n- Split SignetPJ-SG-29 · Silver\n- Hammered BandPJ-SG-30 · Silver\n- Hammered DomePJ-SG-31 · Silver\nCollection 05\nTalisman\nPendants with meaning: compasses, coins and locks.\nNecklaces\nTalisman\n- Engraved CompassPJ-TL-01 · Gold\n- Compass on Rope ChainPJ-TL-02 · Gold\n- Spiral CoinPJ-TL-03 · Gold\n- PadlockPJ-TL-04 · Gold\n- Lock & KeyPJ-TL-05 · Gold\n- Mobile PendantPJ-TL-06 · Gold\n- Turning PointPJ-TL-07 · Gold\n- Turning Point OvalPJ-TL-08 · Gold\n- Star Compass CoinPJ-TL-12 · Gold\n- Rose CoinPJ-TL-13 · Gold\n- Bar TagPJ-TL-14 · Gold\n- Scroll CapsulePJ-TL-15 · Gold\n- Double HeartPJ-TL-16 · Gold\n- Five Charm NecklacePJ-TL-17 · Gold\n- Layered Charm NecklacePJ-TL-18 · Gold\n- Charm Bar NecklacePJ-TL-19 · Gold\n- Hammered Split CoinPJ-TL-20 · Silver\n- Toggle PendantPJ-TL-21 · Silver\n- Spike PendantPJ-TL-22 · Silver\nBracelets\nTalisman\n- Turning Point BraceletPJ-TL-11 · Gold\n- Charm Paperclip BraceletPJ-TL-23 · Gold\n- Star Paperclip BraceletPJ-TL-24 · Gold\n- Daisy BanglePJ-TL-25 · Gold\n- Eye BraceletPJ-TL-26 · Silver\nEarrings\nTalisman\n- Moon & Star HuggiesPJ-TL-27 · Gold\nCharms\nTalisman\n- Charm Set: Star, Bow, MoonPJ-TL-28 · Gold\n- Charm Set: Shell, Pearl, SunPJ-TL-29 · Gold\nCollection 06\nSculpted\nSoft, molten shapes across cuffs, rings, hoops and studs.\nNecklaces\nSculpted\n- Orbit LoopPJ-SC-01 · Silver\n- Open OrbitPJ-SC-02 · Silver\n- Open FramePJ-SC-03 · Gold\n- Molten HeartPJ-SC-04 · Gold\n- Knotted LariatPJ-SC-05 · Gold\n- WavePJ-SC-06 · Gold\n- Tide PendantPJ-SC-07 · Gold\n- Open ArcPJ-SC-08 · Gold\n- Möbius TrianglePJ-SC-09 · Silver\n- Draped SquarePJ-SC-10 · Silver\n- Trefoil FoldPJ-SC-11 · Silver\n- Rose SpiralPJ-SC-12 · Silver\n- Shell RidgePJ-SC-13 · Silver\n- SailPJ-SC-14 · Silver\n- Bean FoldPJ-SC-15 · Silver\n- Open TeardropPJ-SC-16 · Silver\n- Open FigurePJ-SC-17 · Silver\n- Crescent TrioPJ-SC-18 · Silver\n- Twisted FramePJ-SC-19 · Silver\n- Triple Drop NecklacePJ-SC-76 · Gold\n- Open Form PendantPJ-SC-77 · Silver\n- Twist Halo PendantPJ-SC-78 · Silver\n- Fan PendantPJ-SC-79 · Silver\n- Kite PendantPJ-SC-80 · Silver\nBracelets\nSculpted\n- Three Waves CuffPJ-SC-20 · Gold\n- Ridge BanglePJ-SC-21 · Gold\n- Woven CuffPJ-SC-22 · Gold\n- Knotted Mesh CuffPJ-SC-23 · Gold\n- Double Wave BanglePJ-SC-24 · Gold\n- Coil BanglePJ-SC-25 · Gold\n- Rolling Bead CuffPJ-SC-26 · Gold\n- Fold CuffPJ-SC-27 · Silver\n- Hollow CuffPJ-SC-28 · Silver\n- Möbius LinkPJ-SC-29 · Silver\n- Möbius BanglePJ-SC-30 · Silver\n- Bent BanglePJ-SC-31 · Silver\n- Overlap CuffPJ-SC-32 · Silver\n- Two Pebble CuffPJ-SC-33 · Silver\n- Horn CuffPJ-SC-34 · Silver\n- Twist Pavé BanglePJ-SC-35 · Silver\n- Channel Wave BanglePJ-SC-36 · Silver\n- Ripple LinkPJ-SC-37 · Silver\n- Pebble Station BraceletPJ-SC-81 · Silver\n- Wave Bar BraceletPJ-SC-82 · Silver\n- Wave Hinged BanglePJ-SC-83 · Silver\n- Double Chain WavePJ-SC-84 · Silver\n- Crater CuffPJ-SC-85 · Silver\nRings\nSculpted\n- Fan DomePJ-SC-38 · Silver\n- Fold RingPJ-SC-39 · Silver\n- Bridge RingPJ-SC-40 · Silver\n- Double Wave DomePJ-SC-41 · Silver\n- Saddle SignetPJ-SC-42 · Silver\n- Dune SignetPJ-SC-43 · Silver\n- River DomePJ-SC-44 · Silver\n- Outline RingPJ-SC-45 · Silver\n- Shell RingPJ-SC-46 · Silver\n- Pivot RingPJ-SC-47 · Silver\n- Hollow & PebblePJ-SC-48 · Silver\n- Petal DishPJ-SC-49 · Silver\n- Half ShellPJ-SC-50 · Silver\n- Plume WrapPJ-SC-51 · Silver\n- Crest TrioPJ-SC-52 · Silver\n- Open Wave RingPJ-SC-53 · Silver\n- Crescent & StonePJ-SC-54 · Silver\n- Crest RingPJ-SC-86 · Gold\n- Branch WrapPJ-SC-87 · Silver\n- Loop WrapPJ-SC-88 · Silver\n- Open Square RingPJ-SC-89 · Silver\n- Fin WrapPJ-SC-90 · Silver\n- Outline DuoPJ-SC-91 · Silver\n- Step RingPJ-SC-92 · Silver\n- Swirl SolitairePJ-SC-93 · Silver\n- Ribbon DomePJ-SC-94 · Silver\n- Ripple Shield RingPJ-SC-95 · Silver\nEarrings\nSculpted\n- Twist DropsPJ-SC-55 · Silver\n- Molten HoopsPJ-SC-56 · Silver\n- Door KnockersPJ-SC-57 · Silver\n- Pear Fold DropsPJ-SC-58 · Silver\n- Open Link DropsPJ-SC-59 · Silver\n- Leaf DropsPJ-SC-60 · Silver\n- Petal HooksPJ-SC-61 · Silver\n- Spiral HoopsPJ-SC-62 · Silver\n- Fold HoopsPJ-SC-63 · Silver\n- Dome HuggiesPJ-SC-64 · Silver\n- Ribbon Drop HuggiesPJ-SC-65 · Silver\n- Flame HuggiesPJ-SC-66 · Silver\n- Fold HuggiesPJ-SC-67 · Silver\n- Pebble ClimberPJ-SC-68 · Silver\n- Sprout ClimbersPJ-SC-69 · Silver\n- Curl StudsPJ-SC-70 · Silver\n- Cushion StudsPJ-SC-71 · Silver\n- Rose StudsPJ-SC-72 · Silver\n- Pebble StudsPJ-SC-73 · Silver\n- Twist StudsPJ-SC-74 · Silver\n- Arch StudsPJ-SC-75 · Silver\n- Molten Pearl StudsPJ-SC-96 · Gold\n- Twist HoopsPJ-SC-97 · Gold\n- Puff Heart StudsPJ-SC-98 · Silver\n- Drip EarringsPJ-SC-99 · Silver\n- Mobile StudsPJ-SC-100 · Silver\n- Step ClimbersPJ-SC-101 · Silver\n- Fan StudsPJ-SC-102 · Silver\n- Leaf Drop StudsPJ-SC-103 · Silver\n- Curve Drop HuggiePJ-SC-104 · Silver\n- Folded Cushion StudsPJ-SC-105 · Silver\n- Shell Fan StudsPJ-SC-106 · Silver",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/about/",
-          "https://petrajewelryfactory.com/catalog/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-it-works/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/services/",
-          "https://petrajewelryfactory.com/sustainability/",
-          "https://petrajewelryfactory.com/team/"
-        ],
-        "body_links": [],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/team/",
-          "/stainless-steel-jewelry-manufacturer/",
-          "/about/",
-          "/catalog/",
-          "/contract-manufacturing/",
-          "/how-it-works/",
-          "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
-          "/private-label/",
-          "/quality-control/",
-          "/resources/",
-          "/resources/jewelry-development-record/",
-          "/resources/jewelry-manufacturing-brief/",
-          "/resources/silver-jewelry-sampling/",
-          "/resources/stainless-steel-material-specification/",
-          "/resources/stainless-steel-repeat-orders/",
-          "/services/",
-          "/sustainability/",
-          "/contact/",
-          "/resources/stainless-steel-sample-approval/",
-          "/resources/stainless-steel-finishes/",
-          "/stainless-steel-jewelry-manufacturer/rings/",
-          "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "/silver-jewelry-manufacturer/",
-          "/resources/stainless-steel-vs-silver/",
-          "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
-        ]
-      },
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [],
-        "buyer_questions": [
-          "Answer the actual query intent",
-          "Add original examples and evidence",
-          "Link to the relevant service page"
-        ],
-        "internal_links": [],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
-      }
-    },
-    {
       "url": "https://petrajewelryfactory.com/contact/",
       "path": "/contact/",
       "current": {
@@ -3763,168 +3925,6 @@
         "buyer_questions": [],
         "internal_links": [],
         "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
-      }
-    },
-    {
-      "url": "https://petrajewelryfactory.com/how-it-works/",
-      "path": "/how-it-works/",
-      "current": {
-        "clicks": 0,
-        "impressions": 10,
-        "ctr": 0.0,
-        "position": 8.7
-      },
-      "previous": {
-        "clicks": 0,
-        "impressions": 6,
-        "ctr": 0.0,
-        "position": 5.33
-      },
-      "queries": [
-        {
-          "query": "contract jewelry manufacturing",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 50.0,
-          "branded": false
-        }
-      ],
-      "topic": "Unassigned",
-      "intent": "Needs review",
-      "business_value": 1,
-      "priority_score": 10,
-      "confidence": "Low sample",
-      "evidence": [
-        "Limited search evidence"
-      ],
-      "actions": [
-        "Review buyer questions and collect more search data before choosing a major rewrite."
-      ],
-      "effort": "Review",
-      "audit": {
-        "url": "https://petrajewelryfactory.com/how-it-works/",
-        "path": "/how-it-works/",
-        "final_url": "https://petrajewelryfactory.com/how-it-works/",
-        "http_status": 200,
-        "crawl_status": "checked",
-        "title": "Jewelry Manufacturing Process | Petra Jewelry",
-        "description": "See the path from your jewelry brief to a quote and sampling plan. Review materials, finishes, construction and project requirements with Petra Jewelry.",
-        "canonical": "https://petrajewelryfactory.com/how-it-works/",
-        "headings": [
-          {
-            "level": "h1",
-            "text": "Bring your brief. Get a clear route to sampling."
-          },
-          {
-            "level": "h2",
-            "text": "The path to sampling"
-          },
-          {
-            "level": "h3",
-            "text": "Send your brief"
-          },
-          {
-            "level": "h3",
-            "text": "We review it"
-          },
-          {
-            "level": "h3",
-            "text": "You get your quote"
-          },
-          {
-            "level": "h3",
-            "text": "We agree the sampling route"
-          },
-          {
-            "level": "h2",
-            "text": "Two ways to work with us."
-          },
-          {
-            "level": "h3",
-            "text": "Start from our designs"
-          },
-          {
-            "level": "h3",
-            "text": "Bring your own design"
-          },
-          {
-            "level": "h2",
-            "text": "Relevant work"
-          },
-          {
-            "level": "h2",
-            "text": "Let’s make what’s next"
-          },
-          {
-            "level": "h2",
-            "text": "Inside Petra."
-          }
-        ],
-        "word_count": 50,
-        "robots": [
-          ""
-        ],
-        "schema_types": [
-          "Organization",
-          "WebPage",
-          "WebSite"
-        ],
-        "schema_hash": "443e4b63a0ae264b0cbc44b23144af069e8235c5c2dc972ad95f23222ae447e5",
-        "schema_errors": 0,
-        "text": "01Private label\nStart from our designs\nChoose from 260+ ready-to-brand styles. We make them in your metal, plating and packaging.\n- You send\n  A shortlist of the styles you like, with quantity if you know it.\n- You receive\n  A quote with a confirmed timeline, and the route to sampling.",
-        "links": [
-          "https://petrajewelryfactory.com/",
-          "https://petrajewelryfactory.com/about/",
-          "https://petrajewelryfactory.com/catalog/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/",
-          "https://petrajewelryfactory.com/how-it-works/",
-          "https://petrajewelryfactory.com/resources/",
-          "https://petrajewelryfactory.com/services/",
-          "https://petrajewelryfactory.com/sustainability/",
-          "https://petrajewelryfactory.com/team/"
-        ],
-        "body_links": [
-          "https://petrajewelryfactory.com/catalog/",
-          "https://petrajewelryfactory.com/collections/",
-          "https://petrajewelryfactory.com/contact/",
-          "https://petrajewelryfactory.com/contract-manufacturing/"
-        ],
-        "fragment_links": [],
-        "issues": [],
-        "incoming_links": [
-          "/",
-          "/team/",
-          "/stainless-steel-jewelry-manufacturer/",
-          "/about/",
-          "/catalog/",
-          "/collections/",
-          "/contract-manufacturing/",
-          "/private-label/",
-          "/quality-control/",
-          "/services/",
-          "/sustainability/",
-          "/contact/"
-        ]
-      },
-      "index_status": "Not inspected",
-      "click_change": 0,
-      "brief": {
-        "status": "planning",
-        "suggested_title": null,
-        "suggested_h1": null,
-        "query_review": [
-          "contract jewelry manufacturing"
-        ],
-        "buyer_questions": [
-          "Answer the actual query intent",
-          "Add original examples and evidence",
-          "Link to the relevant service page"
-        ],
-        "internal_links": [],
-        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
       }
     },
     {
@@ -5719,6 +5719,14 @@
   "target_reviewed_at": "2026-11-17",
   "queries": [
     {
+      "query": "petra jewelry",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 8.333,
+      "position": 8.25,
+      "branded": true
+    },
+    {
       "query": "collaborative jewelry design process draper",
       "clicks": 0,
       "impressions": 1,
@@ -5828,14 +5836,6 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 11.0,
-      "branded": true
-    },
-    {
-      "query": "petra jewelry",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 8.5,
       "branded": true
     },
     {
@@ -6137,7 +6137,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-13T00:42:25.509590+00:00",
+  "content_generated_at": "2026-12-14T00:16:58.642313+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -6150,12 +6150,12 @@
     "Priority scores organize review work; they do not forecast traffic gains."
   ],
   "overall_metrics": {
-    "total_clicks": 13,
-    "total_impressions": 212,
-    "avg_ctr": 6.132,
-    "avg_position": 24.85,
-    "period_start": "2026-11-12",
-    "period_end": "2026-12-09"
+    "total_clicks": 15,
+    "total_impressions": 222,
+    "avg_ctr": 6.757,
+    "avg_position": 24.05,
+    "period_start": "2026-11-13",
+    "period_end": "2026-12-10"
   },
   "top_pages": [
     {
@@ -6196,23 +6196,23 @@
     {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 24,
       "ctr": 0.0,
-      "position": 36.73
+      "position": 34.12
     },
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 26,
       "ctr": 0.0,
-      "position": 24.48
+      "position": 23.58
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
       "clicks": 0,
-      "impressions": 43,
+      "impressions": 44,
       "ctr": 0.0,
-      "position": 21.49
+      "position": 21.02
     },
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
@@ -6258,17 +6258,31 @@
     },
     {
       "page": "/",
-      "clicks": 10,
-      "impressions": 71,
-      "ctr": 14.085,
-      "position": 12.17
+      "clicks": 12,
+      "impressions": 75,
+      "ctr": 16.0,
+      "position": 11.81
     },
     {
       "page": "/catalog/",
       "clicks": 0,
+      "impressions": 12,
+      "ctr": 0.0,
+      "position": 19.83
+    },
+    {
+      "page": "/collections/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0.0,
+      "position": 9.2
+    },
+    {
+      "page": "/how-it-works/",
+      "clicks": 0,
       "impressions": 11,
       "ctr": 0.0,
-      "position": 21.55
+      "position": 8.0
     },
     {
       "page": "/resources/",
@@ -6320,13 +6334,6 @@
       "position": null
     },
     {
-      "page": "/collections/",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 10.1
-    },
-    {
       "page": "/contact/",
       "clicks": 0,
       "impressions": 0,
@@ -6339,13 +6346,6 @@
       "impressions": 0,
       "ctr": 0,
       "position": null
-    },
-    {
-      "page": "/how-it-works/",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0.0,
-      "position": 8.7
     },
     {
       "page": "/quality-control/",

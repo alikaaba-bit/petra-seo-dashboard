@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T00:18:00.128191+00:00",
+  "generated_at": "2026-12-15T05:50:09.089067+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-10",
+    "start": "2026-11-14",
+    "end": "2026-12-11",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-16",
-    "end": "2026-11-12",
+    "start": "2026-10-17",
+    "end": "2026-11-13",
     "days": 28
   },
   "overall": {
     "clicks": 15,
-    "impressions": 222,
-    "ctr": 6.757,
-    "position": 24.05
+    "impressions": 231,
+    "ctr": 6.494,
+    "position": 23.71
   },
   "previous_overall": {
     "clicks": 2,
-    "impressions": 67,
-    "ctr": 2.985,
-    "position": 9.73
+    "impressions": 60,
+    "ctr": 3.333,
+    "position": 10.38
   },
   "daily": [
-    {
-      "date": "2026-11-13",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 15.0
-    },
     {
       "date": "2026-11-14",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 10,
       "ctr": 20.0,
       "position": 6.9
+    },
+    {
+      "date": "2026-12-11",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0.0,
+      "position": 15.45
     }
   ],
   "pages": [
@@ -590,15 +590,15 @@
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 26,
         "ctr": 0.0,
-        "position": 34.12
+        "position": 33.31
       },
       "previous": {
         "clicks": 0,
-        "impressions": 2,
-        "ctr": 0.0,
-        "position": 1.5
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
       },
       "queries": [
         {
@@ -615,6 +615,14 @@
           "impressions": 1,
           "ctr": 0.0,
           "position": 26.0,
+          "branded": false
+        },
+        {
+          "query": "cz set sample jewelry prototypes draper",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 46.0,
           "branded": false
         },
         {
@@ -763,6 +771,7 @@
         "query_review": [
           "draper utah jewelry manufacturers",
           "contract jewelry manufacturing",
+          "cz set sample jewelry prototypes draper",
           "jewelry contract manufacturer"
         ],
         "buyer_questions": [
@@ -788,9 +797,9 @@
       },
       "previous": {
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 5,
         "ctr": 0.0,
-        "position": 2.57
+        "position": 1.8
       },
       "queries": [
         {
@@ -965,7 +974,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Submitted and indexed",
@@ -1156,7 +1166,8 @@
           "/resources/",
           "/resources/jewelry-manufacturing-brief/",
           "/resources/stainless-steel-repeat-orders/",
-          "/resources/stainless-steel-vs-silver/"
+          "/resources/stainless-steel-vs-silver/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Submitted and indexed",
@@ -1401,7 +1412,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Submitted and indexed",
@@ -1586,7 +1598,8 @@
           "/stainless-steel-jewelry-manufacturer/rings/",
           "/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
           "/silver-jewelry-manufacturer/",
-          "/stainless-steel-jewelry-manufacturer/earrings/"
+          "/stainless-steel-jewelry-manufacturer/earrings/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Submitted and indexed",
@@ -2236,27 +2249,197 @@
       }
     },
     {
+      "url": "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+      "path": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+      "current": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 2,
+      "priority_score": 20,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {
+        "url": "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+        "path": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+        "final_url": "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+        "http_status": 200,
+        "crawl_status": "checked",
+        "title": "Why Do Luxury Jewelry Brands Use Stainless Steel? | Petra Jewelry",
+        "description": "If steel looks like a cheaper metal, why do premium brands still use it? What the choice is really about, when it hurts a line, and what to ask first.",
+        "canonical": "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+        "headings": [
+          {
+            "level": "h1",
+            "text": "Why do luxury jewelry brands use stainless steel?"
+          },
+          {
+            "level": "h2",
+            "text": "The label is not the decision"
+          },
+          {
+            "level": "h2",
+            "text": "Cost is the hook. It is not the reason."
+          },
+          {
+            "level": "h2",
+            "text": "When stainless steel is the wrong choice"
+          },
+          {
+            "level": "h2",
+            "text": "Stainless steel, sterling silver, and brass"
+          },
+          {
+            "level": "h2",
+            "text": "What to ask a manufacturer before you commit"
+          },
+          {
+            "level": "h2",
+            "text": "From the material choice to a first collection"
+          },
+          {
+            "level": "h2",
+            "text": "Related guides"
+          },
+          {
+            "level": "h3",
+            "text": "How to evaluate a jewelry manufacturer"
+          },
+          {
+            "level": "h3",
+            "text": "Copy a manufacturing brief"
+          },
+          {
+            "level": "h3",
+            "text": "Stainless steel jewelry manufacturing"
+          }
+        ],
+        "word_count": 1201,
+        "robots": [
+          "",
+          "index,follow,max-image-preview:large"
+        ],
+        "schema_types": [
+          "Article",
+          "BreadcrumbList",
+          "ListItem",
+          "Organization",
+          "WebSite"
+        ],
+        "schema_hash": "b6a97afaaef0502e160d4364f0485488f77fe63dd78c9b19d77e27d3b241f7e2",
+        "schema_errors": 0,
+        "text": "Why do luxury jewelry brands use stainless steel?\nIf steel looks like a cheaper metal, why do premium brands still use it? What the choice is really about, when it hurts a line, and what to ask first.\nIf stainless steel is the less expensive metal, why would a premium jewelry brand still use it?\nThe usual answer is cost. Steel costs less than gold or platinum, so the choice looks like a compromise: keep the margin, quietly downgrade the metal. If that were the whole story, this guide would already be finished. It isn’t.\nA first collection locks in more than a unit cost. It sets how the line wears, how it is priced, and how a customer reads the brand. Choosing steel for the wrong reason can make a “luxury” line feel like a shortcut. Choosing it for the right reason can make an everyday line that people actually wear. The useful question is not “is steel cheap?” It is “what is this line promising, and does steel keep that promise?”\nThe label is not the decision\n“Stainless steel” is a family of iron alloys, not a single material. What they share is a minimum chromium content — 10.5% by mass — which is what gives the metal its resistance to corrosion in ordinary conditions (World Stainless, Basic facts about stainless steel; British Stainless Steel Association). Other elements are added to change how a grade behaves. Grades differ, and so do finishes.\nThat is why the word “stainless” on a spec sheet is not enough. Two pieces can both be called stainless steel and still wear, finish, and sit on the skin differently. Before you treat steel as a yes-or-no choice, you need the grade, the finish, and how those will be documented. Those are questions for a manufacturer, not assumptions to write into a brand story.\nThe cost advantage is real, and it is also the easy way to get this wrong.\nCost is the hook. It is not the reason.\nA lower material cost can leave room for design, packaging, and the brand work that actually sells a line. That is a positioning choice, not automatically a downgrade. The risk is using that room as the only argument. If the line is sold as heirloom or fine jewelry, customers will notice when the metal does not match the promise, no matter how carefully it is priced.\nWhere steel often earns its place is in lines meant for regular wear: pieces that need to keep a consistent finish and be repeatable when you reorder the same style. Polished, brushed, and plated looks are all used in this category. How long a plated colour lasts depends on the method and the thickness — so “gold-coloured steel” is not one product. It is a specification you have to ask for, and test.\nNone of that makes steel the right metal for every premium brand. It makes it a candidate when the line is built for everyday use and consistent repeat orders. The next question is when it works against you.\nWhen stainless steel is the wrong choice\nSteel is a poor fit when the brand promise is precious-metal heirloom, when pieces need to be resized in the same way a gold or silver ring is, or when the design depends on very fine detail that a given steel and process cannot hold. It is also the wrong choice when your customer expects a precious metal and will read anything else as a substitute, even if the design is strong.\nThose are brand decisions, not a case against the metal. An honest “not for this line” is more useful than a list of advantages. If you are still deciding, it helps to put steel next to the other metals you might actually use.\nStainless steel, sterling silver, and brass\nThis comparison is qualitative. It is not a price list, and it is not a claim about any one factory’s process.\n| Qualitative comparison only. Not a price list, and not a claim about any one factory’s process. |  |  |  | \n|---|---|---|---|\n|  | Stainless steel | Sterling silver | Brass | \n|---|---|---|---|\n| Everyday wear | Often chosen for regular-wear lines. Corrosion resistance comes from the chromium content (see the sources above). It is not corrosion-proof in every condition. | A precious-metal standard for many jewelry lines, usually with a care routine to keep its look. | Often used for fashion and plated lines. How it wears depends heavily on the finish. | \n| Finish | Polished, brushed, and plated looks are common. Plated colour is a specification, not a given. | A familiar precious-metal look; finishes vary by design. | Often a base for plated colour. The look customers see is usually the finish, not the brass itself. | \n| Typical positioning | Everyday and demi-fine lines, where regular wear and repeat orders matter. | Fine and classic precious-metal lines, including pieces customers expect to keep. | Fashion and trend lines, and some private-label work where brass is the agreed base metal. | \n| Care | Usually straightforward in daily wear; it still depends on the finish and on how the piece is used. | Typically needs more care to keep its look. | Care depends on the finish, and on whether the base metal is exposed. | \nPetra Jewelry works in stainless steel, sterling silver and brass. That is a capability statement, not a recommendation that every line should use all three.\nWhat to ask a manufacturer before you commit\nThe open question only closes when you can answer it for your line, with documentation, not with a blog post.\nAsk:\n- What grade of stainless steel would you use for this design, and what documentation comes with it?\n- If the piece is plated, what method and thickness are you specifying, and how is colour durability tested?\n- If you will sell in the EU or in other markets with nickel rules, what nickel-release testing do you use? In the EU, jewelry intended for direct and prolonged skin contact is restricted under REACH Annex XVII, Entry 27. That is a compliance question for your market. It is not the same thing as a piece being “hypoallergenic” or “nickel-free.”\n- How do you match a sample to bulk production, and how do repeat orders of the same style stay consistent?\nA practical way to work through those questions is to evaluate a jewelry manufacturer against a written checklist, then write a manufacturing brief so the answers sit in one place.\nFrom the material choice to a first collection\nOnce the metal fits the promise of the line, the next step is the brief: styles, finish, quantities, and whether you are building a private-label collection or a custom design. If a minimum applies, Petra Jewelry’s minimum is 200 units per style.\nPetra Jewelry makes custom and private-label jewelry for brands, including work in stainless steel, sterling silver and brass. If you are choosing a material for a first collection, start with a clear brief, then decide whether a private-label range or a custom design is the better route.\nStart a private-label collection · Stainless steel jewelry manufacturing · Contact",
+        "links": [
+          "https://petrajewelryfactory.com/",
+          "https://petrajewelryfactory.com/collections/",
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "https://petrajewelryfactory.com/private-label/",
+          "https://petrajewelryfactory.com/resources/",
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
+          "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
+        ],
+        "body_links": [
+          "https://petrajewelryfactory.com/contact/",
+          "https://petrajewelryfactory.com/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
+          "https://petrajewelryfactory.com/private-label/",
+          "https://petrajewelryfactory.com/resources/jewelry-manufacturing-brief/",
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/"
+        ],
+        "fragment_links": [],
+        "issues": [],
+        "incoming_links": [
+          "/resources/"
+        ]
+      },
+      "index_status": "Not inspected",
+      "click_change": 0,
+      "brief": {
+        "status": "planning",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [
+          "Minimum order by design/material",
+          "Sample approval process and timing",
+          "Production lead time and what changes it",
+          "Quality checks supported by real evidence",
+          "Customization and packaging options",
+          "Clear next step to request a quote"
+        ],
+        "internal_links": [
+          {
+            "source": "/about/",
+            "target": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "anchor": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "reason": "Shared terms: brands, quality, stainless, steel, why",
+            "overlap": 5
+          },
+          {
+            "source": "/contract-manufacturing/",
+            "target": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "anchor": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "reason": "Shared terms: quality, stainless, steel, why",
+            "overlap": 4
+          },
+          {
+            "source": "/private-label/",
+            "target": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "anchor": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "reason": "Shared terms: brands, choose, stainless, steel",
+            "overlap": 4
+          },
+          {
+            "source": "/stainless-steel-jewelry-manufacturer/",
+            "target": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "anchor": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "reason": "Shared terms: brands, quality, stainless, steel",
+            "overlap": 4
+          }
+        ],
+        "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
+      }
+    },
+    {
       "url": "https://petrajewelryfactory.com/",
       "path": "/",
       "current": {
         "clicks": 12,
-        "impressions": 75,
-        "ctr": 16.0,
-        "position": 11.81
+        "impressions": 77,
+        "ctr": 15.584,
+        "position": 11.6
       },
       "previous": {
         "clicks": 2,
-        "impressions": 66,
-        "ctr": 3.03,
-        "position": 9.85
+        "impressions": 59,
+        "ctr": 3.39,
+        "position": 10.53
       },
       "queries": [
         {
           "query": "petra jewelry",
           "clicks": 1,
-          "impressions": 10,
-          "ctr": 10.0,
-          "position": 8.6,
+          "impressions": 11,
+          "ctr": 9.091,
+          "position": 8.55,
           "branded": true
         },
         {
@@ -2484,7 +2667,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Not inspected",
@@ -2508,9 +2692,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 14,
         "ctr": 0.0,
-        "position": 19.83
+        "position": 22.57
       },
       "previous": {
         "clicks": 0,
@@ -2638,9 +2822,9 @@
       "path": "/collections/",
       "current": {
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 17,
         "ctr": 0.0,
-        "position": 9.2
+        "position": 9.0
       },
       "previous": {
         "clicks": 0,
@@ -2652,9 +2836,17 @@
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0.0,
-          "position": 6.5,
+          "position": 6.33,
+          "branded": true
+        },
+        {
+          "query": "petra jewellery",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0.0,
+          "position": 9.0,
           "branded": true
         }
       ],
@@ -2852,7 +3044,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Not inspected",
@@ -2876,9 +3069,9 @@
       "path": "/how-it-works/",
       "current": {
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 12,
         "ctr": 0.0,
-        "position": 8.0
+        "position": 7.92
       },
       "previous": {
         "clicks": 0,
@@ -3129,6 +3322,14 @@
           },
           {
             "level": "h2",
+            "text": "Articles"
+          },
+          {
+            "level": "h3",
+            "text": "Why do luxury jewelry brands use stainless steel?"
+          },
+          {
+            "level": "h2",
             "text": "Manufacturing services"
           }
         ],
@@ -3170,7 +3371,8 @@
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/",
+          "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ],
         "body_links": [
           "https://petrajewelryfactory.com/contract-manufacturing/",
@@ -3190,7 +3392,8 @@
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/",
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/earrings/",
           "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/necklaces-pendants/",
-          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/"
+          "https://petrajewelryfactory.com/stainless-steel-jewelry-manufacturer/rings/",
+          "https://petrajewelryfactory.com/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ],
         "fragment_links": [],
         "issues": [],
@@ -3221,7 +3424,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Not inspected",
@@ -3245,9 +3449,9 @@
       "path": "/team/",
       "current": {
         "clicks": 2,
-        "impressions": 19,
-        "ctr": 10.526,
-        "position": 7.74
+        "impressions": 20,
+        "ctr": 10.0,
+        "position": 8.1
       },
       "previous": {
         "clicks": 0,
@@ -3687,14 +3891,14 @@
             "overlap": 1
           },
           {
-            "source": "/quality-control/",
+            "source": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
             "target": "/about/",
             "anchor": "/about/",
             "reason": "Shared terms: about",
             "overlap": 1
           },
           {
-            "source": "/resources/stainless-steel-finishes/",
+            "source": "/quality-control/",
             "target": "/about/",
             "anchor": "/about/",
             "reason": "Shared terms: about",
@@ -3867,7 +4071,8 @@
           "/silver-jewelry-manufacturer/",
           "/resources/stainless-steel-vs-silver/",
           "/stainless-steel-jewelry-manufacturer/earrings/",
-          "/resources/jewelry-finish-review/"
+          "/resources/jewelry-finish-review/",
+          "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/"
         ]
       },
       "index_status": "Not inspected",
@@ -4731,18 +4936,18 @@
             "overlap": 3
           },
           {
-            "source": "/",
+            "source": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
             "target": "/resources/stainless-steel-finishes/",
             "anchor": "/resources/stainless-steel-finishes/",
             "reason": "Shared terms: finishes, stainless, steel",
             "overlap": 3
           },
           {
-            "source": "/services/",
+            "source": "/",
             "target": "/resources/stainless-steel-finishes/",
             "anchor": "/resources/stainless-steel-finishes/",
-            "reason": "Shared terms: stainless, steel",
-            "overlap": 2
+            "reason": "Shared terms: finishes, stainless, steel",
+            "overlap": 3
           }
         ],
         "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
@@ -4900,11 +5105,11 @@
             "overlap": 4
           },
           {
-            "source": "/services/",
+            "source": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
             "target": "/resources/stainless-steel-material-specification/",
             "anchor": "/resources/stainless-steel-material-specification/",
-            "reason": "Shared terms: material, stainless, steel",
-            "overlap": 3
+            "reason": "Shared terms: material, specification, stainless, steel",
+            "overlap": 4
           }
         ],
         "note": "Planning evidence only. Titles and copy come from the reviewed workspace packet after fact and intent approval. Confirm natural link placement before publishing. A query missing from headings is not proof the content is missing."
@@ -5042,6 +5247,13 @@
         ],
         "internal_links": [
           {
+            "source": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+            "target": "/resources/stainless-steel-repeat-orders/",
+            "anchor": "/resources/stainless-steel-repeat-orders/",
+            "reason": "Shared terms: orders, repeat, stainless, steel",
+            "overlap": 4
+          },
+          {
             "source": "/services/",
             "target": "/resources/stainless-steel-repeat-orders/",
             "anchor": "/resources/stainless-steel-repeat-orders/",
@@ -5057,13 +5269,6 @@
           },
           {
             "source": "/contract-manufacturing/",
-            "target": "/resources/stainless-steel-repeat-orders/",
-            "anchor": "/resources/stainless-steel-repeat-orders/",
-            "reason": "Shared terms: stainless, steel",
-            "overlap": 2
-          },
-          {
-            "source": "/private-label/",
             "target": "/resources/stainless-steel-repeat-orders/",
             "anchor": "/resources/stainless-steel-repeat-orders/",
             "reason": "Shared terms: stainless, steel",
@@ -5721,9 +5926,9 @@
     {
       "query": "petra jewelry",
       "clicks": 1,
-      "impressions": 12,
-      "ctr": 8.333,
-      "position": 8.25,
+      "impressions": 14,
+      "ctr": 7.143,
+      "position": 8.07,
       "branded": true
     },
     {
@@ -5772,6 +5977,14 @@
       "impressions": 1,
       "ctr": 0.0,
       "position": 67.0,
+      "branded": false
+    },
+    {
+      "query": "cz set sample jewelry prototypes draper",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 46.0,
       "branded": false
     },
     {
@@ -5833,9 +6046,9 @@
     {
       "query": "petra jewellery",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 11.0,
+      "position": 10.0,
       "branded": true
     },
     {
@@ -6137,7 +6350,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-14T00:16:58.642313+00:00",
+  "content_generated_at": "2026-12-15T05:49:06.815541+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -6151,11 +6364,11 @@
   ],
   "overall_metrics": {
     "total_clicks": 15,
-    "total_impressions": 222,
-    "avg_ctr": 6.757,
-    "avg_position": 24.05,
-    "period_start": "2026-11-13",
-    "period_end": "2026-12-10"
+    "total_impressions": 231,
+    "avg_ctr": 6.494,
+    "avg_position": 23.71,
+    "period_start": "2026-11-14",
+    "period_end": "2026-12-11"
   },
   "top_pages": [
     {
@@ -6196,9 +6409,9 @@
     {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 26,
       "ctr": 0.0,
-      "position": 34.12
+      "position": 33.31
     },
     {
       "page": "/private-label/",
@@ -6257,32 +6470,39 @@
       "position": null
     },
     {
+      "page": "/why-quality-focused-brands-choose-stainless-steel-jewelry-manufacturing/",
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": null
+    },
+    {
       "page": "/",
       "clicks": 12,
-      "impressions": 75,
-      "ctr": 16.0,
-      "position": 11.81
+      "impressions": 77,
+      "ctr": 15.584,
+      "position": 11.6
     },
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 14,
       "ctr": 0.0,
-      "position": 19.83
+      "position": 22.57
     },
     {
       "page": "/collections/",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 17,
       "ctr": 0.0,
-      "position": 9.2
+      "position": 9.0
     },
     {
       "page": "/how-it-works/",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 12,
       "ctr": 0.0,
-      "position": 8.0
+      "position": 7.92
     },
     {
       "page": "/resources/",
@@ -6294,9 +6514,9 @@
     {
       "page": "/team/",
       "clicks": 2,
-      "impressions": 19,
-      "ctr": 10.526,
-      "position": 7.74
+      "impressions": 20,
+      "ctr": 10.0,
+      "position": 8.1
     },
     {
       "page": "/#/about",

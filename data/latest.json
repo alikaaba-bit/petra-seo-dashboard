@@ -1,37 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T05:50:09.089067+00:00",
+  "generated_at": "2026-12-16T04:00:15.035972+00:00",
   "site_url": "https://petrajewelryfactory.com/",
   "period": {
-    "start": "2026-11-14",
-    "end": "2026-12-11",
+    "start": "2026-11-15",
+    "end": "2026-12-12",
     "days": 28
   },
   "previous_period": {
-    "start": "2026-10-17",
-    "end": "2026-11-13",
+    "start": "2026-10-18",
+    "end": "2026-11-14",
     "days": 28
   },
   "overall": {
     "clicks": 15,
-    "impressions": 231,
-    "ctr": 6.494,
-    "position": 23.71
+    "impressions": 247,
+    "ctr": 6.073,
+    "position": 22.66
   },
   "previous_overall": {
     "clicks": 2,
     "impressions": 60,
     "ctr": 3.333,
-    "position": 10.38
+    "position": 10.47
   },
   "daily": [
-    {
-      "date": "2026-11-14",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0.0,
-      "position": 4.0
-    },
     {
       "date": "2026-11-15",
       "clicks": 0,
@@ -220,6 +213,13 @@
       "impressions": 11,
       "ctr": 0.0,
       "position": 15.45
+    },
+    {
+      "date": "2026-12-12",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0.0,
+      "position": 7.11
     }
   ],
   "pages": [
@@ -590,9 +590,9 @@
       "path": "/contract-manufacturing/",
       "current": {
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 36,
         "ctr": 0.0,
-        "position": 33.31
+        "position": 25.75
       },
       "previous": {
         "clicks": 0,
@@ -610,19 +610,19 @@
           "branded": false
         },
         {
+          "query": "cz set sample jewelry prototypes draper",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0.0,
+          "position": 43.5,
+          "branded": false
+        },
+        {
           "query": "contract jewelry manufacturing",
           "clicks": 0,
           "impressions": 1,
           "ctr": 0.0,
           "position": 26.0,
-          "branded": false
-        },
-        {
-          "query": "cz set sample jewelry prototypes draper",
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0.0,
-          "position": 46.0,
           "branded": false
         },
         {
@@ -637,7 +637,7 @@
       "topic": "Contract jewelry manufacturing",
       "intent": "commercial",
       "business_value": 3,
-      "priority_score": 31,
+      "priority_score": 32,
       "confidence": "Low sample",
       "evidence": [
         "Limited search evidence"
@@ -770,8 +770,8 @@
         "suggested_h1": null,
         "query_review": [
           "draper utah jewelry manufacturers",
-          "contract jewelry manufacturing",
           "cz set sample jewelry prototypes draper",
+          "contract jewelry manufacturing",
           "jewelry contract manufacturer"
         ],
         "buyer_questions": [
@@ -791,23 +791,23 @@
       "path": "/private-label/",
       "current": {
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 35,
         "ctr": 0.0,
-        "position": 23.58
+        "position": 18.29
       },
       "previous": {
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0.0,
-        "position": 1.8
+        "position": 1.75
       },
       "queries": [
         {
           "query": "private label bangle manufacturer",
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 5,
           "ctr": 0.0,
-          "position": 14.75,
+          "position": 14.4,
           "branded": false
         },
         {
@@ -854,7 +854,7 @@
       "topic": "Private label jewelry manufacturing",
       "intent": "commercial",
       "business_value": 3,
-      "priority_score": 31,
+      "priority_score": 32,
       "confidence": "Low sample",
       "evidence": [
         "Limited search evidence"
@@ -1233,9 +1233,9 @@
       "path": "/stainless-steel-jewelry-manufacturer/",
       "current": {
         "clicks": 1,
-        "impressions": 11,
-        "ctr": 9.091,
-        "position": 26.0
+        "impressions": 12,
+        "ctr": 8.333,
+        "position": 23.92
       },
       "previous": {
         "clicks": 0,
@@ -2423,23 +2423,23 @@
       "path": "/",
       "current": {
         "clicks": 12,
-        "impressions": 77,
-        "ctr": 15.584,
-        "position": 11.6
+        "impressions": 86,
+        "ctr": 13.953,
+        "position": 10.67
       },
       "previous": {
         "clicks": 2,
         "impressions": 59,
         "ctr": 3.39,
-        "position": 10.53
+        "position": 10.61
       },
       "queries": [
         {
           "query": "petra jewelry",
           "clicks": 1,
-          "impressions": 11,
-          "ctr": 9.091,
-          "position": 8.55,
+          "impressions": 12,
+          "ctr": 8.333,
+          "position": 8.42,
           "branded": true
         },
         {
@@ -2692,9 +2692,9 @@
       "path": "/catalog/",
       "current": {
         "clicks": 0,
-        "impressions": 14,
+        "impressions": 21,
         "ctr": 0.0,
-        "position": 22.57
+        "position": 15.67
       },
       "previous": {
         "clicks": 0,
@@ -2822,9 +2822,9 @@
       "path": "/collections/",
       "current": {
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 27,
         "ctr": 0.0,
-        "position": 9.0
+        "position": 7.0
       },
       "previous": {
         "clicks": 0,
@@ -2836,9 +2836,9 @@
         {
           "query": "petra jewelry",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 6,
           "ctr": 0.0,
-          "position": 6.33,
+          "position": 7.0,
           "branded": true
         },
         {
@@ -3069,9 +3069,9 @@
       "path": "/how-it-works/",
       "current": {
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 21,
         "ctr": 0.0,
-        "position": 7.92
+        "position": 5.62
       },
       "previous": {
         "clicks": 0,
@@ -3231,9 +3231,9 @@
       "path": "/resources/",
       "current": {
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 20,
         "ctr": 0.0,
-        "position": 45.33
+        "position": 41.4
       },
       "previous": {
         "clicks": 0,
@@ -3710,6 +3710,47 @@
         "impressions": 1,
         "ctr": 0.0,
         "position": 1.0
+      },
+      "queries": [],
+      "topic": "Unassigned",
+      "intent": "Needs review",
+      "business_value": 1,
+      "priority_score": 10,
+      "confidence": "Low sample",
+      "evidence": [
+        "Limited search evidence"
+      ],
+      "actions": [
+        "Review buyer questions and collect more search data before choosing a major rewrite."
+      ],
+      "effort": "Review",
+      "audit": {},
+      "index_status": "Not inspected",
+      "click_change": 0,
+      "brief": {
+        "status": "blocked",
+        "suggested_title": null,
+        "suggested_h1": null,
+        "query_review": [],
+        "buyer_questions": [],
+        "internal_links": [],
+        "note": "Brief on hold. Resolve crawl, access or website blockers and verify this exact URL before drafting."
+      }
+    },
+    {
+      "url": "https://petrajewelryfactory.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "path": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "current": {
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0.0,
+        "position": 9.43
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": null
       },
       "queries": [],
       "topic": "Unassigned",
@@ -5926,9 +5967,9 @@
     {
       "query": "petra jewelry",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 7.143,
-      "position": 8.07,
+      "impressions": 18,
+      "ctr": 5.556,
+      "position": 7.94,
       "branded": true
     },
     {
@@ -5982,9 +6023,9 @@
     {
       "query": "cz set sample jewelry prototypes draper",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 46.0,
+      "position": 43.5,
       "branded": false
     },
     {
@@ -6070,9 +6111,9 @@
     {
       "query": "private label bangle manufacturer",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0.0,
-      "position": 14.75,
+      "position": 14.4,
       "branded": false
     },
     {
@@ -6350,7 +6391,7 @@
       ]
     }
   ],
-  "content_generated_at": "2026-12-15T05:49:06.815541+00:00",
+  "content_generated_at": "2026-12-16T03:59:11.974020+00:00",
   "crawl_warnings": [],
   "measurement": {
     "leads": "Not connected",
@@ -6364,11 +6405,11 @@
   ],
   "overall_metrics": {
     "total_clicks": 15,
-    "total_impressions": 231,
-    "avg_ctr": 6.494,
-    "avg_position": 23.71,
-    "period_start": "2026-11-14",
-    "period_end": "2026-12-11"
+    "total_impressions": 247,
+    "avg_ctr": 6.073,
+    "avg_position": 22.66,
+    "period_start": "2026-11-15",
+    "period_end": "2026-12-12"
   },
   "top_pages": [
     {
@@ -6409,16 +6450,16 @@
     {
       "page": "/contract-manufacturing/",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 36,
       "ctr": 0.0,
-      "position": 33.31
+      "position": 25.75
     },
     {
       "page": "/private-label/",
       "clicks": 0,
-      "impressions": 26,
+      "impressions": 35,
       "ctr": 0.0,
-      "position": 23.58
+      "position": 18.29
     },
     {
       "page": "/how-to-evaluate-jewelry-manufacturing-partners-a-quality-checklist/",
@@ -6430,9 +6471,9 @@
     {
       "page": "/stainless-steel-jewelry-manufacturer/",
       "clicks": 1,
-      "impressions": 11,
-      "ctr": 9.091,
-      "position": 26.0
+      "impressions": 12,
+      "ctr": 8.333,
+      "position": 23.92
     },
     {
       "page": "/resources/jewelry-manufacturing-brief/",
@@ -6479,37 +6520,37 @@
     {
       "page": "/",
       "clicks": 12,
-      "impressions": 77,
-      "ctr": 15.584,
-      "position": 11.6
+      "impressions": 86,
+      "ctr": 13.953,
+      "position": 10.67
     },
     {
       "page": "/catalog/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 21,
       "ctr": 0.0,
-      "position": 22.57
+      "position": 15.67
     },
     {
       "page": "/collections/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 27,
       "ctr": 0.0,
-      "position": 9.0
+      "position": 7.0
     },
     {
       "page": "/how-it-works/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 21,
       "ctr": 0.0,
-      "position": 7.92
+      "position": 5.62
     },
     {
       "page": "/resources/",
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 20,
       "ctr": 0.0,
-      "position": 45.33
+      "position": 41.4
     },
     {
       "page": "/team/",
@@ -6538,6 +6579,13 @@
       "impressions": 0,
       "ctr": 0,
       "position": null
+    },
+    {
+      "page": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0.0,
+      "position": 9.43
     },
     {
       "page": "/about/",
